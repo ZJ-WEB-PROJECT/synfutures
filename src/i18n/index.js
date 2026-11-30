@@ -6,7 +6,7 @@ import en from './locales/en'
 // 默认日语；英语 locale 已保留，日后切换时直接启用即可
 const i18n = createI18n({
   legacy: false,
-  locale: 'ja',
+  locale: 'en',
   fallbackLocale: 'en',
   warnHtmlMessage: false,
   messages: { ja, en },

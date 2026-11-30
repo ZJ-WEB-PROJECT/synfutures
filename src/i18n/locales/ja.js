@@ -2,6 +2,9 @@ export default {
   meta: {
     homeTitle: 'Cervanta | 暗号資産、株式、ETFをひとつのDEXで取引',
     aboutTitle: '会社概要 | Cervanta',
+    techTitle: 'Tech | Cervanta',
+    appsTitle: 'Apps | Cervanta',
+    newsTitle: 'News | Cervanta',
     notFoundTitle: 'ページが見つかりません | Cervanta',
     description:
       'Cervantaは、暗号資産と実物資産（RWA）のためのオンチェーン取引プロトコルです。株式、ETF、デリバティブをチェーン上へ。',
@@ -15,6 +18,8 @@ export default {
     about: '会社概要',
     stats: '実績',
     docs: 'ドキュメント',
+    build: '開発',
+    trade: '取引',
     toggleMenu: 'メニューを開閉',
   },
   footer: {

@@ -5,9 +5,8 @@ import i18n from '@/i18n'
 const router = createRouter({
   history: createWebHistory(),
   scrollBehavior(to, _from, savedPosition) {
-    if (to.query.s) {
-      return { el: `#${to.query.s}`, behavior: 'smooth' }
-    }
+    if (to.hash) return { el: to.hash, top: 88, behavior: 'smooth' }
+    if (to.query.s) return { el: `#${to.query.s}`, behavior: 'smooth' }
     if (savedPosition) return savedPosition
     return { top: 0 }
   },
@@ -18,6 +17,24 @@ const router = createRouter({
       name: 'about',
       component: () => import('@/views/AboutView.vue'),
       meta: { titleKey: 'meta.aboutTitle' },
+    },
+    {
+      path: '/tech',
+      name: 'tech',
+      component: () => import('@/views/TechView.vue'),
+      meta: { titleKey: 'meta.techTitle' },
+    },
+    {
+      path: '/apps',
+      name: 'apps',
+      component: () => import('@/views/AppsView.vue'),
+      meta: { titleKey: 'meta.appsTitle' },
+    },
+    {
+      path: '/news',
+      name: 'news',
+      component: () => import('@/views/NewsView.vue'),
+      meta: { titleKey: 'meta.newsTitle' },
     },
     {
       path: '/:pathMatch(.*)*',

@@ -1,87 +1,346 @@
 <template>
   <section class="story">
-    <video class="video" src="/assets/blog_video.mp4" autoplay muted loop></video>
-    <div class="wrap">
-      <span class="pill">{{ $t('about.story.pill') }}</span>
-      <h1 class="display" v-html="$t('about.story.title')" />
-      <p>{{ $t('about.story.body') }}</p>
-      <a class="btn btn-outline" v-bind="tradeLinkAttrs">{{ $t('common.tradeNow') }}</a>
+    <div class="column">
+      <div class="hero">
+        <p class="kicker">Tech</p>
+        <h1>
+          Hyperliquid is a layer one blockchain purpose-built for finance. The network supports 200,000 transactions per
+          second.
+          <a class="pill" href="https://hyperliquid.gitbook.io/hyperliquid-docs" target="_blank" rel="noopener noreferrer">
+            Read the docs
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+              <path d="M4.5 11.5 11.5 4.5M6.5 4.5h5v5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </h1>
+      </div>
+
+      <div id="diagram" class="arch">
+        <p class="kicker">Architecture</p>
+        <div class="layers">
+          <article v-for="item in layers" :key="item.n">
+            <header>
+              <h2>{{ item.title }}</h2>
+              <span>{{ item.n }}</span>
+            </header>
+            <p>{{ item.body }}</p>
+          </article>
+        </div>
+        <div class="diagram" aria-hidden="true">
+          <img v-for="file in diagram" :key="file" :src="srcFor(file)" alt="" />
+        </div>
+      </div>
+
+      <div class="security">
+        <img class="planet" :src="srcFor('bbQMeedee7wKRzcBOulZefgSE7I.gif')" alt="" />
+        <div>
+          <p class="kicker">Security</p>
+          <p class="lead">
+            27 independent validators secure the network by executing transactions and participating in HyperBFT
+            consensus. The active validator set is determined by total HYPE stake. Users delegate HYPE to validators
+            without transferring custody.
+          </p>
+          <a class="pill" href="/#security">
+            Learn more
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="explorers">
+        <p class="kicker">Explorers</p>
+        <a v-for="item in explorers" :key="item.name" :href="item.href" target="_blank" rel="noopener noreferrer">
+          <img :src="srcFor(item.icon)" alt="" />
+          <span class="name">{{ item.name }}</span>
+          <span class="host">{{ item.host }}</span>
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+            <path d="M4.5 11.5 11.5 4.5M6.5 4.5h5v5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
     </div>
   </section>
 </template>
 
 <script setup>
-import { getTradeLinkAttrs } from '@/utils/tradeUrl'
+const images = import.meta.glob('../../assets/images/*.{png,webp,svg,gif,jpg,jpeg}', { eager: true, import: 'default' })
 
-const tradeLinkAttrs = getTradeLinkAttrs()
+function srcFor(file) {
+  const hit = Object.entries(images).find(([key]) => key.endsWith('/' + file))
+  return hit?.[1]
+}
+
+const layers = [
+  {
+    n: '01',
+    title: 'HyperBFT',
+    body: 'The Hyperliquid blockchain state comprises two components, HyperCore and HyperEVM, both secured by the same underlying consensus mechanism, HyperBFT.',
+  },
+  {
+    n: '02',
+    title: 'HyperCore',
+    body: 'Financial primitives that require high performance and are built natively, such as fully onchain perpetuals and spot order books, prediction markets, and staking.',
+  },
+  {
+    n: '03',
+    title: 'HyperEVM',
+    body: 'A general-purpose programmable layer that enables users and builders to access HyperCore liquidity directly and build apps using smart contracts.',
+  },
+]
+
+const diagram = [
+  'tKthBPk2kWOyP8CZO5AdKxSf5JI.png',
+  'RpzSbMI2zcF2WIBt3CPWMfSfeq4.png',
+  'qZxswi8qrgoxOzfh3bSm2W7omr0.png',
+]
+
+const explorers = [
+  { name: 'HyperEVMScan', host: 'hyperevmscan.io', href: 'https://hyperevmscan.io', icon: '1DJxwlmX3TimuHz2n3oBhJjs.png' },
+  { name: 'HypurrScan', host: 'hypurrscan.io', href: 'https://hypurrscan.io', icon: '97qqkWR7Zx1V3KY9byErHzes.png' },
+  { name: 'Hyperliquid', host: 'app.hyperliquid.xyz', href: 'https://app.hyperliquid.xyz/explorer', icon: 'k9HurldKHRjr9z0ZtDFwN1jHIc.png' },
+]
 </script>
 
 <style scoped>
 .story {
-  position: relative;
-  margin-top: -72px;
-  min-height: 499px;
-  overflow: hidden;
-  background:
-    radial-gradient(ellipse 60% 50% at 80% 20%, rgba(83, 230, 212, 0.12), transparent),
-    #000;
-  padding-top: 144px;
+  background: #f6f7f7;
+  color: #03211c;
 }
 
-.wrap{
-  z-index: 999;
+.column {
   position: relative;
+  width: min(1400px, 100%);
+  margin: 0 auto;
+  border: 1px solid rgba(3, 33, 28, 0.12);
 }
 
-.video {
+.column::before,
+.column::after {
+  content: "";
   position: absolute;
+  z-index: 1;
   top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  bottom: 0;
+  width: 1px;
+  background: rgba(3, 33, 28, 0.12);
+  pointer-events: none;
 }
 
-.pill {
-  border: 1px solid var(--color-accent);
-  background: rgba(241, 244, 52, 0.1);
-  color: var(--color-accent);
-  padding: 4px 10px;
-  border-radius: 999px;
-  font-size: 14px;
-  font-weight: 500;
+.column::before { left: 150px; }
+.column::after { right: 150px; }
+
+.kicker {
+  color: rgba(3, 33, 28, 0.4);
+  font-size: 12px;
+  font-weight: 560;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr) 150px;
+  align-items: start;
+  padding: 88px 0 72px;
+  border-bottom: 1px solid rgba(3, 33, 28, 0.12);
+}
+
+.hero .kicker {
+  padding: 18px 20px 0 28px;
 }
 
 h1 {
-  margin-top: 24px;
-  color: #fff;
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: clamp(36px, 4.4vw, 58px);
+  font-weight: 300;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  margin-left: 8px;
+  padding: 0 14px;
+  border-radius: 12px;
+  background: #e8eaea;
+  color: #03211c;
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 560;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-transform: uppercase;
+  vertical-align: 8px;
+  white-space: nowrap;
+}
+
+.pill:hover { background: #dcdee0; }
+
+.arch {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr) minmax(420px, 1fr) 150px;
+  border-bottom: 1px solid rgba(3, 33, 28, 0.12);
+}
+
+.arch .kicker {
+  padding: 36px 20px 0 28px;
+}
+
+.layers article {
+  padding: 28px 36px 32px 0;
+  border-top: 1px solid rgba(3, 33, 28, 0.12);
+}
+
+.layers article:first-child { border-top: 0; }
+
+.layers header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+h2 {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   font-size: 32px;
   font-weight: 400;
-  line-height: 1.1;
+  letter-spacing: -0.03em;
 }
 
-h1 :deep(span) {
-  color: var(--color-accent);
+.layers span {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 28px;
+  border-radius: 8px;
+  background: #97fce3;
+  color: #03211c;
+  font-size: 12px;
+  font-weight: 560;
 }
 
-p {
-  margin: 24px 0;
-  max-width: 520px;
-  color: var(--color-text-body);
-  font-size: 16px;
+.layers p {
+  max-width: 460px;
+  margin-top: 12px;
+  color: rgba(3, 33, 28, 0.72);
+  font-size: 14px;
+  line-height: 1.45;
 }
 
-@media (min-width: 640px) {
-  .story { margin-top: -84px; }
-  h1 { font-size: 56px; }
+.diagram {
+  position: relative;
+  grid-column: 3;
+  min-height: 640px;
+  background: #072923;
 }
 
-@media (min-width: 1024px) {
-  .story {
-    margin-top: -96px;
-    min-height: 100vh;
-    padding-top: 249px;
+.diagram img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.security {
+  display: grid;
+  justify-items: center;
+  padding: 28px 150px 80px;
+  border-bottom: 1px solid rgba(3, 33, 28, 0.12);
+  text-align: center;
+}
+
+.planet {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+}
+
+.security .kicker { margin-top: 12px; }
+
+.lead {
+  max-width: 640px;
+  margin-top: 18px;
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.security .pill { margin: 28px 0 0; }
+
+.explorers { padding: 56px 150px 28px; }
+
+.explorers .kicker { margin-bottom: 28px; }
+
+.explorers a {
+  display: grid;
+  grid-template-columns: 36px minmax(160px, 1fr) minmax(160px, 1fr) 16px;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 8px;
+  border-top: 1px solid rgba(3, 33, 28, 0.12);
+  color: #03211c;
+}
+
+.explorers a:last-child { border-bottom: 1px solid rgba(3, 33, 28, 0.12); }
+
+.explorers img {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.name { font-size: 16px; font-weight: 560; }
+
+.host {
+  color: rgba(3, 33, 28, 0.45);
+  font-size: 12px;
+  font-weight: 560;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.explorers svg { justify-self: end; opacity: 0.35; }
+
+@media (max-width: 900px) {
+  .arch {
+    grid-template-columns: 150px minmax(0, 1fr);
   }
-  h1 { font-size: 72px; }
+
+  .diagram {
+    grid-column: 1 / -1;
+    min-height: 420px;
+  }
+}
+
+@media (max-width: 700px) {
+  .column::before { left: 52px; }
+  .column::after { right: 0; }
+
+  .hero,
+  .arch {
+    grid-template-columns: 1fr;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .hero { padding-top: 48px; padding-bottom: 40px; }
+  .hero .kicker,
+  .arch .kicker { padding: 0 0 16px; }
+  .layers article { padding-right: 0; }
+  .security,
+  .explorers { padding-left: 16px; padding-right: 16px; }
+  .explorers a { grid-template-columns: 36px 1fr 16px; }
+  .host { display: none; }
 }
 </style>

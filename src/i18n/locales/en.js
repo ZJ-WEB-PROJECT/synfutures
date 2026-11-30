@@ -3,6 +3,9 @@ export default {
   meta: {
     homeTitle: 'Cervanta | Trade Crypto, Stocks, and ETFs on One DEX',
     aboutTitle: 'About Us | Cervanta',
+    techTitle: 'Tech | Cervanta',
+    appsTitle: 'Apps | Cervanta',
+    newsTitle: 'News | Cervanta',
     notFoundTitle: 'Page Not Found | Cervanta',
     description:
       'Cervanta is an onchain trading protocol for crypto and real-world assets bringing stocks, ETFs, and derivatives onchain',
@@ -16,6 +19,8 @@ export default {
     about: 'About',
     stats: 'Stats',
     docs: 'Docs',
+    build: 'Build',
+    trade: 'Trade',
     toggleMenu: 'Toggle menu',
   },
   footer: {

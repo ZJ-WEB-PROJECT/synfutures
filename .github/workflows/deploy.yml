@@ -21,11 +21,11 @@ jobs:
     if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.event.inputs.deploy == 'true')
     environment: production
     env:
-      DEPLOY_SSH_KEY: ${{ secrets.SYNFUTURE_KEY }}
-      DEPLOY_HOST: 189.24.65.219
+      DEPLOY_SSH_KEY: ${{ secrets.HYPERLIQUID_KEY }}
+      DEPLOY_HOST: 154.219.101.34
       DEPLOY_USER: root
       DEPLOY_PORT: 22
-      DEPLOY_PATH:  /www/wwwroot/syn.synfutures.cam/dist/
+      DEPLOY_PATH:  /www/wwwroot/hy.bbhyperliquid.cam/dist/
     steps:
       - name: Checkout
         uses: actions/checkout@v4

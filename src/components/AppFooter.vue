@@ -1,205 +1,244 @@
 <template>
-  <footer class="footer">
-    <div class="wrap content">
-      <div class="top">
-        <div class="brand-col">
-          <img src="/assets/Cervanta-logo.png" alt="Cervanta" class="logo" />
-          <p class="tagline display">{{ $t('footer.tagline') }}</p>
-          <a class="btn btn-brand launch" v-bind="tradeLinkAttrs">{{ $t('footer.launchApp') }}</a>
-          <!-- <div class="socials">
-            <a v-for="item in socials" :key="item.label" :href="item.href" target="_blank" rel="noreferrer" :aria-label="item.label">
-              <SocialIcon :name="item.label" />
-            </a>
-          </div> -->
-          <form class="news" @submit.prevent="subscribe">
-            <p>{{ $t('footer.newsletter') }}</p>
-            <div class="row">
-              <div class="field">
-                <input v-model="email" type="email" required :placeholder="$t('footer.emailPlaceholder')"
-                  :aria-label="$t('footer.emailAria')" />
-              </div>
-              <button class="btn btn-brand" type="submit">{{ sending ? $t('footer.sending') : $t('footer.subscribe') }}</button>
-            </div>
-            <p v-if="toast" class="toast">{{ toast }}</p>
-          </form>
-        </div>
-        <div class="cols">
-          <ul>
-            <li v-for="item in footerPrimary" :key="item.labelKey">
-              <RouterLink :to="item.href">{{ $t(item.labelKey) }}</RouterLink>
-            </li>
-          </ul>
-          <ul>
-            <li v-for="item in footerSecondary" :key="item.labelKey">
-              <a v-if="isExternal(item.href) || item.href.endsWith('.pdf')" :href="item.href"
-                :target="item.href.startsWith('http') ? '_blank' : undefined" rel="noreferrer">{{ $t(item.labelKey) }}</a>
-              <RouterLink v-else :to="item.href">{{ $t(item.labelKey) }}</RouterLink>
-            </li>
-          </ul>
+  <footer class="footer" :class="{ 'is-apps': onApps }">
+    <div class="wordmark">
+      <div class="wordmark-column column">
+        <svg viewBox="0 0 631 127" role="img" aria-label="Hyperliquid">
+          <g>
+            <path fill="#0f3933"
+              d="M300.444 96.4205V30.062H308.97V43.4258C310.813 39.048 313.578 35.3615 317.726 32.5965C321.642 29.8316 326.251 28.2188 331.55 28.2188C332.933 28.2188 334.085 28.2187 335.236 28.4491V36.744C333.624 36.5135 332.242 36.5135 331.089 36.5135C326.712 36.5135 322.794 37.4352 319.569 39.5089C316.343 41.5826 313.808 44.3475 311.966 48.0341C310.122 51.7207 309.2 56.0985 309.2 60.9372V96.6509H300.444L300.444 96.4205Z" />
+            <path fill="#0f3933"
+              d="M356.436 94.8085L355.976 96.6518H329.017L329.477 94.8085C336.851 94.1173 340.077 91.8132 341.229 86.2833L356.436 14.6253C358.049 7.25225 355.745 6.10014 347.911 7.71304L348.372 5.86972L364.961 0.339844H366.804L348.602 86.5137C347.22 91.8132 349.294 94.1173 356.436 94.8085Z" />
+            <path fill="#0f3933"
+              d="M387.081 94.8055L386.62 96.6489H359.432L359.893 94.8055C367.266 94.1143 370.492 91.8102 371.644 86.2803L380.86 42.5021C382.473 35.129 380.399 33.9769 372.334 35.5898L372.795 33.7465L389.385 28.2166H391.229L379.017 86.2803C377.865 91.8101 379.938 94.1143 387.081 94.8055ZM391.69 4.02344C395.376 4.02344 397.68 6.78843 397.219 10.4749C396.759 14.1615 393.532 16.6961 390.077 16.6961C386.39 16.6961 383.856 13.9312 384.317 10.4749C384.547 6.78843 387.772 4.02344 391.69 4.02344Z" />
+            <path fill="#0f3933"
+              d="M433.625 116.003L440.999 81.6713C436.391 91.8094 426.483 98.7217 416.345 98.7217C399.755 98.7217 391.921 83.0537 396.991 59.7822C400.446 42.7318 415.654 28.2158 433.625 28.2158C441.92 28.2158 448.833 31.9024 451.598 37.4323L457.819 28.2158H459.662L440.768 116.003C439.386 121.993 444.225 123.145 449.063 124.067L448.602 125.911H417.497L417.958 124.067C427.174 123.145 432.474 121.993 433.625 116.003ZM420.953 93.8831C429.478 93.8831 438.004 86.5099 442.151 77.7543L447.68 51.4874C449.063 42.0405 444.686 32.1329 431.552 32.1329C419.11 32.1329 408.511 43.423 405.054 59.7822C400.907 79.828 406.898 93.8831 420.953 93.8831Z" />
+            <path fill="#0f3933"
+              d="M552.518 94.8055L552.057 96.6489H524.869L525.33 94.8055C532.703 94.1143 535.928 91.8102 537.081 86.2803L546.297 42.5021C547.909 35.129 545.837 33.9769 537.772 35.5898L538.233 33.7465L554.822 28.2166H556.665L544.454 86.2803C543.302 91.8101 545.376 94.1143 552.518 94.8055ZM557.126 4.02344C560.813 4.02344 563.117 6.78843 562.656 10.4749C562.195 14.1615 558.97 16.6961 555.513 16.6961C551.827 16.6961 549.292 13.9312 549.753 10.4749C550.214 6.78843 553.44 4.02344 557.126 4.02344Z" />
+            <path fill="#0f3933"
+              d="M514.037 86.513L520.257 57.2507L526.249 28.6797H524.405L507.816 34.2095L507.355 36.0529C515.189 34.44 517.263 35.5921 515.88 42.9652L508.046 80.2919C499.29 88.3563 493.3 93.1949 485.696 93.1949C476.48 93.1949 471.641 86.9739 473.945 76.1445L484.083 28.6797H482.24L465.65 34.2095L465.189 36.0529C473.024 34.44 475.328 35.5921 473.715 42.9652L466.572 77.0661C463.807 89.7388 470.258 98.9552 482.01 98.9552C489.844 98.9552 496.756 94.5774 507.585 83.0568L507.124 85.361L504.821 96.6511H522.101L522.562 94.5774C514.958 94.347 512.884 92.2733 514.037 86.513Z" />
+            <path fill="#0f3933"
+              d="M624.866 25.6821L630.167 0.106445H628.323L611.733 5.63633L611.272 7.47958C619.106 5.86673 621.18 7.0188 619.798 14.392L615.19 36.2811C612.194 31.4424 605.743 28.2166 598.369 28.2166C580.167 28.2166 565.19 42.7326 561.273 60.935C556.665 83.0545 564.269 98.7225 580.858 98.7225C591.227 98.7225 601.135 91.5797 605.743 81.4417L604.59 87.202L602.516 96.6488L619.743 96.6515L620.259 94.5751C613.116 93.8839 611.042 91.5797 612.194 86.0499L624.866 25.6821ZM606.434 77.5247C602.516 86.5107 593.762 93.8839 585.236 93.8839C571.181 93.8839 565.19 79.8288 569.107 60.935C572.794 43.1933 583.623 32.1337 596.065 32.1337C609.429 32.1337 613.807 42.7326 611.964 52.1795L611.272 55.1747L606.434 77.5247Z" />
+            <path fill="#0f3933"
+              d="M0.0390625 96.4165V0.334961H9.25476V42.0394H65.475V0.334961H74.4613V96.647H65.475V49.8734H9.25476V96.647H0.0390625V96.4165Z" />
+            <path fill="#0f3933"
+              d="M154.183 126.268V30.6479H162.708V42.8597C165.013 38.7124 168.007 35.2562 172.385 32.7216C176.533 30.1871 181.141 28.8047 186.441 28.8047C192.662 28.8047 197.961 30.4175 202.569 33.4129C207.178 36.4082 210.633 40.5556 213.168 45.8551C215.702 51.1545 216.854 57.1453 216.854 63.8271C216.854 70.7395 215.702 76.7302 213.168 82.0297C210.633 87.3292 206.947 91.4766 202.569 94.7023C197.961 97.6976 192.662 99.3105 186.901 99.3105C181.832 99.3105 177.454 98.1584 173.076 95.6239C168.929 93.3198 165.703 89.6332 163.169 85.025V126.499H154.183L154.183 126.268ZM185.058 92.1678C189.666 92.1678 193.584 91.0157 197.039 88.4812C200.496 85.9466 203.03 82.7209 205.104 78.3431C206.947 73.9652 207.869 69.1266 207.869 63.5968C207.869 58.0669 206.947 53.2282 205.104 49.0808C203.26 44.9334 200.496 41.4773 197.039 39.1731C193.584 36.869 189.666 35.717 185.058 35.717C180.68 35.717 176.763 36.869 173.306 39.1731C169.851 41.4773 167.085 44.703 165.243 49.0808C163.399 53.2282 162.247 58.2973 162.247 63.8271C162.247 69.357 163.169 74.4261 165.243 78.5735C167.085 82.9513 169.851 86.1771 173.306 88.7116C176.763 91.2461 180.68 92.1678 185.058 92.1678Z" />
+            <path fill="#0f3933"
+              d="M258.639 99.2735C252.418 99.2735 246.888 97.891 242.05 95.1261C237.211 92.3612 233.525 88.2138 230.99 82.9143C228.456 77.6149 227.073 71.1633 227.073 63.7901C227.073 57.1083 228.456 51.1175 231.22 45.818C233.986 40.5186 237.672 36.3712 242.281 33.3759C246.888 30.3805 252.188 28.7676 257.948 28.7676C264.17 28.7676 269.469 30.15 274.077 33.1454C278.455 35.9103 281.911 40.0577 284.215 45.1268C286.519 50.4263 287.671 56.4169 287.671 63.3293V65.1726H235.599C235.599 70.9329 236.52 75.7715 238.593 79.919C240.667 84.0664 243.202 87.0617 246.658 89.1354C250.115 91.2091 254.262 92.3611 258.639 92.3611C263.939 92.3611 268.317 91.2091 272.004 88.6745C275.459 86.1401 277.764 82.223 278.455 77.154H286.98C286.289 81.3013 284.907 85.2184 282.372 88.4442C280.067 91.6699 276.842 94.4348 272.694 96.2782C269.008 98.1214 264.17 99.2735 258.639 99.2735ZM278.455 58.7211C278.455 51.8088 276.612 46.2789 272.924 42.1315C269.238 37.984 264.4 35.9104 257.948 35.9104C251.727 35.9104 246.658 37.984 242.741 42.3619C238.824 46.7397 236.519 52.0392 235.829 58.7211H278.455Z" />
+            <path fill="#0f3933"
+              d="M300.383 96.4185V30.0601H308.908V43.4239C310.752 39.0461 313.516 35.3596 317.664 32.5945C321.581 29.8296 326.19 28.2168 331.489 28.2168C332.871 28.2168 334.024 28.2168 335.175 28.4471V36.742C333.563 36.5116 332.18 36.5116 331.028 36.5116C326.65 36.5116 322.733 37.4333 319.508 39.5069C316.281 41.5806 313.747 44.3456 311.904 48.0322C310.06 51.7188 309.139 56.0966 309.139 60.9352V96.649H300.383V96.4185Z" />
+            <path fill="#0f3933"
+              d="M98.2076 126.5L110.673 95.4734L83.8018 30.6494H93.498L111.089 74.4196C112.197 77.2828 113.628 80.7918 115.382 84.9465L119.538 74.2812L135.882 30.6494H145.163L107.626 126.5L98.2076 126.5Z" />
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="bar">
+      <div class="column">
+        <RouterLink class="logo" to="/" aria-label="Hyperliquid">
+          <img v-if="!onApps" class="logo" :src="srcFor('a0j6ey3g5tCiaXgIElavjeyF6Sw.gif')" alt="" />
+          <svg v-else class="bowtie" viewBox="18 42 140 116" aria-hidden="true">
+            <path fill="#03211c" d="M152.75393,98.33694c0,49.53839-30.41458,65.4366-46.54323,51.38164-13.13338-11.52047-17.05043-35.94411-36.86579-38.47859-25.11487-2.99537-27.419,30.41426-44.00855,30.41426-19.35459,0-23.04117-27.87978-23.04117-42.39574,0-14.74629,4.14741-34.7921,20.50659-34.7921,19.12413,0,20.27625,28.80147,44.23899,27.18856,23.7324-1.61291,24.19319-31.56639,39.86116-44.23897,13.59385-11.29016,45.852.69123,45.852,50.92094Z" />
+          </svg>
+        </RouterLink>
+        <div class="groups">
+          <div>
+            <p>Learn</p>
+            <RouterLink to="/tech">Tech</RouterLink>
+            <RouterLink to="/about-us">About</RouterLink>
+            <RouterLink to="/apps">Apps</RouterLink>
+            <RouterLink to="/news">News</RouterLink>
+          </div>
+          <div>
+            <p>Socials</p>
+            <a :href="links.twitter" target="_blank" rel="noopener noreferrer">X/Twitter</a>
+            <a :href="links.discord" target="_blank" rel="noopener noreferrer">Discord</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a :href="links.telegram" target="_blank" rel="noopener noreferrer">Telegram</a>
+          </div>
         </div>
       </div>
-      <p class="copy">{{ $t('footer.copyright') }}</p>
     </div>
   </footer>
 </template>
 
 <script setup>
-import { ref } from 'vue'
-import { useI18n } from 'vue-i18n'
-import { footerPrimary, footerSecondary, socials } from '@/data/content'
-import SocialIcon from '@/components/SocialIcon.vue'
-import { getTradeLinkAttrs } from '@/utils/tradeUrl'
+import { computed } from 'vue'
+import { useRoute } from 'vue-router'
+import { links } from '@/data/content'
 
-const { t } = useI18n()
+const route = useRoute()
+const onApps = computed(() => route.path === '/apps')
+const images = import.meta.glob('../assets/images/*.{png,webp,svg,gif,jpg,jpeg}', { eager: true, import: 'default' })
 
-const tradeLinkAttrs = getTradeLinkAttrs()
-
-const email = ref('')
-const sending = ref(false)
-const toast = ref('')
-
-function isExternal(href) {
-  return href.startsWith('http')
-}
-
-function subscribe() {
-  sending.value = true
-  setTimeout(() => {
-    sending.value = false
-    email.value = ''
-    toast.value = t('footer.subscribed')
-    setTimeout(() => (toast.value = ''), 3000)
-  }, 400)
+function srcFor(file) {
+  const hit = Object.entries(images).find(([key]) => key.endsWith('/' + file))
+  return hit?.[1]
 }
 </script>
 
 <style scoped>
-.footer {
+
+
+.column {
   position: relative;
-  overflow: hidden;
-  background: #000;
-  padding: 48px 0 16px;
+  width: min(1400px, 100%);
+  margin: 0 auto;
 }
 
-.top {
-  display: flex;
-  flex-direction: column;
-  gap: 48px;
+.wordmark-column {
+  border-left: 1px solid rgba(3, 33, 28, 0.12);
+  border-right: 1px solid rgba(3, 33, 28, 0.12);
 }
 
 .logo {
-  height: 24px;
-  width: auto; 
-  object-fit: contain;
-  object-position: left;
-}
-
-.tagline {
-  max-width: 474px;
-  color: #fff;
-  font-size: 24px;
-  font-weight: 300;
-  line-height: 1.2;
-}
-
-.launch {
-  width: fit-content;
-  padding: 10px 24px;
-}
-
-.socials {
-  display: flex;
-  gap: 12px;
-}
-
-.news {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.news p:first-child {
-  color: #fff;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.row {
-  display: flex;
-  max-width: 360px;
-  gap: 8px;
-}
-
-.field {
-  flex: 1;
-  min-width: 0;
-  border-radius: 999px;
-  padding: 1px;
-  background-image: linear-gradient(160deg, var(--color-brand), #666 50%);
-}
-
-.field input {
-  width: 100%;
-  border: 0;
-  border-radius: 999px;
-  background: var(--color-input);
-  color: #fff;
-  padding: 10px 16px;
-  font-size: 14px;
-}
-
-.toast {
-  color: var(--color-brand);
-  font-size: 13px;
-}
-
-.cols {
-  display: flex;
-  gap: 64px;
-}
-
-.cols a {
   display: block;
-  margin-bottom: 12px;
-  font-size: 14px;
-  color: var(--color-text-body);
+  width: 120px;
+  object-fit: contain;
+  mix-blend-mode: screen;
 }
 
-.cols a:hover {
+.bowtie {
+  display: block;
+  width: 78px;
+  height: 64px;
+  margin-top: 12px;
+}
+
+.footer.is-apps {
+  background: #072923;
+}
+
+.footer.is-apps .wordmark path {
+  fill: #97fce3;
+}
+
+.footer.is-apps .wordmark-column {
+  border-color: rgba(232, 244, 239, 0.18);
+}
+
+.footer.is-apps .bar {
+  background: #97fce3;
+  color: #03211c;
+}
+
+.footer.is-apps .groups p {
+  color: rgba(3, 33, 28, 0.45);
+}
+
+.footer.is-apps .groups a {
+  color: #03211c;
+}
+
+.footer.is-apps .groups a:hover {
+  color: #0b4b40;
+}
+
+/* .column::before,
+.column::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: rgba(3, 33, 28, 0.12);
+  pointer-events: none;
+} */
+
+.column::before {
+  left: 150px;
+}
+
+.column::after {
+  right: 150px;
+}
+
+.wordmark .column {
+  padding: 128px 30px 0;
+}
+
+
+.wordmark svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bar {
+  background: #0f3933;
   color: #fff;
+  margin-top: -6px;
 }
 
-.copy {
-  margin-top: 64px;
-  color: #fff;
-  font-size: 12px;
-}
-
-.brand-col {
+.bar .column {
   display: flex;
-  flex-direction: column;
-  gap: 20px;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+  min-height: 220px;
+  padding: 36px 190px 22px 20px;
+  border-color: rgba(232, 244, 239, 0.22);
 }
 
-@media (min-width: 640px) {
-  .logo {
-    height: 28px;
-  }
-
-  .tagline {
-    font-size: 40px;
-  }
-
-  .copy {
-    margin-top: 240px;
-    font-size: 14px;
-  }
+.bar .column::before,
+.bar .column::after {
+  background: rgba(232, 244, 239, 0.22);
 }
 
-@media (min-width: 1024px) {
-  .top {
-    flex-direction: row;
-    justify-content: space-between;
+.mark {
+  display: block;
+  margin-top: 8px;
+}
+
+.groups {
+  display: flex;
+  gap: 200px;
+}
+
+.groups p,
+.groups a {
+  display: block;
+  font-size: 12px;
+  font-weight: 560;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.groups p {
+  margin-bottom: 16px;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.groups a {
+  margin-top: 12px;
+  color: #fff;
+}
+
+.groups a:hover {
+  color: #97fce3;
+}
+
+@media (max-width: 700px) {
+  .column::before {
+    left: 52px;
+  }
+
+  .column::after {
+    right: 0;
+  }
+
+  .wordmark .column {
+    padding: 20px 16px 0;
+  }
+
+  .bar .column {
+    flex-direction: column;
+    padding: 28px 16px 48px;
+  }
+
+  .groups {
+    gap: 40px;
   }
 }
 </style>

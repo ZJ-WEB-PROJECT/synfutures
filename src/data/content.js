@@ -7,7 +7,7 @@ export const links = {
   },
   docs: 'https://docs.Cervanta.com/',
   blog: 'https://blog.Cervanta.com/',
-  discord: 'https://discord.com/invite/Cervanta',
+  discord: 'https://discord.com/invite/hyperliquid',
   twitter: 'https://x.com/CervantaDefi',
   linkedin: 'https://www.linkedin.com/company/Cervanta/',
   telegram: 'https://t.me/Cervanta_Defi',

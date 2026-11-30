@@ -1,25 +1,22 @@
 <template>
   <div>
-    <HeroSection />
-    <FeaturesSection />
-    <HowItWorks />
-    <MarketsStats />
-    <BackedBy />
-    <CtaSection />
-    <FaqSection />
+    <Home1 />
+    <Home2 />
+    <Home3 />
+    <Home4 />
+    <!-- <BackedBy /> -->
+    <!-- <CtaSection /> -->
+    <!-- <FaqSection /> -->
   </div>
 </template>
 
 <script setup>
 import { onMounted, watch } from 'vue'
 import { useRoute } from 'vue-router'
-import HeroSection from '@/components/home/HeroSection.vue'
-import FeaturesSection from '@/components/home/FeaturesSection.vue'
-import HowItWorks from '@/components/home/HowItWorks.vue'
-import MarketsStats from '@/components/home/MarketsStats.vue'
-import BackedBy from '@/components/home/BackedBy.vue'
-import CtaSection from '@/components/home/CtaSection.vue'
-import FaqSection from '@/components/home/FaqSection.vue'
+import Home1 from '@/components/home/Home1.vue'
+import Home2 from '@/components/home/Home2.vue'
+import Home3 from '@/components/home/Home3.vue'
+import Home4 from '@/components/home/Home4.vue'
 
 const route = useRoute()
 

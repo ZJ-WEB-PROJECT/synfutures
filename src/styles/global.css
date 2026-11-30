@@ -37,11 +37,11 @@ html {
 html,
 body {
   min-height: 100%;
-  background: var(--color-base);
   color: var(--color-text-body);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  background: #f8f9f9;
 }
 
 img,
@@ -73,7 +73,6 @@ ul {
 
 .app-shell {
   min-height: 100vh;
-  background: var(--color-base);
 }
 
 main {
