@@ -46,7 +46,7 @@ const router = createRouter({
 })
 
 router.afterEach((to) => {
-  document.title = i18n.global.t(to.meta.titleKey || 'meta.homeTitle')
+  // document.title = i18n.global.t(to.meta.titleKey || 'meta.homeTitle')
   document.documentElement.lang = i18n.global.locale.value
 })
 
