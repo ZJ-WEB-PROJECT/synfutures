@@ -192,14 +192,36 @@ h2 {
 }
 
 @media (max-width: 800px) {
+  .column {
+    border-right: 0;
+    border-left: 0;
+  }
+
+  .stage {
+    min-height: 380px;
+    padding: 0;
+  }
+
+  h2 {
+    right: 20px;
+    bottom: 28px;
+    left: 20px;
+    max-width: none;
+    font-size: 26px;
+  }
+
   .grid {
-    grid-template-columns: 1fr;
-    margin: 0 16px;
+    display: block;
+    margin: 0;
   }
 
   .grid li,
+  .grid li:nth-child(4n),
   .grid li:nth-child(-n + 3),
   .grid li:nth-child(3n) {
+    width: 100%;
+    min-height: 0;
+    padding: 28px 20px 32px;
     border-top: 1px solid rgba(232, 244, 239, 0.18);
     border-right: 0;
   }
@@ -208,27 +230,13 @@ h2 {
     border-top: 0;
   }
 
+  .grid li:nth-child(4n) .body,
+  .body {
+    max-width: none;
+  }
+
   .empty {
     display: none;
-  }
-
-  .stage {
-    min-height: 320px;
-    padding: 32px 16px 28px;
-  }
-
-  .mark {
-    width: 100%;
-  }
-}
-
-@media (max-width: 700px) {
-  .column::before {
-    left: 52px;
-  }
-
-  .column::after {
-    right: 0;
   }
 }
 </style>

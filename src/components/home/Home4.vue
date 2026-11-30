@@ -256,7 +256,10 @@ h2 {
   border-top: 1px solid rgba(3, 33, 28, 0.1);
   color: #03211c;
   padding: 0 80px;
+}
 
+.news a:hover {
+  background: #eceeee;
 }
 
 .meta {
@@ -331,6 +334,10 @@ h2 {
   text-align: left;
 }
 
+.questions button:hover {
+  background: #eceeee;
+}
+
 .questions svg {
   flex: none;
   color: rgba(3, 33, 28, 0.35);
@@ -352,23 +359,89 @@ h2 {
 }
 
 @media (max-width: 700px) {
-  .column { padding: 48px 0 72px; }
-  .column::before { left: 52px; }
-  .column::after { right: 0; }
+  .column {
+    padding: 36px 0 48px;
+    border-right: 0;
+    border-left: 0;
+  }
+
+  .column::before,
+  .column::after {
+    display: none;
+  }
+
+  .pd-80 {
+    padding: 0;
+  }
+
   .security,
   .news,
   .faq {
-    margin-left: 16px;
-    margin-right: 16px;
+    margin-left: 20px;
+    margin-right: 20px;
   }
-  .news a,
+
+  .planet {
+    width: 150px;
+    height: 150px;
+    margin: 4px auto 20px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .copy {
+    font-size: 16px;
+  }
+
+  .news {
+    margin-top: 64px;
+  }
+
+  .news a:not(.read-all) {
+    grid-template-columns: minmax(0, 1fr) 16px;
+    align-items: start;
+    gap: 8px 12px;
+    min-height: 0;
+    padding: 18px 0;
+  }
+
+  .news a:not(.read-all) .title {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 20px;
+  }
+
+  .news a:not(.read-all) .arrow {
+    grid-column: 2;
+    grid-row: 1;
+    margin-top: 4px;
+  }
+
+  .news a:not(.read-all) .meta {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
   .read-all {
     grid-template-columns: 1fr 16px;
-    gap: 8px;
+    min-height: 56px;
+    padding: 16px 0;
   }
-  .meta { grid-column: 1 / -1; }
-  .read-all { grid-template-columns: 1fr 16px; }
-  h2 { font-size: 28px; }
+
+  .stripe {
+    height: 72px;
+    margin-top: 56px;
+  }
+
+  .faq {
+    margin-top: 48px;
+  }
+
+  .questions article {
+    border-radius: 16px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

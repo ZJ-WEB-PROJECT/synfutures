@@ -105,6 +105,7 @@ function srcFor(file) {
   margin-top: 12px;
 }
 
+
 .footer.is-apps {
   background: #072923;
 }
@@ -228,17 +229,26 @@ function srcFor(file) {
     right: 0;
   }
 
+  .wordmark-column {
+    border-right: 0;
+    border-left: 0;
+  }
+
   .wordmark .column {
-    padding: 20px 16px 0;
+    padding: 200px 8px 0;
+  }
+
+  .bar .logo {
+    display: none;
   }
 
   .bar .column {
-    flex-direction: column;
-    padding: 28px 16px 48px;
+    padding: 28px 20px 40px;
   }
 
   .groups {
-    gap: 40px;
+    width: 100%;
+    gap: 64px;
   }
 }
 </style>

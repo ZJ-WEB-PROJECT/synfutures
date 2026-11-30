@@ -260,7 +260,6 @@ h1 {
 
 .list a {
   padding: 24px 20px;
-  border-radius: 16px;
 }
 
 .list a:hover {
@@ -420,56 +419,101 @@ h1 {
 }
 
 @media (max-width: 700px) {
-  .column::before {
-    left: 52px;
+  .columns {
+    border-right: 0;
+    border-left: 0;
   }
 
+  .column::before,
   .column::after {
-    right: 0;
+    display: none;
   }
 
   .hero,
-  .press,
-  .articles {
-    grid-template-columns: 1fr;
+  .press {
+    display: block;
   }
 
   .hero {
     min-height: 0;
-    padding: 32px 16px 40px 68px;
+    padding: 28px 20px 32px;
   }
 
-  .hero .kicker,
+  .hero .kicker {
+    padding-left: 0;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  .press {
+    padding-top: 28px;
+  }
+
   .press .kicker,
   .articles .kicker {
-    padding-left: 0;
+    padding: 8px 20px 0;
   }
 
   .list,
   .article-body {
-    margin-right: 16px;
+    margin-right: 0;
+  }
+
+  .list {
+    padding: 20px 20px 0;
   }
 
   .list a,
   .load-row {
-    grid-template-columns: 1fr auto;
-    padding-right: 0;
+    grid-template-columns: minmax(0, 1fr) 16px;
+    gap: 12px;
+    align-items: start;
+    padding: 22px 0;
+  }
+
+  .list a .title {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 18px;
+  }
+
+  .list a svg,
+  .load-row svg {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: start;
+    margin-top: 4px;
   }
 
   .meta {
+    grid-column: 1 / -1;
+    grid-row: 2;
     justify-items: start;
     text-align: left;
   }
 
-  .title,
-  .card-title {
-    grid-column: 1 / -1;
+  .articles {
+    padding-bottom: 56px;
   }
 
-  .list svg,
-  .load-row svg {
-    grid-column: 2;
-    grid-row: 1;
+  .article-body {
+    padding: 0 20px;
+  }
+
+  .cards {
+    gap: 36px;
+    padding-top: 20px;
+  }
+
+  .cards img {
+    border-radius: 16px;
+  }
+
+  .tags span,
+  .tags time {
+    border: 1px solid rgba(3, 33, 28, 0.12);
   }
 }
 </style>

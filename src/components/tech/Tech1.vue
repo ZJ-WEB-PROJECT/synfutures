@@ -5,13 +5,16 @@
         <p class="kicker">Tech</p>
         <div class="hero-copy">
           <h1>
-            Hyperliquid is a layer one blockchain purpose-built for finance. The network supports 200,000 transactions per
+            Hyperliquid is a layer one blockchain purpose-built for finance. The network supports 200,000 transactions
+            per
             second.
           </h1>
-          <a class="pill" href="https://hyperliquid.gitbook.io/hyperliquid-docs" target="_blank" rel="noopener noreferrer">
+          <a class="pill" href="https://hyperliquid.gitbook.io/hyperliquid-docs" target="_blank"
+            rel="noopener noreferrer">
             Read the docs
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
-              <path d="M4.5 11.5 11.5 4.5M6.5 4.5h5v5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M4.5 11.5 11.5 4.5M6.5 4.5h5v5" fill="none" stroke="currentColor" stroke-width="1.4"
+                stroke-linecap="round" stroke-linejoin="round" />
             </svg>
           </a>
         </div>
@@ -47,7 +50,8 @@
           <a class="pill" href="/#security">
             Learn more
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
-              <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                stroke-linejoin="round" />
             </svg>
           </a>
         </div>
@@ -60,7 +64,8 @@
           <span class="name">{{ item.name }}</span>
           <span class="host">{{ item.host }}</span>
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
-            <path d="M4.5 11.5 11.5 4.5M6.5 4.5h5v5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M4.5 11.5 11.5 4.5M6.5 4.5h5v5" fill="none" stroke="currentColor" stroke-width="1.4"
+              stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </a>
       </div>
@@ -137,8 +142,13 @@ const explorers = [
   pointer-events: none;
 }
 
-.column::before { left: 150px; }
-.column::after { right: 150px; }
+.column::before {
+  left: 150px;
+}
+
+.column::after {
+  right: 150px;
+}
 
 .kicker {
   color: rgba(3, 33, 28, 0.4);
@@ -193,7 +203,9 @@ h1 {
   white-space: nowrap;
 }
 
-.pill:hover { background: #dcdee0; }
+.pill:hover {
+  background: #dcdee0;
+}
 
 .arch {
   display: grid;
@@ -215,6 +227,11 @@ h1 {
 .layers article {
   padding: 28px 36px 32px 40px;
   border-top: 1px solid rgba(3, 33, 28, 0.12);
+}
+
+.layers article:hover {
+  background: #eceeee;
+  cursor: pointer;
 }
 
 .layers header {
@@ -270,10 +287,8 @@ h2 {
 .security {
   position: relative;
   display: grid;
-  justify-items: center;
-  padding: 28px 150px 80px;
-  border-bottom: 1px solid rgba(3, 33, 28, 0.12);
-  text-align: center;
+  padding: 28px 150px 80px 230px;
+  /* border-bottom: 1px solid rgba(3, 33, 28, 0.12); */
 }
 
 .planet {
@@ -282,10 +297,12 @@ h2 {
   object-fit: contain;
 }
 
-.security .kicker { margin-top: 12px; }
+.security .kicker {
+  margin-top: 42px;
+}
 
 .lead {
-  max-width: 640px;
+  max-width: 80%;
   margin-top: 18px;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   font-size: clamp(26px, 3vw, 36px);
@@ -294,23 +311,38 @@ h2 {
   line-height: 1.2;
 }
 
-.security .pill { margin: 28px 0 0; }
+.security .pill {
+  margin: 58px 0 0;
+}
 
-.explorers { padding: 56px 150px 120px; }
+.explorers {
+  padding: 56px 150px 120px;
+}
 
-.explorers .kicker { margin-bottom: 28px; }
+.explorers .kicker {
+  margin-bottom: 28px;
+  padding: 0 0 0 80px;
+
+}
 
 .explorers a {
   display: grid;
   grid-template-columns: 36px minmax(160px, 1fr) minmax(160px, 1fr) 16px;
   align-items: center;
   gap: 18px;
-  padding: 18px 8px;
+  padding: 18px 80px 18px 80px;
   border-top: 1px solid rgba(3, 33, 28, 0.12);
   color: #03211c;
 }
 
-.explorers a:last-child { border-bottom: 1px solid rgba(3, 33, 28, 0.12); }
+.explorers a:hover {
+  background: #eceeee;
+  cursor: pointer;
+}
+
+.explorers a:last-child {
+  border-bottom: 1px solid rgba(3, 33, 28, 0.12);
+}
 
 .explorers img {
   width: 36px;
@@ -319,7 +351,10 @@ h2 {
   object-fit: cover;
 }
 
-.name { font-size: 16px; font-weight: 560; }
+.name {
+  font-size: 16px;
+  font-weight: 560;
+}
 
 .host {
   color: rgba(3, 33, 28, 0.45);
@@ -330,33 +365,139 @@ h2 {
   text-transform: uppercase;
 }
 
-.explorers svg { justify-self: end; opacity: 0.35; }
+.explorers svg {
+  justify-self: end;
+  opacity: 0.35;
+}
 
 @media (max-width: 900px) {
-  .arch { grid-template-columns: 1fr; }
-  .arch-copy { padding: 28px 16px 8px; }
-  .diagram { min-height: 420px; }
+  .arch {
+    grid-template-columns: 1fr;
+  }
+
+  .arch-copy {
+    padding: 28px 16px 8px;
+  }
+
+  .diagram {
+    min-height: 420px;
+  }
 }
 
 @media (max-width: 700px) {
-  .column::before { left: 52px; }
-  .column::after { right: 0; }
-
-  .hero,
-  .arch {
-    grid-template-columns: 1fr;
-    padding-left: 16px;
-    padding-right: 16px;
+  .columns {
+    border-right: 0;
+    border-left: 0;
   }
 
-  .hero { padding-top: 48px; padding-bottom: 40px; }
-  .hero .kicker,
-  .arch .kicker { padding: 0 0 16px; margin-bottom: 8px; }
-  .arch-copy { padding-left: 16px; padding-right: 16px; }
-  .layers article { padding-right: 0; }
-  .security,
-  .explorers { padding-left: 16px; padding-right: 16px; }
-  .explorers a { grid-template-columns: 36px 1fr 16px; }
-  .host { display: none; }
+  .column::before,
+  .column::after {
+    display: none;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 28px 20px 36px;
+  }
+
+  .hero .kicker {
+    padding: 0 0 18px;
+    margin: 0;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  .hero-copy .pill,
+  .security .pill {
+    height: 44px;
+    margin: 24px 0 0;
+    padding: 0 16px;
+    border-radius: 14px;
+    font-size: 12px;
+  }
+
+  .arch {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .diagram {
+    order: -1;
+    min-height: 340px;
+  }
+
+  .arch-copy {
+    padding: 0;
+  }
+
+  .arch .kicker {
+    display: none;
+  }
+
+  .layers article {
+    padding: 26px 20px 28px;
+  }
+
+  .layers header {
+    align-items: flex-start;
+  }
+
+  h2 {
+    font-size: 32px;
+  }
+
+  .layers p {
+    max-width: none;
+    font-size: 16px;
+  }
+
+  .security {
+    padding: 8px 20px 28px;
+  }
+
+  .planet {
+    width: 150px;
+    height: 120px;
+    margin: 0;
+    object-position: left center;
+  }
+
+  .security .kicker {
+    margin-top: 4px;
+  }
+
+  .lead {
+    max-width: none;
+    margin-top: 14px;
+    font-size: 28px;
+  }
+
+  .explorers {
+    padding: 8px 0 56px;
+  }
+
+  .explorers .kicker {
+    margin-bottom: 8px;
+    padding: 0 20px;
+  }
+
+  .explorers a {
+    grid-template-columns: 40px minmax(0, 1fr) 16px;
+    gap: 14px;
+    padding: 16px 20px;
+  }
+
+  .explorers svg {
+    width: 14px;
+    height: 14px;
+    max-width: none;
+  }
+
+  .host {
+    display: none;
+  }
 }
 </style>

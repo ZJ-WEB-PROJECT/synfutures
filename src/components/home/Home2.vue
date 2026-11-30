@@ -16,7 +16,7 @@
           <img class="mark" :src="srcFor('a0j6ey3g5tCiaXgIElavjeyF6Sw.gif')" alt="" />
         </span>
         <p class="eyebrow">STAY IN CONTROL OF YOUR OWN FINANCES</p>
-        <h2>BTC, S&amp;P 500, oil, FX, and other assets - available<br>24/7.</h2>
+        <h2>BTC, S&amp;P 500, oil, FX, and other assets - available <br>24/7.</h2>
         <a class="trade" href="https://app.hyperliquid.xyz/trade" target="_blank" rel="noopener noreferrer">
           Trade
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
@@ -359,6 +359,10 @@ h2 {
   color: #03211c;
 }
 
+.apps li:hover{
+  background: #eceeee;
+}
+
 .app-icon,
 .stack img {
   width: 32px;
@@ -457,17 +461,119 @@ h2 {
 
 @media (max-width: 700px) {
   .panel {
-    padding: 0 16px 72px;
+    padding: 0 0 56px;
+    border-right: 0;
+    border-left: 0;
   }
-  .panel::before { left: 52px; }
-  .panel::after { right: 0; }
+
+  .panel::before,
+  .panel::after {
+    display: none;
+  }
+
+  .metrics {
+    gap: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .metrics li {
+    padding: 22px 16px 20px;
+  }
+
+  .metrics li:nth-child(odd) {
+    border-right: 1px solid rgba(3, 33, 28, 0.12);
+  }
+
+  .metrics li:nth-child(-n + 2) {
+    border-bottom: 1px solid rgba(3, 33, 28, 0.12);
+  }
+
+  .value {
+    font-size: 26px;
+  }
+
+  .promo {
+    margin: 48px 20px 0;
+  }
+
+  .mark-wrap {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+  }
+
+  h2 br {
+    display: none;
+  }
+
+  h2 {
+    font-size: 32px;
+  }
+
+  .ticker {
+    position: relative;
+    z-index: 2;
+    margin-top: 36px;
+    margin-bottom: -42px;
+    border-top: 0;
+  }
+
+  .ticker-card {
+    min-width: 132px;
+    padding: 12px 14px;
+    background: transparent;
+  }
+
+  .apps-label {
+    margin-top: 8px;
+    padding: 28px 20px 4px;
+  }
+
+  .apps {
+    margin-top: 8px;
+  }
+
   .app-host {
     display: none;
   }
 
   .apps a,
   .all-apps {
-    grid-template-columns: 36px 1fr 16px;
+    grid-template-columns: 40px minmax(0, 1fr) 16px;
+    gap: 14px;
+    min-height: 68px;
+    padding: 12px 20px;
+  }
+
+  .apps a.all-apps {
+    grid-template-columns: minmax(0, 1fr) 16px;
+  }
+
+  .all-apps .stack,
+  .all-apps .app-name {
+    display: none;
+  }
+
+  .all-apps .app-host {
+    display: block;
+    color: rgba(3, 33, 28, 0.45);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+  }
+
+  .builder {
+    margin: 48px 20px 0;
+  }
+
+  .particles {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+  }
+
+  .body {
+    font-size: 16px;
   }
 }
 </style>

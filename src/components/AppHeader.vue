@@ -68,19 +68,33 @@
         <button v-else type="button" class="chip trade">{{ $t('nav.trade') }}</button>
         <button type="button" class="chip menu-btn" :aria-expanded="open" :aria-label="$t('nav.toggleMenu')"
           @click="open = !open">
-          <span></span>
-          <span></span>
+          <template v-if="open">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+            </svg>
+          </template>
+          <template v-else>
+            <span></span>
+            <span></span>
+            <span></span>
+          </template>
         </button>
       </div>
     </div>
 
     <div v-if="open" class="drawer">
+      <RouterLink class="drawer-link" to="/" :class="{ 'is-on': route.path === '/' }" @click="open = false">Home</RouterLink>
       <template v-for="item in links" :key="`m-${item.label}`">
         <RouterLink custom :to="item.to" v-slot="{ href, navigate }">
-          <a :class="{ 'is-on': isOn(item) }" :href="href" @click="onNav($event, navigate)">{{ item.label }}</a>
+          <a class="drawer-link" :class="{ 'is-on': isOn(item) }" :href="href" @click="onNav($event, navigate)">{{ item.label }}</a>
         </RouterLink>
       </template>
-      <a :href="docsHref" target="_blank" rel="noreferrer" @click="open = false">{{ $t('nav.build') }}</a>
+      <div class="drawer-actions">
+        <a v-if="tradeLinkAttrs.href" class="drawer-trade" :href="tradeLinkAttrs.href" :target="tradeLinkAttrs.target"
+          :rel="tradeLinkAttrs.rel" @click="open = false">{{ $t('nav.trade') }}</a>
+        <button v-else type="button" class="drawer-trade" @click="open = false">{{ $t('nav.trade') }}</button>
+        <a class="drawer-build" :href="docsHref" target="_blank" rel="noreferrer" @click="open = false">{{ $t('nav.build') }}</a>
+      </div>
     </div>
   </header>
 </template>
@@ -201,9 +215,7 @@ function isOn(item) {
 }
 
 .nav-link.is-on,
-.nav-link.is-on:hover,
-.drawer a.is-on,
-.drawer a.is-on:hover {
+.nav-link.is-on:hover {
   background: #97fce3;
 }
 
@@ -226,24 +238,51 @@ function isOn(item) {
 
 .header.is-apps .nav-link.is-on,
 .header.is-apps .nav-link.is-on:hover,
-.header.is-apps .drawer a.is-on,
-.header.is-apps .drawer a.is-on:hover,
 .header.is-apps .trade,
-.header.is-apps .trade:hover {
+.header.is-apps .trade:hover,
+.header.is-apps .drawer-trade,
+.header.is-apps .drawer-trade:hover {
   background: #97fce3;
   color: #03211c;
 }
 
 .header.is-apps .drawer {
+  gap: 0;
+  padding: 6px 0 12px;
   background: #12352f;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
 }
 
-.header.is-apps .drawer a {
-  color: rgba(255, 255, 255, 0.78);
+.header.is-apps .drawer-link {
+  background: transparent;
+  color: #fff;
+  border-bottom-color: rgba(244, 251, 248, 0.16);
 }
 
-.header.is-apps .drawer a:hover {
-  background: #18443c;
+.header.is-apps .drawer-link:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.header.is-apps .drawer-actions {
+  margin-top: 14px;
+  padding: 0 12px;
+}
+
+.header.is-apps .drawer-trade,
+.header.is-apps .drawer-build {
+  border-radius: 14px;
+}
+
+.header.is-apps .drawer-build,
+.header.is-apps .drawer-build:hover {
+  background: #fff;
+  color: #03211c;
+}
+
+.header.is-apps .drawer-build:hover {
+  background: #f4f6f6;
 }
 
 .trade {
@@ -276,7 +315,8 @@ function isOn(item) {
 }
 
 @media (max-width: 860px) {
-  .nav-link {
+  .nav-link,
+  .trade {
     display: none;
   }
 
@@ -284,29 +324,81 @@ function isOn(item) {
     display: inline-flex;
   }
 
+  .menu-btn svg {
+    width: 16px;
+    height: 16px;
+    max-width: none;
+  }
+
   .drawer {
     display: flex;
     flex-direction: column;
-    gap: 4px;
-    margin-top: 8px;
-    padding: 8px;
-    border-radius: 16px;
-    background: #e8eaea;
+    gap: 6px;
+    margin-top: 10px;
+    border-radius: 22px;
+    background: rgba(232, 234, 234, 0.86);
+    box-shadow: 0 16px 40px rgba(3, 33, 28, 0.08);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
   }
 
-  .drawer a {
+  .drawer-link,
+  .drawer-trade,
+  .drawer-build {
     display: flex;
     align-items: center;
-    height: 40px;
-    padding: 0 12px;
-    border-radius: 10px;
+    /* border-radius: 14px; */
     color: #03211c;
-    font-size: 14px;
-    font-weight: 560;
   }
 
-  .drawer a:hover {
-    background: #dcdee0;
+  .drawer-link {
+    height: 52px;
+    padding: 0 16px;
+    /* background: rgba(255, 255, 255, 0.72); */
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    text-transform: none;
+    border-bottom: 1px solid rgb(248, 249, 249);
+  }
+
+  .drawer-link:hover {
+    background: #fff;
+  }
+
+  .drawer-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px;
+    margin-top: 4px;
+  }
+
+  .drawer-trade,
+  .drawer-build {
+    justify-content: center;
+    height: 48px;
+    font-size: 13px;
+    font-weight: 560;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .drawer-trade {
+    background: #97fce3;
+  }
+
+  .drawer-trade:hover {
+    background: #74f6d4;
+  }
+
+  .drawer-build {
+    min-width: 92px;
+    padding: 0 18px;
+    background: #fff;
+  }
+
+  .drawer-build:hover {
+    background: #f4f6f6;
   }
 }
 

@@ -260,6 +260,41 @@ const logos = files
   }
 }
 
+@media (max-width: 700px) {
+  .hero {
+    padding-top: 12px;
+  }
+
+  .grid {
+    gap: 18px;
+    padding: 0 20px 24px;
+  }
+
+  .title {
+    max-width: none;
+    font-size: 44px;
+  }
+
+  .aside {
+    max-width: 320px;
+  }
+
+  .lede {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  .strip {
+    padding: 8px 0 20px;
+  }
+
+  #hero-image,
+  .framer-16lhclm,
+  .framer-17dm7gv-container {
+    height: 210px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .track {
     animation: none;

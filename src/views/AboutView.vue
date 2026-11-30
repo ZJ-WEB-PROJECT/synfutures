@@ -15,17 +15,19 @@
       <img class="hero-photo" :src="srcFor('xdW8Syt1r9PdLdfm8vcz1Vfw1wo.webp')"
         alt="Hyperliquid artwork display in front of large windows and greenery" />
 
-      <article id="local-communities" class="block">
+      <article id="local-communities" class="block-1">
         <p class="num">01</p>
-        <h2>Local communities</h2>
-        <div class="copy">
-          <p>
-            Hyperliquid’s grassroots community organizes events across the world, led primarily by
-            <a href="https://www.hypurr.co/" target="_blank" rel="noopener noreferrer">Hypurr Collective</a>
-            and
-            <a href="https://hlglobal.xyz/" target="_blank" rel="noopener noreferrer">HL Global</a>.
-            Local meetups, conferences, and developer gatherings have taken place in 20+ countries.
-          </p>
+        <div class="content-1">
+          <h2>Local communities</h2>
+          <div class="copy">
+            <p>
+              Hyperliquid’s grassroots community organizes events across the world, led primarily by
+              <a href="https://www.hypurr.co/" target="_blank" rel="noopener noreferrer">Hypurr Collective</a>
+              and
+              <a href="https://hlglobal.xyz/" target="_blank" rel="noopener noreferrer">HL Global</a>.
+              Local meetups, conferences, and developer gatherings have taken place in 20+ countries.
+            </p>
+          </div>
         </div>
       </article>
 
@@ -92,11 +94,12 @@
                   stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </a>
-            <RouterLink to="/apps">
+            <RouterLink class="all" to="/apps">
               <span class="stack">
                 <img v-for="file in appIcons" :key="file" :src="srcFor(file)" alt="" />
               </span>
-              <span>All apps</span>
+              <span class="all-desktop">All apps</span>
+              <span class="all-mobile">View all apps</span>
               <svg class="arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
                 <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"
                   stroke-linecap="round" stroke-linejoin="round" />
@@ -313,6 +316,7 @@ h1 {
 
 .marks a:hover img {
   opacity: 0.85;
+  filter: grayscale(0);
 }
 
 .hero-photo {
@@ -331,9 +335,17 @@ h1 {
   scroll-margin-top: 88px;
 }
 
+.block-1 {
+  padding: 30px 150px 80px 30px;
+}
+
 .block .header {
   padding: 28px 0 0 28px;
+}
 
+.content-1 {
+  display: grid;
+  grid-template-columns: 2fr 2fr;
 }
 
 .block+.block,
@@ -367,8 +379,17 @@ h2 {
 }
 
 .copy a {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  padding: 0 2px;
+  border-radius: 2px;
+  background-color: rgba(68, 114, 89, 0.12);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  color: #447259;
+  text-decoration: none;
+}
+
+.copy a:hover {
+  background-color: rgba(151, 252, 227, 0.55);
 }
 
 .bento {
@@ -416,6 +437,7 @@ h2 {
   gap: 16px;
   padding: 20px 0;
   border-top: 1px solid var(--line);
+  background: none;
   color: #03211c;
   text-decoration: none;
 }
@@ -536,6 +558,10 @@ h2 {
   transform: translateY(-50%);
 }
 
+.all-mobile {
+  display: none;
+}
+
 @media (max-width: 900px) {
 
   .hero,
@@ -567,30 +593,166 @@ h2 {
     grid-template-columns: 1fr 1fr;
     height: 180px;
   }
+
+  .block .header {
+    padding: 28px 0 0 0;
+  }
 }
 
 @media (max-width: 700px) {
-  .column::before {
-    left: 52px;
+  .columns {
+    border-right: 0;
+    border-left: 0;
   }
 
+  .column::before,
   .column::after {
-    right: 0;
+    display: none;
   }
 
-  .news a,
-  .apps a {
-    grid-template-columns: 1fr 16px;
+  .hero {
+    min-height: 0;
+    padding: 28px 20px 20px;
   }
 
-  .news a>span:first-child {
-    grid-column: 1 / -1;
+  h1 {
+    font-size: 40px;
+  }
+
+  .marks {
+    display: none;
+  }
+
+  .hero-photo {
+    height: 250px;
+    object-position: center;
+  }
+
+  .block,
+  .block-1 {
+    display: block;
+    padding: 28px 20px 36px;
+  }
+
+  .content-1 {
+    display: block;
+  }
+
+  .num {
+    display: block;
+    margin-bottom: 22px;
+  }
+
+  h2 {
+    padding-top: 0;
+    font-size: 32px;
+  }
+
+  .copy {
+    padding-top: 14px;
+  }
+
+  .copy p,
+  .apps a,
+  .news a {
+    font-size: 16px;
+  }
+
+  .bento {
+    gap: 12px;
+    padding: 0 16px 40px;
   }
 
   .bento .row,
   .bento .flip {
-    grid-template-columns: 1fr;
-    height: 200px;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+  }
+
+  .bento img {
+    height: 230px;
+    border-radius: 18px;
+  }
+
+  .news {
+    margin-top: 36px;
+  }
+
+  .news a {
+    grid-template-columns: minmax(0, 1fr) 16px;
+    align-items: start;
+    gap: 8px 12px;
+    padding: 16px 0;
+  }
+
+  .news .title {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 18px;
+  }
+
+  .news svg {
+    grid-column: 2;
+    grid-row: 1;
+    width: 14px;
+    height: 14px;
+    max-width: none;
+    margin-top: 4px;
+  }
+
+  .news a>span:first-child {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .copy .pill {
+    height: 44px;
+    margin-top: 22px;
+    padding: 0 16px;
+    border-radius: 14px;
+  }
+
+  .apps {
+    margin-top: 32px;
+  }
+
+  .apps a {
+    grid-template-columns: 40px minmax(0, 1fr) 16px;
+    min-height: 64px;
+    padding: 12px 0;
+  }
+
+  .apps svg {
+    width: 14px;
+    height: 14px;
+    max-width: none;
+  }
+
+  .apps a.all {
+    grid-template-columns: minmax(0, 1fr) 16px;
+  }
+
+  .apps a.all .stack,
+  .all-desktop {
+    display: none;
+  }
+
+  .all-mobile {
+    display: block;
+    color: rgba(3, 33, 28, 0.45);
+    font-size: 12px;
+    font-weight: 560;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .paw {
+    height: 220px;
+  }
+
+  .paw-anim {
+    width: 100%;
   }
 }
 </style>

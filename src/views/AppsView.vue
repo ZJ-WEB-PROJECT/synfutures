@@ -10,29 +10,15 @@
       </div>
 
       <div class="filters" role="tablist" aria-label="Categories">
-        <button
-          v-for="cat in categories"
-          :key="cat"
-          type="button"
-          role="tab"
-          :aria-selected="active === cat"
-          :class="{ on: active === cat }"
-          @click="active = cat"
-        >
+        <button v-for="cat in categories" :key="cat" type="button" role="tab" :aria-selected="active === cat"
+          :class="{ on: active === cat }" @click="active = cat">
           {{ cat }}
         </button>
       </div>
 
       <div ref="cloudEl" class="cloud">
-        <a
-          v-for="app in apps"
-          :key="app.name"
-          ref="nodes"
-          :href="app.href"
-          :data-category="app.category"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <a v-for="app in apps" :key="app.name" ref="nodes" :href="app.href" :data-category="app.category"
+          target="_blank" rel="noopener noreferrer">
           <img :src="srcFor(app.icon)" :alt="app.name" />
           <span>
             <strong>{{ app.name }}</strong>
@@ -125,16 +111,20 @@ function render() {
     const x3 = x1 * Math.cos(roll) - y2 * Math.sin(roll)
     const y3 = x1 * Math.sin(roll) + y2 * Math.cos(roll)
     const box = cloudEl.value
-    const rx = Math.min(560, ((box?.clientWidth || 1400) - 180) / 2)
-    const ry = Math.min(380, ((box?.clientHeight || 980) - 200) / 2)
+    const width = box?.clientWidth || 1400
+    const height = box?.clientHeight || 980
+    const narrow = width <= 700
+    const rx = narrow ? width * 0.56 : Math.min(560, (width - 180) / 2)
+    const ry = narrow ? Math.min(190, height * 0.38) : Math.min(380, (height - 200) / 2)
     const depth = (z2 + 1) / 2
     el.style.setProperty('--x', `${x3 * rx}px`)
     el.style.setProperty('--y', `${y3 * ry}px`)
     el.style.setProperty('--scale', (0.52 + depth * 0.72).toFixed(3))
-    el.style.setProperty('--fade', shown ? (0.14 + depth * 0.86).toFixed(3) : '0')
+    el.style.setProperty('--fade', (0.14 + depth * 0.86).toFixed(3))
     el.style.zIndex = String(Math.round(depth * 100))
     el.style.pointerEvents = shown && depth > 0.42 ? 'auto' : 'none'
     el.classList.toggle('is-front', shown && depth > 0.78)
+    el.classList.toggle('is-dim', !shown)
   })
 }
 
@@ -185,8 +175,13 @@ watch(active, render)
   pointer-events: none;
 }
 
-.column::before { left: 150px; }
-.column::after { right: 150px; }
+.column::before {
+  left: 150px;
+}
+
+.column::after {
+  right: 150px;
+}
 
 .hero {
   display: grid;
@@ -283,7 +278,17 @@ h1 {
 
 .cloud a.is-front span,
 .cloud a:hover span,
-.cloud a:focus-visible span { opacity: 1; }
+.cloud a:focus-visible span {
+  opacity: 1;
+}
+
+.cloud a.is-dim {
+  filter: brightness(0.2);
+}
+
+.cloud a.is-dim span {
+  opacity: 0;
+}
 
 .cloud strong {
   font-size: 14px;
@@ -306,19 +311,46 @@ h1 {
 }
 
 @media (max-width: 700px) {
-  .column::before { left: 52px; }
-  .column::after { right: 0; }
-
-  .hero,
-  .filters {
-    margin-right: 16px;
-    margin-left: 16px;
-    padding-right: 0;
-    padding-left: 0;
+  .columns {
+    border-right: 0;
+    border-left: 0;
   }
 
-  .hero { grid-template-columns: 1fr; }
-  .kicker { padding: 0 0 16px; }
-  .cloud { height: 720px; }
+  .column::before,
+  .column::after {
+    display: none;
+  }
+
+  .hero {
+    display: block;
+    margin: 0;
+    padding: 32px 20px 28px;
+  }
+
+  .kicker {
+    padding: 0 0 20px;
+  }
+
+  h1 {
+    max-width: none;
+    font-size: 32px;
+    line-height: 1.16;
+  }
+
+  .filters {
+    margin: 0;
+    gap: 8px;
+    padding: 16px 20px;
+  }
+
+  .cloud {
+    height: 500px;
+  }
+
+  .cloud a {
+    width: 72px;
+    height: 72px;
+    margin: -36px 0 0 -36px;
+  }
 }
 </style>

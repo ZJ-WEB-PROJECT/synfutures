@@ -174,38 +174,43 @@ li.active p {
   }
 
   .column {
-    padding: 24px 0 8px;
+    padding: 28px 0 36px;
+    border-right: 0;
+    border-left: 0;
   }
 
-  .column::before {
-    left: 52px;
-  }
-
+  .column::before,
   .column::after {
-    right: 0;
+    display: none;
+  }
+
+  .mark {
+    width: 148px;
+    height: 112px;
+    margin: 8px 0 28px 20px;
   }
 
   ol {
-    gap: 40px;
-    margin-left: 8px;
+    gap: 36px;
+    margin: 0 20px;
   }
 
   li {
     display: grid;
     grid-template-columns: 36px minmax(0, 1fr);
-    gap: 16px;
+    gap: 14px;
     padding-left: 0;
   }
 
   .num {
     position: static;
-    margin-top: 4px;
+    margin-top: 6px;
   }
 
   p {
     max-width: none;
-    padding-right: 8px;
-    font-size: 28px;
+    padding-right: 0;
+    font-size: 26px;
   }
 }
 
