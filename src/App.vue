@@ -58,7 +58,13 @@ import AppFooter from '@/components/AppFooter.vue'
 import { useCustomerService } from '@/utils/useCustomerService'
 
 const route = useRoute()
-const isDocs = computed(() => route.path.startsWith('/docs') || route.path.startsWith('/guide'))
+
+function pathIsDocs(path = '') {
+  return path.startsWith('/docs') || path.startsWith('/guide')
+}
+
+// Prefer location on first paint so header/footer never flash during guide/docs redirects.
+const isDocs = computed(() => pathIsDocs(route.path) || pathIsDocs(window.location.pathname))
 const { openCustomerService, closeCustomerService, customerServiceUrl } = useCustomerService()
 const csFrame = ref(null)
 
