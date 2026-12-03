@@ -9,7 +9,8 @@
             per
             second.
           </h1>
-          <a class="pill" href="https://hyperliquid.gitbook.io/hyperliquid-docs" target="_blank"
+          <a v-if="docsLinkAttrs.href" class="pill" :href="docsLinkAttrs.href" :target="docsLinkAttrs.target"
+            :rel="docsLinkAttrs.rel">
             rel="noopener noreferrer">
             Read the docs
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
@@ -74,6 +75,9 @@
 </template>
 
 <script setup>
+import { getDocsLinkAttrs } from '@/utils/docsUrl'
+
+const docsLinkAttrs = getDocsLinkAttrs()
 const images = import.meta.glob('../../assets/images/*.{png,webp,svg,gif,jpg,jpeg}', { eager: true, import: 'default' })
 
 function srcFor(file) {

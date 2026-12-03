@@ -49,13 +49,13 @@
             <RouterLink to="/apps">Apps</RouterLink>
             <RouterLink to="/news">News</RouterLink>
           </div>
-          <div>
+          <!-- <div>
             <p>Socials</p>
             <a :href="links.twitter" target="_blank" rel="noopener noreferrer">X/Twitter</a>
             <a :href="links.discord" target="_blank" rel="noopener noreferrer">Discord</a>
             <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a :href="links.telegram" target="_blank" rel="noopener noreferrer">Telegram</a>
-          </div>
+          </div> -->
         </div>
       </div>
     </div>

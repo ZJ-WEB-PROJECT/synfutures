@@ -17,7 +17,8 @@
         </span>
         <p class="eyebrow">STAY IN CONTROL OF YOUR OWN FINANCES</p>
         <h2>BTC, S&amp;P 500, oil, FX, and other assets - available <br>24/7.</h2>
-        <a class="trade" href="https://app.hyperliquid.xyz/trade" target="_blank" rel="noopener noreferrer">
+        <a v-if="tradeLinkAttrs.href" class="trade" :href="tradeLinkAttrs.href" :target="tradeLinkAttrs.target"
+          :rel="tradeLinkAttrs.rel">
           Trade
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
             <path d="M4.5 11.5 11.5 4.5M6.5 4.5h5v5" fill="none" stroke="currentColor" stroke-width="1.4"
@@ -49,7 +50,7 @@
 
       <div class="shot">
         <img class="art" :src="srcFor('s5jGaCyUQhvPIgTSowfVK2lBI.webp')" alt="" />
-        <img class="screen" :src="srcFor('rgMexOrPsYctoC9CivybDI3BQ.png')" alt="Hyperliquid app" />
+        <!-- <img class="screen" :src="srcFor('rgMexOrPsYctoC9CivybDI3BQ.png')" alt="Hyperliquid app" /> -->
       </div>
 
       <p class="apps-label">OTHER APPS</p>
@@ -93,7 +94,8 @@
           without developing the backend. Similar to AWS for cloud infrastructure, builders own their users, while
           Hyperliquid provides the underlying liquidity and execution.
         </p>
-        <a class="build" href="https://hyperliquid.gitbook.io/hyperliquid-docs" target="_blank"
+        <a v-if="docsLinkAttrs.href" class="build" :href="docsLinkAttrs.href" :target="docsLinkAttrs.target"
+          :rel="docsLinkAttrs.rel">
           rel="noopener noreferrer">
           Start building
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
@@ -107,6 +109,9 @@
 </template>
 
 <script setup>
+import { getTradeLinkAttrs } from '@/utils/tradeUrl'
+
+const tradeLinkAttrs = getTradeLinkAttrs()
 const images = import.meta.glob('../../assets/images/*.{png,webp,svg,gif,jpg,jpeg}', { eager: true, import: 'default' })
 
 function srcFor(file) {

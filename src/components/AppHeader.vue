@@ -102,11 +102,10 @@
 <script setup>
 import { ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
-import { links as siteLinks } from '@/data/content'
 import { getTradeLinkAttrs } from '@/utils/tradeUrl'
 
 const tradeLinkAttrs = getTradeLinkAttrs()
-const docsHref = siteLinks.docs
+const docsHref = '/guide'
 const route = useRoute()
 const open = ref(false)
 
