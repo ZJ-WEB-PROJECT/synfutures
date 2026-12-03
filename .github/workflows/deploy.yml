@@ -64,3 +64,11 @@ jobs:
             ${{ env.BUILD_OUTPUT }}/ \
             ${{ env.DEPLOY_USER }}@${{ env.DEPLOY_HOST }}:${{ env.DEPLOY_PATH }}
 
+      - name: Ensure nginx SPA fallback
+        run: |
+          rsync -avz -e "ssh -p ${{ env.DEPLOY_PORT }}" \
+            scripts/ensure-spa-fallback.sh \
+            ${{ env.DEPLOY_USER }}@${{ env.DEPLOY_HOST }}:/tmp/ensure-spa-fallback.sh
+          ssh -p ${{ env.DEPLOY_PORT }} ${{ env.DEPLOY_USER }}@${{ env.DEPLOY_HOST }} \
+            "bash /tmp/ensure-spa-fallback.sh '${{ env.DEPLOY_PATH }}' 'bbhyperliquid.cam'"
+
