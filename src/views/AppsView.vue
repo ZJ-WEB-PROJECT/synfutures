@@ -17,7 +17,7 @@
       </div>
 
       <div ref="cloudEl" class="cloud">
-        <a v-for="app in apps" :key="app.name" ref="nodes" :href="app.href" :data-category="app.category"
+        <a v-for="app in apps" :key="app.name" ref="nodes" :data-category="app.category"
           target="_blank" rel="noopener noreferrer">
           <img :src="srcFor(app.icon)" :alt="app.name" />
           <span>

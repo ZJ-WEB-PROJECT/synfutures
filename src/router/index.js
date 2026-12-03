@@ -48,6 +48,12 @@ const router = createRouter({
       meta: { titleKey: 'meta.newsTitle' },
     },
     {
+      path: '/news/:slug',
+      name: 'news-article',
+      component: () => import('@/views/NewsArticleView.vue'),
+      meta: { titleKey: 'meta.newsTitle' },
+    },
+    {
       path: '/docs/:slug?',
       name: 'docs',
       component: () => import('@/views/DocsView.vue'),

@@ -34,16 +34,16 @@
         <p class="kicker">Articles</p>
         <div class="article-body">
           <div class="cards">
-            <a v-for="item in articles" :key="item.href" :href="item.href" target="_blank" rel="noopener noreferrer">
+            <RouterLink v-for="item in visibleArticles" :key="item.slug" :to="`/news/${item.slug}`">
               <img :src="srcFor(item.image)" :alt="item.title" />
               <span class="card-title">{{ item.title }}</span>
               <span class="tags">
                 <span>{{ item.tag }}</span>
                 <time :datetime="item.datetime">{{ item.date }}</time>
               </span>
-            </a>
+            </RouterLink>
           </div>
-          <button type="button" class="load-more">Load more</button>
+          <button v-if="!articlesOpen" type="button" class="load-more" @click="articlesOpen = true">Load more</button>
         </div>
       </div>
     </div>
@@ -52,6 +52,7 @@
 
 <script setup>
 import { computed, ref } from 'vue'
+import { newsArticles } from '@/data/newsArticles'
 
 const images = import.meta.glob('../assets/images/*.{png,webp,svg,gif,jpg,jpeg}', { eager: true, import: 'default' })
 
@@ -66,42 +67,42 @@ const press = [
     date: 'Oct 29, 2026',
     datetime: '2026-10-29',
     title: 'NYSE Owner Plans Market for Hyperliquid Perpetuals in US',
-    href: 'https://www.bloomberg.com/news/articles/2026-10-29/nyse-owner-plans-market-for-hyperliquid-perpetual-futures-in-us',
+    // href: 'https://www.bloomberg.com/news/articles/2026-10-29/nyse-owner-plans-market-for-hyperliquid-perpetual-futures-in-us',
   },
   {
     source: 'Payward',
     date: 'Sep 16, 2026',
     datetime: '2026-09-16',
     title: 'Payward Intends to Bring Onchain Perpetual Futures to US Clients, Starting on Hyperliquid',
-    href: 'https://www.payward.com/press-release/payward-hyperliquid-onchain-perpetual-futures',
+    // href: 'https://www.payward.com/press-release/payward-hyperliquid-onchain-perpetual-futures',
   },
   {
     source: 'Bloomberg',
     date: 'Jul 15, 2026',
     datetime: '2026-07-15',
     title: 'Crypto Market Offers Pre-IPO Bets on Chinese Chipmaker CXMT',
-    href: 'https://www.bloomberg.com/news/articles/2026-07-15/crypto-market-offers-pre-ipo-bets-on-chinese-chipmaker-cxmt',
+    // href: 'https://www.bloomberg.com/news/articles/2026-07-15/crypto-market-offers-pre-ipo-bets-on-chinese-chipmaker-cxmt',
   },
   {
     source: 'Wall Street Journal',
     date: 'Jun 2, 2026',
     datetime: '2026-06-02',
     title: 'This Crypto-Trading Platform Is Emerging as Wall Street’s Convenience Store',
-    href: 'https://www.wsj.com/finance/currencies/this-crypto-trading-platform-is-emerging-as-wall-streets-convenience-store-012e050c',
+    // href: 'https://www.wsj.com/finance/currencies/this-crypto-trading-platform-is-emerging-as-wall-streets-convenience-store-012e050c',
   },
   {
     source: 'Colossus',
     date: 'Apr 1, 2026',
     datetime: '2026-04-01',
     title: 'Beyond the Sky – Interview with Jeffrey Yan',
-    href: 'https://colossus.com/article/beyond-the-sky-jeffrey-yan-hyperliquid/',
+    // href: 'https://colossus.com/article/beyond-the-sky-jeffrey-yan-hyperliquid/',
   },
   {
     source: 'S&P Global',
     date: 'Mar 18, 2026',
     datetime: '2026-03-18',
     title: 'S&P Dow Jones Indices Licenses S&P 500® to Trade[XYZ] for Perpetual Contracts on Hyperliquid',
-    href: 'https://www.spglobal.com/spdji/en/index-announcements/article/sp-dow-jones-indices-licenses-sp-500-to-trade-xyz-for-perpetual-contracts-on-hyperliquid/',
+    // href: 'https://www.spglobal.com/spdji/en/index-announcements/article/sp-dow-jones-indices-licenses-sp-500-to-trade-xyz-for-perpetual-contracts-on-hyperliquid/',
   },
 ]
 
@@ -111,53 +112,31 @@ const morePress = [
     date: 'Mar 13, 2026',
     datetime: '2026-03-13',
     title: 'The Hottest New Crypto Trade Is 24/7 Oil Futures',
-    href: 'https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a',
+    // href: 'https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a',
   },
   {
     source: 'Bloomberg',
     date: 'Mar 9, 2026',
     datetime: '2026-03-09',
     title: 'Oil Trades Are Booming on 24/7 Crypto Exchange Hyperliquid',
-    href: 'https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid',
+    // href: 'https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid',
   },
   {
     source: 'Fortune',
     date: 'Feb 18, 2026',
     datetime: '2026-02-18',
     title: 'Hyperliquid launches DeFi-focused policy shop led by prominent crypto lawyer Jake Chervinsky',
-    href: 'https://fortune.com/2026/02/18/hyperliquid-launches-defi-focused-policy-shop-led-by-prominent-crypto-lawyer-jake-chervinsky/',
+    // href: 'https://fortune.com/2026/02/18/hyperliquid-launches-defi-focused-policy-shop-led-by-prominent-crypto-lawyer-jake-chervinsky/',
   },
 ]
 
 const pressOpen = ref(false)
 const visiblePress = computed(() => (pressOpen.value ? press.concat(morePress) : press))
 
-const articles = [
-  {
-    title: 'HIP-3',
-    tag: 'Product Update',
-    date: 'Jun 2026',
-    datetime: '2026-06-23',
-    image: 'BgTJj5fLOjwyvaB2ZzAwDMR69A.png',
-    href: 'https://hyperliquid.xyz/article/hip-3',
-  },
-  {
-    title: 'Centralized exchange VALR uses Hyperliquid as infrastructure layer',
-    tag: 'Ecosystem',
-    date: 'Jul 2026',
-    datetime: '2026-07-02',
-    image: 'aFT7zmRA4yZCAQFAQUoLtUt79p4.png',
-    href: 'https://hyperliquid.xyz/article/valr',
-  },
-  {
-    title: 'Portfolio margin',
-    tag: 'Product Update',
-    date: 'Dec 2025',
-    datetime: '2025-12-23',
-    image: 'e1VQOaswkqDbvvAUZip6JUbSI.png',
-    href: 'https://hyperliquid.xyz/article/portfolio-margin',
-  },
-]
+const articles = newsArticles.slice(0, 3)
+const moreArticles = newsArticles.slice(3)
+const articlesOpen = ref(false)
+const visibleArticles = computed(() => (articlesOpen.value ? articles.concat(moreArticles) : articles))
 </script>
 
 <style scoped>
@@ -357,7 +336,8 @@ h1 {
   padding-top: 28px;
 }
 
-.cards a {
+.cards a,
+.cards :deep(a) {
   display: grid;
   align-content: start;
   gap: 16px;

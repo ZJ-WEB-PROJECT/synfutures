@@ -147,7 +147,7 @@ const sections = [
     ],
     news: {
       label: 'Latest news',
-      href: 'https://colossus.com/article/beyond-the-sky-jeffrey-yan-hyperliquid/',
+      // href: 'https://colossus.com/article/beyond-the-sky-jeffrey-yan-hyperliquid/',
       source: 'Colossus',
       date: 'Apr 1, 2026',
       datetime: '2026-04-01',
@@ -161,7 +161,10 @@ const sections = [
     paragraphs: [[
       { text: 'Hyper Foundation supports the long-term growth and decentralization of the Hyperliquid ecosystem and blockchain. It runs a bug bounty program to enhance network security, staking delegation program to support a diverse validator set, and ecosystem grants program.' },
     ]],
-    pill: { href: 'https://hyperfoundation.org/', label: 'Hyper Foundation' },
+    pill: {
+      // href: 'https://hyperfoundation.org/',
+      label: 'Hyper Foundation'
+    },
   },
   {
     id: 'hyperliquid-policy-center',
@@ -169,10 +172,10 @@ const sections = [
     title: ['Hyperliquid Policy Center'],
     paragraphs: [[
       { text: 'The ' },
-      { text: 'Hyperliquid Policy Center', href: 'https://hyperliquidpolicy.org/' },
+      { text: 'Hyperliquid Policy Center' },
       { text: ' advocates for a clear regulatory path for Americans to access decentralized markets and for the entrepreneurs building those markets to do so in the United States.' },
     ]],
-    pill: { href: 'https://hyperliquidpolicy.org/', label: 'Hyperliquid Policy Center' },
+    pill: { label: 'Hyperliquid Policy Center' },
   },
   {
     id: 'builders',
@@ -186,10 +189,10 @@ const sections = [
 ]
 
 const contributions = [
-  { name: 'Nanoreth', href: 'https://github.com/hl-archive-node/nanoreth', icon: 'D9FMZU83iYmSNhwoWmICZ2ZaIPo.png' },
-  { name: 'Hydromancer', href: 'https://docs.hydromancer.xyz/reservoir', icon: 'gZYjDNjQ045sPgdE80madsfPx2g.png' },
-  { name: 'Allium', href: 'https://docs.allium.so/historical-data/supported-blockchains/hyperliquid/overview', icon: 'BJs3Ke4rnKGAvuAIdvL4OSIODAg.png' },
-  { name: 'Quicknode', href: 'https://www.quicknode.com/docs/hyperliquid', icon: 'AHaTFa67OLxFZAfDtO4wIdwrlk.png' },
+  { name: 'Nanoreth', icon: 'D9FMZU83iYmSNhwoWmICZ2ZaIPo.png' },
+  { name: 'Hydromancer', icon: 'gZYjDNjQ045sPgdE80madsfPx2g.png' },
+  { name: 'Allium', icon: 'BJs3Ke4rnKGAvuAIdvL4OSIODAg.png' },
+  { name: 'Quicknode', icon: 'AHaTFa67OLxFZAfDtO4wIdwrlk.png' },
 ]
 
 const appIcons = [
