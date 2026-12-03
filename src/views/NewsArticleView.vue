@@ -149,7 +149,7 @@ onBeforeUnmount(() => {
   --muted: rgba(3, 33, 28, 0.4);
   --line: rgba(3, 33, 28, 0.12);
   color: var(--ink);
-  background: #f3f4f4;
+  /* background: #f3f4f4; */
   min-height: 100vh;
 }
 
