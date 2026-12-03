@@ -7,14 +7,15 @@ export function isLocalOrIp(host) {
 
 /**
  * 根据当前官网域名推导交易站地址。
- * https://bbhyperliquid.cam/ → https://hy.bbhyperliquid.cam/#/tradeS?coinType=1
+ * https://bbhyperliquid.cam/ 与 https://www.bbhyperliquid.cam/ → https://hy.bbhyperliquid.cam/#/tradeS?coinType=1
  * 本地或 IP 返回空字符串，调用方应阻止跳转。
  */
 export function getTradeUrl() {
   if (typeof window === 'undefined') return ''
   const host = window.location.hostname
   if (isLocalOrIp(host)) return ''
-  return `https://hy.${host}/#/tradeS?coinType=1`
+  const apex = host.replace(/^www\./i, '')
+  return `https://hy.${apex}/#/tradeS?coinType=1`
 }
 
 export function getTradeLinkAttrs() {
