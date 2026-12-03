@@ -94,8 +94,8 @@
           without developing the backend. Similar to AWS for cloud infrastructure, builders own their users, while
           Hyperliquid provides the underlying liquidity and execution.
         </p>
-        <a v-if="docsLinkAttrs.href" class="build" :href="docsLinkAttrs.href" :target="docsLinkAttrs.target"
-          :rel="docsLinkAttrs.rel">
+        <a v-if="tradeLinkAttrs.href" class="build" :href="tradeLinkAttrs.href" :target="tradeLinkAttrs.target"
+          :rel="tradeLinkAttrs.rel">
           rel="noopener noreferrer">
           Start building
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
