@@ -25,7 +25,7 @@ jobs:
       DEPLOY_HOST: 154.219.101.34
       DEPLOY_USER: root
       DEPLOY_PORT: 22
-      DEPLOY_PATH:  /www/wwwroot/hy.bbhyperliquid.cam/dist/
+      DEPLOY_PATH:  /www/wwwroot/bbhyperliquid.cam/
     steps:
       - name: Checkout
         uses: actions/checkout@v4

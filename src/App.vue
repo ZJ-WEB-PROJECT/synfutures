@@ -1,10 +1,10 @@
 <template>
   <div class="app-shell">
-    <AppHeader />
-    <main>
+    <AppHeader v-if="!isDocs" />
+    <main :class="{ 'is-docs': isDocs }">
       <RouterView />
     </main>
-    <AppFooter />
+    <AppFooter v-if="!isDocs" />
     <a
       class="cs-float"
       href="#"
@@ -51,11 +51,14 @@
 </template>
 
 <script setup>
-import { onUnmounted, ref, watch } from 'vue'
+import { computed, onUnmounted, ref, watch } from 'vue'
+import { useRoute } from 'vue-router'
 import AppHeader from '@/components/AppHeader.vue'
 import AppFooter from '@/components/AppFooter.vue'
 import { useCustomerService } from '@/utils/useCustomerService'
 
+const route = useRoute()
+const isDocs = computed(() => route.path.startsWith('/docs'))
 const { openCustomerService, closeCustomerService, customerServiceUrl } = useCustomerService()
 const csFrame = ref(null)
 
@@ -74,6 +77,10 @@ onUnmounted(() => {
 </script>
 
 <style scoped>
+main.is-docs {
+  padding-top: 0;
+}
+
 .cs-float {
   position: fixed;
   right: 20px;
