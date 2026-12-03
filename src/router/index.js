@@ -1,10 +1,21 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '@/views/HomeView.vue'
 import i18n from '@/i18n'
+import { DEFAULT_LOCALE, LOCALE_STORAGE_KEY } from '@/guide/config.js'
+import { guidePath, isLocale } from '@/guide/navigation.js'
+
+function savedGuideLocale() {
+  try {
+    const saved = localStorage.getItem(LOCALE_STORAGE_KEY)
+    if (isLocale(saved)) return saved
+  } catch { /* private storage */ }
+  return DEFAULT_LOCALE
+}
 
 const router = createRouter({
   history: createWebHistory(),
   scrollBehavior(to, _from, savedPosition) {
+    if (to.path.startsWith('/guide')) return false
     if (to.hash) return { el: to.hash, top: 88, behavior: 'smooth' }
     if (to.query.s) return { el: `#${to.query.s}`, behavior: 'smooth' }
     if (savedPosition) return savedPosition
@@ -41,6 +52,34 @@ const router = createRouter({
       name: 'docs',
       component: () => import('@/views/DocsView.vue'),
       meta: { titleKey: 'meta.docsTitle' },
+    },
+    {
+      path: '/guide',
+      redirect: () => guidePath(savedGuideLocale(), 'about'),
+    },
+    {
+      // Legacy: /guide/zh-CN/about/2 → /guide/about/2?lang=zh-CN
+      path: '/guide/:locale/:id/:section',
+      redirect: (to) => {
+        if (isLocale(to.params.locale)) {
+          return guidePath(to.params.locale, to.params.id, Number(to.params.section))
+        }
+        return guidePath(
+          to.query.lang || savedGuideLocale(),
+          to.params.locale,
+          /^\d+$/.test(String(to.params.id)) ? Number(to.params.id) : null,
+        )
+      },
+    },
+    {
+      path: '/guide/:id/:section?',
+      name: 'guide',
+      component: () => import('@/views/GuideView.vue'),
+      beforeEnter(to) {
+        if (!isLocale(to.params.id)) return true
+        // Legacy: /guide/zh-CN/about → /guide/about?lang=zh-CN
+        return guidePath(to.params.id, to.params.section || 'about')
+      },
     },
     {
       path: '/:pathMatch(.*)*',

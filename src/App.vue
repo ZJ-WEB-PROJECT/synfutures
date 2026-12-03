@@ -58,7 +58,7 @@ import AppFooter from '@/components/AppFooter.vue'
 import { useCustomerService } from '@/utils/useCustomerService'
 
 const route = useRoute()
-const isDocs = computed(() => route.path.startsWith('/docs'))
+const isDocs = computed(() => route.path.startsWith('/docs') || route.path.startsWith('/guide'))
 const { openCustomerService, closeCustomerService, customerServiceUrl } = useCustomerService()
 const csFrame = ref(null)
 
