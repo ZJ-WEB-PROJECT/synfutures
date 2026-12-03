@@ -2815,6 +2815,15 @@ function highlight(source) {
   return tokens
 }
 
+function isBlockedHref(href) {
+  try {
+    const host = new URL(href, 'https://local.invalid').hostname.toLowerCase()
+    return host === 'hypurr.co' || host.endsWith('.hypurr.co')
+  } catch {
+    return /(?:^|[/.])hypurr\.co(?:\/|$)/i.test(String(href || ''))
+  }
+}
+
 function parts(value) {
   const text = String(value ?? '')
   const out = []
@@ -2823,10 +2832,15 @@ function parts(value) {
   let match = re.exec(text)
   while (match) {
     if (match.index > last) out.push({ text: text.slice(last, match.index) })
-    if (match[1]) out.push({ text: match[1], href: match[2] })
-    else if (match[3]) out.push({ text: match[3], code: true })
+    if (match[1]) {
+      const href = match[2]
+      out.push(isBlockedHref(href) ? { text: match[1] } : { text: match[1], href })
+    } else if (match[3]) out.push({ text: match[3], code: true })
     else if (match[4]) out.push({ text: match[4], bold: true })
-    else out.push({ text: match[5], href: match[5] })
+    else {
+      const href = match[5]
+      out.push(isBlockedHref(href) ? { text: href } : { text: href, href })
+    }
     last = match.index + match[0].length
     match = re.exec(text)
   }

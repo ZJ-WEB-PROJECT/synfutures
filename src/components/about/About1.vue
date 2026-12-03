@@ -20,7 +20,8 @@
                         </div>
                       </a></div>
                   </div>
-                </span><span>The global community behind Hyperliquid.</span></div>
+                </span><span>The global community behind Hyperliquid.</span>
+              </div>
             </div>
           </div>
         </div>
@@ -123,10 +124,9 @@
                 style="justify-content: center; transform: none;">
                 <p class="framer-text framer-styles-preset-1ibppjb" data-styles-preset="DlyEirQqd" dir="auto">
                   Hyperliquid’s grassroots community organizes events across the world, led primarily by <a
-                    class="framer-text framer-styles-preset-w58tei" data-styles-preset="ZrU7R4NSF"
-                    href="https://www.hypurr.co/" target="_blank" rel="">Hypurr Collective</a> and <a
-                    class="framer-text framer-styles-preset-w58tei" data-styles-preset="ZrU7R4NSF"
-                    href="https://hlglobal.xyz/" target="_blank" rel="">HL Global</a>. Local meetups, conferences, and
+                    class="framer-text framer-styles-preset-w58tei" data-styles-preset="ZrU7R4NSF" target="_blank"
+                    rel="">Hypurr Collective</a> and <a class="framer-text framer-styles-preset-w58tei"
+                    data-styles-preset="ZrU7R4NSF" target="_blank" rel="">HL Global</a>. Local meetups, conferences, and
                   developer gatherings have taken place in 20+ countries.&nbsp;</p>
               </div>
             </div>

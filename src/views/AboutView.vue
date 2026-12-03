@@ -22,7 +22,7 @@
           <div class="copy">
             <p>
               Hyperliquid’s grassroots community organizes events across the world, led primarily by
-              <a href="https://www.hypurr.co/" target="_blank" rel="noopener noreferrer">Hypurr Collective</a>
+              <a target="_blank" rel="noopener noreferrer">Hypurr Collective</a>
               and
               <a href="https://hlglobal.xyz/" target="_blank" rel="noopener noreferrer">HL Global</a>.
               Local meetups, conferences, and developer gatherings have taken place in 20+ countries.
