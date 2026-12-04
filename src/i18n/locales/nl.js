@@ -227,7 +227,127 @@ export default {
     "back": "Nieuws",
     "onThisPage": "Op deze pagina",
     "noHeadings": "Geen koppen op deze pagina",
-    "notFound": "Artikel niet gevonden"
+    "notFound": "Artikel niet gevonden",
+    "pressTitles": {
+      "nyse": "Eigenaar van de NYSE plant markt voor Hyperliquid-perpetuals in de VS",
+      "payward": "Payward wil onchain perpetual futures naar Amerikaanse klanten brengen, te beginnen op Hyperliquid",
+      "cxmt": "Cryptomarkt biedt pre-IPO-bets op Chinese chipmaker CXMT",
+      "wsjConvenience": "Dit crypto-handelsplatform groeit uit tot de convenience store van Wall Street",
+      "colossus": "Beyond the Sky – Interview met Jeffrey Yan",
+      "sp500": "S&P Dow Jones Indices licentieert S&P 500® aan Trade[XYZ] voor perpetual-contracten op Hyperliquid",
+      "oilFutures": "De heetste nieuwe crypto-trade: 24/7-oliefutures",
+      "oilBooming": "Oliehandel boekt op de 24/7-cryptobeurs Hyperliquid",
+      "policyShop": "Hyperliquid lanceert DeFi-beleidsteam onder leiding van cryptoadvocaat Jake Chervinsky"
+    },
+    "articleItems": [
+      {
+        "slug": "hip-3",
+        "title": "HIP-3",
+        "tag": "Productupdate",
+        "date": "Jun 2026",
+        "datetime": "2026-06-23",
+        "image": "BgTJj5fLOjwyvaB2ZzAwDMR69A.png",
+        "sections": [
+          {
+            "id": "hip-3-spec",
+            "title": "HIP-3-specificatie",
+            "paragraphs": [
+              "Hyperliquid Improvement Proposal 3 (HIP-3) stelt builders in staat hun eigen perpetual-markten te deployen. Elke deployer die 500k HYPE staket, kan een perp DEX deployen, markten, oracles en contracts specificeren en ze onchain runnen. HIP-3-DEX’en erven de volledige HyperCore-stack, inclusief high-performance margin en orderboeken. Elke DEX heeft onafhankelijke margin, orderboeken en deployer-instellingen, terwijl de trading-API verenigd blijft met alle andere HyperCore-acties. Elk quote-asset kan als onderpand dienen.",
+              "In ruil nemen deployers de verantwoordelijkheid voor marktwerking: bij kwaadwillend gedrag kunnen validators de stake van de deployer slashen via stake-gewogen stemming. Het leidende principe is gedrag voorkomen dat de correctheid, uptime of performance van het protocol in gevaar brengt. Elke HIP-3-DEX heeft ook een volledig onchain backstop-liquidator die ondergecollateraliseerde posities op cross-margin assets absorbeert en ADL-behoefte verlaagt."
+            ]
+          },
+          {
+            "id": "adoption-to-date",
+            "title": "Adoptie tot nu toe",
+            "paragraphs": [
+              "Sinds de mainnet-lancering in oktober 2025 zijn HIP-3-markten het snelst groeiende segment van Hyperliquid. Trade[XYZ], de grootste HIP-3-deployer, heeft meer dan 100 markten gelist in aandelen, indices, commodities, FX en pre-IPO-bedrijven. Trade[XYZ]-markten doen nu ~$3–4B 24u-volume.",
+              "HIP-3-markten kregen ook institutionele erkenning. In maart 2026 licentieerde S&P Dow Jones Indices de S&P 500 aan Trade[XYZ] voor diens eerste officieel gelicentieerde perpetual-contract. 24/7 olie-perps op Hyperliquid werden behandeld door <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> en <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+            ]
+          },
+          {
+            "id": "hyperliquid-as-infrastructure",
+            "title": "Hyperliquid als infrastructuur",
+            "paragraphs": [
+              "HIP-3 scheidt functies die traditioneel in één exchange zaten. Deployers ontwerpen en lanceren markten; het protocol levert neutraal matching, clearing en settlement. Trading-infrastructuur die historisch duur was om te bouwen en te licentiëren wordt een publieke utility. Deployers, interfaces en zelfs geregistreerde exchanges kunnen aanhaken en erven vanaf dag één institutionele execution en liquiditeit.",
+              "Het resultaat is permissionless marktcreatie zonder kwaliteitsverlies. Deployers concurreren op marktontwerp en distributie in plaats van infrastructuur opnieuw te bouwen. Gebruikers bereiken elke markt via één unified account en API. Assets en uren die traditionele marktstructuur links liet liggen, handelen transparant onchain. Net als builder codes laten HIP-3-markten zien hoe Hyperliquid de infrastructuur is om alle finance te huisvesten."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "valr",
+        "title": "Gecentraliseerde exchange VALR gebruikt Hyperliquid als infrastructuurlaag",
+        "tag": "Ecosysteem",
+        "date": "Jul 2026",
+        "datetime": "2026-07-02",
+        "image": "aFT7zmRA4yZCAQFAQUoLtUt79p4.png",
+        "sections": [
+          {
+            "id": "valr-integrates-hyperliquid",
+            "title": "VALR integreert Hyperliquid",
+            "paragraphs": [
+              "VALR, Afrika’s grootste crypto-exchange naar volume, gebruikt Hyperliquid als onchain infrastructuurlaag om perpetuals naar zijn gebruikers te brengen.",
+              "Dit is de eerste keer dat een gecentraliseerde exchange Hyperliquid direct integreert. VALR bood eerder perps op de eigen backend en verving die infrastructuur volledig door Hyperliquid voor een betere ervaring. Door op Hyperliquid te bouwen kan VALR focussen op de interface die gebruikers vertrouwen; zij krijgen diepe liquiditeit en onchain transparantie zonder VALR te verlaten."
+            ]
+          },
+          {
+            "id": "powered-by-builder-codes",
+            "title": "Aangedreven door builder codes",
+            "paragraphs": [
+              "De integratie wordt mogelijk gemaakt door builder codes. Die laten elke applicatie toe op Hyperliquids liquiditeit en per order fees te rekenen zonder een backend te bouwen. Vergelijkbaar met AWS in de cloud: builders bezitten hun gebruikers, Hyperliquid levert liquiditeit en execution.",
+              "Met builder codes concurreren builders op distributie en UX in plaats van technische infrastructuur, terwijl liquiditeit concentreert in één transparant onchain venue.",
+              "Hieronder een interview met de CEO van VALR over de integratie:"
+            ]
+          }
+        ],
+        "media": {
+          "type": "youtube",
+          "id": "7FxR2AfQESI",
+          "badge": "Podcast",
+          "title": "The VALR Podcast",
+          "subtitle": "met Farzam Ehsani & Jeff Yan"
+        }
+      },
+      {
+        "slug": "portfolio-margin",
+        "title": "Portfoliomargin",
+        "tag": "Productupdate",
+        "date": "Dec 2025",
+        "datetime": "2025-12-23",
+        "image": "e1VQOaswkqDbvvAUZip6JUbSI.png",
+        "sections": [],
+        "paragraphs": [
+          "Portfoliomargin bundelt alle trading in één accounts saldo voor kapitaalefficiëntie. Gebruikers kunnen handelen zonder onderpand te verkopen, en alle leenbare assets die niet actief in trading zitten verdienen automatisch yield.",
+          "Gebruikers kunnen BTC en HYPE als onderpand gebruiken om USDC en USDT te lenen voor spot, perps en outcomes. Voorbeeld: alleen HYPE aanhouden en ETH kopen op het ETH/USDC-boek. Aan de aanbodzijde kunnen geschikte quote assets (USDC en USDT) worden aangeboden. Leners betalen en idle suppliers verdienen per uur volgens dezelfde utilisatiegraad.",
+          "Portfoliomargin ontsluit onder meer de carry trade, waarbij een spot-saldo wordt gecompenseerd door een short-perp die door dat spot is gecollateraliseerd. Spot- en perp-pnl compenseren elkaar en beschermen tegen perp-liquidatie. Resultaat: een breder gehedged prijsbereik zonder herbalanceerkosten."
+        ]
+      },
+      {
+        "slug": "aqav2",
+        "title": "Aligned Quote Assets v2 (AQAv2)",
+        "tag": "Productupdate",
+        "date": "May 2026",
+        "datetime": "2026-05-14",
+        "image": "6eOA0YljXxqMAmYzuzoHBX6OC8s.png",
+        "sections": [
+          {
+            "id": "aqav2-spec",
+            "title": "AQAv2-specificatie",
+            "paragraphs": [
+              "Op basis van feedback van gebruikers en deployers breidt de Aligned Quote Asset v2 (AQAv2)-specificatie de aanduiding “aligned quote asset” uit naar stablecoins die niet exclusief voor Hyperliquid zijn. Onder AQAv2 delen stablecoin-deployers het overgrote deel van de reserve-yield-inkomsten op hun Hyperliquid-supply met het protocol.",
+              "AQAv2 introduceert twee rollen: technische deployer en treasury-deployer. De treasury-deployer wijst een treasury-adres aan dat 100% van de AQA rate (kosten-aangepaste onchain referentietarief-oracle) met het protocol deelt — het dubbele van de oorspronkelijke AQA-spec. Hij staket 500k HYPE, slashbaar als het saldo ontoereikend is voor onchain-aftrek. De technische deployer staket eveneens 500k HYPE en zorgt voor betrouwbare mint, redemption en cross-chain transfers. Het gekoppelde HyperEVM-contract naar HyperCore herbalt met het treasury-adres. Het HyperEVM-saldo van geminte HyperCore-tokens wordt 9:1 gehouden tussen treasury-adres en het gekoppelde EVM-contract van de technische deployer."
+            ]
+          },
+          {
+            "id": "usdc",
+            "title": "USDC",
+            "paragraphs": [
+              "Coinbase activeerde AQAv2 op USDC als treasury-deployer, met Circle als technische deployer voor CCTP en native cross-chain-infrastructuur. Beide stakten 500k HYPE. Doordat Coinbase het merendeel van de reserve-yield met het protocol deelt, wordt USDC de meest aligned stablecoin op Hyperliquid. Feedback is consistent: fragmentatie verslechtert de ervaring. De community hoeft niet langer te kiezen tussen liquiditeit en protocol-alignment."
+            ]
+          }
+        ]
+      }
+    ]
   },
   "notFound": {
     "title": "Pagina niet gevonden",

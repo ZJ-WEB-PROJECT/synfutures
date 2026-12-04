@@ -227,7 +227,127 @@ export default {
     "back": "新聞",
     "onThisPage": "本頁目錄",
     "noHeadings": "本頁沒有標題",
-    "notFound": "未找到文章"
+    "notFound": "未找到文章",
+    "pressTitles": {
+      "nyse": "紐交所母公司計畫在美國推出 Hyperliquid 永續合約市場",
+      "payward": "Payward 擬為美國客戶引入鏈上永續合約，首發落地 Hyperliquid",
+      "cxmt": "加密市場出現對中國晶片商長鑫存儲的上市前押注",
+      "wsjConvenience": "這家加密交易平台正成為華爾街的「便利商店」",
+      "colossus": "《Beyond the Sky》—— Jeffrey Yan 專訪",
+      "sp500": "標普道瓊斯指數授權 Trade[XYZ] 在 Hyperliquid 推出標普 500® 永續合約",
+      "oilFutures": "最熱門的加密新玩法：7×24 小時原油期貨",
+      "oilBooming": "7×24 加密交易所 Hyperliquid 上原油交易火熱",
+      "policyShop": "Hyperliquid 成立專注 DeFi 的政策團隊，由知名加密律師 Jake Chervinsky 牽頭"
+    },
+    "articleItems": [
+      {
+        "slug": "hip-3",
+        "title": "HIP-3",
+        "tag": "產品更新",
+        "date": "Jun 2026",
+        "datetime": "2026-06-23",
+        "image": "BgTJj5fLOjwyvaB2ZzAwDMR69A.png",
+        "sections": [
+          {
+            "id": "hip-3-spec",
+            "title": "HIP-3 規範",
+            "paragraphs": [
+              "Hyperliquid 改進提案 3（HIP-3）使建置者能夠部署自己的永續合約市場。任何質押 50 萬 HYPE 的部署者都可以上線永續 DEX，定義市場、預言機與合約規格，並在鏈上營運。HIP-3 DEX 繼承完整的 HyperCore 技術堆疊，包括高效能保證金與訂單簿。每個 DEX 擁有獨立的保證金、訂單簿與部署者設定，同時交易 API 與其他所有 HyperCore 操作保持統一。任意報價資產都可作為抵押品。",
+              "作為交換，部署者承擔市場營運責任：若出現惡意營運，驗證者可透過按質押加權的投票削減部署者的質押。削減的原則是防止危及協議正確性、可用性或效能的行為。每個 HIP-3 DEX 還配有完全鏈上的兜底清算方，吸收交叉保證金資產中抵押不足的倉位，並降低 ADL 需求。"
+            ]
+          },
+          {
+            "id": "adoption-to-date",
+            "title": "迄今採用情況",
+            "paragraphs": [
+              "自 2025 年 10 月主網上線以來，HIP-3 市場已成為 Hyperliquid 成長最快的板塊。最大的 HIP-3 部署者 Trade[XYZ] 已在股票、指數、大宗商品、外匯與上市前公司等領域上線超過 100 個市場。Trade[XYZ] 市場目前日均成交額約 30–40 億美元。",
+              "HIP-3 市場也獲得了機構認可。2026 年 3 月，標普道瓊斯指數將標普 500 授權給 Trade[XYZ]，用於其首個正式授權的永續合約。Hyperliquid 上的 7×24 原油永續交易已被 <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">華爾街日報</a> 與 <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">彭博</a> 報導。"
+            ]
+          },
+          {
+            "id": "hyperliquid-as-infrastructure",
+            "title": "作為基礎設施的 Hyperliquid",
+            "paragraphs": [
+              "HIP-3 將傳統上捆綁在單一交易所內的職能拆分開來。部署者設計並上線市場；協議提供中立的撮合、清算與結算。歷史上以高價建置並授權的交易基礎設施，成為公共公用設施。部署者、介面甚至持牌交易所都可以接入協議，從第一天起就繼承機構級執行與流動性。",
+              "結果是無需犧牲品質的無許可市場創建。部署者在市場設計與分發上競爭，而不是重建基礎設施。用戶透過統一帳戶與 API 存取所有市場。傳統市場結構未能服務的資產與交易時段，在鏈上透明交易。與 builder codes 類似，HIP-3 市場展現了 Hyperliquid 如何成為承載全部金融的基礎設施。"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "valr",
+        "title": "中心化交易所 VALR 將 Hyperliquid 用作基礎設施層",
+        "tag": "生態",
+        "date": "Jul 2026",
+        "datetime": "2026-07-02",
+        "image": "aFT7zmRA4yZCAQFAQUoLtUt79p4.png",
+        "sections": [
+          {
+            "id": "valr-integrates-hyperliquid",
+            "title": "VALR 整合 Hyperliquid",
+            "paragraphs": [
+              "按交易量計非洲最大的加密交易所 VALR，正將 Hyperliquid 用作鏈上基礎設施層，為其用戶提供永續合約。",
+              "這是中心化交易所首次直接整合 Hyperliquid。VALR 此前在自有後端提供永續交易，現已完全用 Hyperliquid 替換該基礎設施，因其相信這能為用戶帶來更好體驗。依托 Hyperliquid，VALR 可專注於用戶信賴的介面與體驗；用戶無需離開 VALR 平台，即可享受 Hyperliquid 的深度流動性與鏈上透明度。"
+            ]
+          },
+          {
+            "id": "powered-by-builder-codes",
+            "title": "由 builder codes 驅動",
+            "paragraphs": [
+              "此次整合由 builder codes 實現。Builder codes 讓任何應用都能接入 Hyperliquid 流動性，並按訂單收取費用，而無需自研後端。類似於雲端運算中的 AWS：建置者擁有自己的用戶，而 Hyperliquid 提供底層流動性與執行。",
+              "借助 builder codes，建置者在分發與用戶體驗上競爭，而非技術基礎設施，同時流動性集中在一個透明的鏈上場內。",
+              "以下為 VALR CEO 關於此次整合的訪談："
+            ]
+          }
+        ],
+        "media": {
+          "type": "youtube",
+          "id": "7FxR2AfQESI",
+          "badge": "播客",
+          "title": "The VALR Podcast",
+          "subtitle": "Farzam Ehsani 與 Jeff Yan"
+        }
+      },
+      {
+        "slug": "portfolio-margin",
+        "title": "組合保證金",
+        "tag": "產品更新",
+        "date": "Dec 2025",
+        "datetime": "2025-12-23",
+        "image": "e1VQOaswkqDbvvAUZip6JUbSI.png",
+        "sections": [],
+        "paragraphs": [
+          "組合保證金將全部交易統一到單一帳戶餘額，以提高資金效率。用戶無需出售抵押品即可交易，且所有可借但未用於交易的資產會自動賺取收益。",
+          "用戶可用 BTC 與 HYPE 作為抵押借入 USDC 與 USDT，以交易現貨、永續與 outcomes。例如，用戶可僅持有 HYPE，並在 ETH/USDC 盤口買入 ETH。供給端，用戶可提供合格報價資產（USDC 與 USDT）供他人借入並賺取收益。借款人支付、閒置供給方賺取的收益按同一利用率按小時結算。",
+          "組合保證金解鎖諸如套利交易等功能：現貨餘額由空頭永續倉位對沖，並以現貨餘額作為抵押。現貨與永續盈虧相互抵消，有助於防範永續倉位被清算。結果是更寬的對沖價格區間，且無需交易成本即可再平衡。"
+        ]
+      },
+      {
+        "slug": "aqav2",
+        "title": "對齊報價資產 v2（AQAv2）",
+        "tag": "產品更新",
+        "date": "May 2026",
+        "datetime": "2026-05-14",
+        "image": "6eOA0YljXxqMAmYzuzoHBX6OC8s.png",
+        "sections": [
+          {
+            "id": "aqav2-spec",
+            "title": "AQAv2 規範",
+            "paragraphs": [
+              "基於用戶與部署者回饋，對齊報價資產 v2（AQAv2）規範將「對齊報價資產」的認定擴展到非 Hyperliquid 獨占的穩定幣。在 AQAv2 下，穩定幣部署者將其在 Hyperliquid 供給上的絕大部分儲備收益與協議共享。",
+              "AQAv2 引入兩個角色：技術部署者與金庫部署者。金庫部署者指定一個金庫地址，將 100% 的 AQA 費率（經成本調整的鏈上參考利率預言機）與協議共享——是原 AQA 規範收益分成的兩倍。金庫部署者質押 50 萬 HYPE；若金庫地址餘額不足以扣除鏈上收益，質押可被削減。技術部署者也質押 50 萬 HYPE，負責對齊報價資產可靠的鑄造、贖回與跨鏈轉帳基礎設施。連接 HyperCore 的關聯 HyperEVM 合約與金庫地址再平衡。對應已鑄造 HyperCore 代幣的 HyperEVM 餘額，按 9:1 比例由金庫地址與技術部署者關聯的 EVM 合約地址持有。"
+            ]
+          },
+          {
+            "id": "usdc",
+            "title": "USDC",
+            "paragraphs": [
+              "Coinbase 作為金庫部署者在 USDC 上啟用了 AQAv2，Circle 擔任負責 CCTP 與原生跨鏈基礎設施的技術部署者。雙方均質押 50 萬 HYPE 以啟動 AQAv2。隨著 Coinbase 將絕大部分儲備收益與協議共享，USDC 將成為 Hyperliquid 上最對齊的穩定幣。用戶與建置者回饋一致：碎片化會降低體驗。社群不再需要在流動性與協議對齊之間二選一。"
+            ]
+          }
+        ]
+      }
+    ]
   },
   "notFound": {
     "title": "頁面未找到",

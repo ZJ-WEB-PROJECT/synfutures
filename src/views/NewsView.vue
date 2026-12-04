@@ -9,7 +9,7 @@
       <div class="press">
         <p class="kicker">{{ $t('news.press') }}</p>
         <div class="list">
-          <a v-for="item in visiblePress" :key="item.href || item.title" :href="item.href" target="_blank" rel="noopener noreferrer">
+          <a v-for="item in visiblePress" :key="item.id" :href="item.href" target="_blank" rel="noopener noreferrer">
             <span class="meta">
               <strong>{{ item.source }}</strong>
               <time :datetime="item.datetime">{{ item.date }}</time>
@@ -52,91 +52,48 @@
 
 <script setup>
 import { computed, ref } from 'vue'
-import { newsArticles } from '@/data/newsArticles'
+import { useI18n } from 'vue-i18n'
+import { getNewsArticles } from '@/i18n'
 
 const images = import.meta.glob('../assets/images/*.{png,webp,svg,gif,jpg,jpeg}', { eager: true, import: 'default' })
+const { t, locale } = useI18n()
 
 function srcFor(file) {
   const hit = Object.entries(images).find(([key]) => key.endsWith('/' + file))
   return hit?.[1]
 }
 
-const press = [
-  {
-    source: 'Bloomberg',
-    date: 'Oct 29, 2026',
-    datetime: '2026-10-29',
-    title: 'NYSE Owner Plans Market for Hyperliquid Perpetuals in US',
-    // href: 'https://www.bloomberg.com/news/articles/2026-10-29/nyse-owner-plans-market-for-hyperliquid-perpetual-futures-in-us',
-  },
-  {
-    source: 'Payward',
-    date: 'Sep 16, 2026',
-    datetime: '2026-09-16',
-    title: 'Payward Intends to Bring Onchain Perpetual Futures to US Clients, Starting on Hyperliquid',
-    // href: 'https://www.payward.com/press-release/payward-hyperliquid-onchain-perpetual-futures',
-  },
-  {
-    source: 'Bloomberg',
-    date: 'Jul 15, 2026',
-    datetime: '2026-07-15',
-    title: 'Crypto Market Offers Pre-IPO Bets on Chinese Chipmaker CXMT',
-    // href: 'https://www.bloomberg.com/news/articles/2026-07-15/crypto-market-offers-pre-ipo-bets-on-chinese-chipmaker-cxmt',
-  },
-  {
-    source: 'Wall Street Journal',
-    date: 'Jun 2, 2026',
-    datetime: '2026-06-02',
-    title: 'This Crypto-Trading Platform Is Emerging as Wall Street’s Convenience Store',
-    // href: 'https://www.wsj.com/finance/currencies/this-crypto-trading-platform-is-emerging-as-wall-streets-convenience-store-012e050c',
-  },
-  {
-    source: 'Colossus',
-    date: 'Apr 1, 2026',
-    datetime: '2026-04-01',
-    title: 'Beyond the Sky – Interview with Jeffrey Yan',
-    // href: 'https://colossus.com/article/beyond-the-sky-jeffrey-yan-hyperliquid/',
-  },
-  {
-    source: 'S&P Global',
-    date: 'Mar 18, 2026',
-    datetime: '2026-03-18',
-    title: 'S&P Dow Jones Indices Licenses S&P 500® to Trade[XYZ] for Perpetual Contracts on Hyperliquid',
-    // href: 'https://www.spglobal.com/spdji/en/index-announcements/article/sp-dow-jones-indices-licenses-sp-500-to-trade-xyz-for-perpetual-contracts-on-hyperliquid/',
-  },
+const pressMeta = [
+  { id: 'nyse', source: 'Bloomberg', date: 'Oct 29, 2026', datetime: '2026-10-29' },
+  { id: 'payward', source: 'Payward', date: 'Sep 16, 2026', datetime: '2026-09-16' },
+  { id: 'cxmt', source: 'Bloomberg', date: 'Jul 15, 2026', datetime: '2026-07-15' },
+  { id: 'wsjConvenience', source: 'Wall Street Journal', date: 'Jun 2, 2026', datetime: '2026-06-02' },
+  { id: 'colossus', source: 'Colossus', date: 'Apr 1, 2026', datetime: '2026-04-01' },
+  { id: 'sp500', source: 'S&P Global', date: 'Mar 18, 2026', datetime: '2026-03-18' },
 ]
 
-const morePress = [
-  {
-    source: 'Wall Street Journal',
-    date: 'Mar 13, 2026',
-    datetime: '2026-03-13',
-    title: 'The Hottest New Crypto Trade Is 24/7 Oil Futures',
-    // href: 'https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a',
-  },
-  {
-    source: 'Bloomberg',
-    date: 'Mar 9, 2026',
-    datetime: '2026-03-09',
-    title: 'Oil Trades Are Booming on 24/7 Crypto Exchange Hyperliquid',
-    // href: 'https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid',
-  },
-  {
-    source: 'Fortune',
-    date: 'Feb 18, 2026',
-    datetime: '2026-02-18',
-    title: 'Hyperliquid launches DeFi-focused policy shop led by prominent crypto lawyer Jake Chervinsky',
-    // href: 'https://fortune.com/2026/02/18/hyperliquid-launches-defi-focused-policy-shop-led-by-prominent-crypto-lawyer-jake-chervinsky/',
-  },
+const morePressMeta = [
+  { id: 'oilFutures', source: 'Wall Street Journal', date: 'Mar 13, 2026', datetime: '2026-03-13' },
+  { id: 'oilBooming', source: 'Bloomberg', date: 'Mar 9, 2026', datetime: '2026-03-09' },
+  { id: 'policyShop', source: 'Fortune', date: 'Feb 18, 2026', datetime: '2026-02-18' },
 ]
+
+function withTitle(item) {
+  return { ...item, title: t(`news.pressTitles.${item.id}`) }
+}
 
 const pressOpen = ref(false)
-const visiblePress = computed(() => (pressOpen.value ? press.concat(morePress) : press))
+const visiblePress = computed(() => {
+  const list = pressOpen.value ? pressMeta.concat(morePressMeta) : pressMeta
+  return list.map(withTitle)
+})
 
-const articles = newsArticles.slice(0, 3)
-const moreArticles = newsArticles.slice(3)
 const articlesOpen = ref(false)
-const visibleArticles = computed(() => (articlesOpen.value ? articles.concat(moreArticles) : articles))
+const allArticles = computed(() => getNewsArticles(locale.value))
+const visibleArticles = computed(() => {
+  const list = allArticles.value
+  return articlesOpen.value ? list : list.slice(0, 3)
+})
 </script>
 
 <style scoped>

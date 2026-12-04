@@ -227,7 +227,127 @@ export default {
     "back": "뉴스",
     "onThisPage": "이 페이지에서",
     "noHeadings": "페이지에 제목 없음",
-    "notFound": "기사를 찾을 수 없음"
+    "notFound": "기사를 찾을 수 없음",
+    "pressTitles": {
+      "nyse": "NYSE 모회사, 미국에서 Hyperliquid 무기한 선물 시장 계획",
+      "payward": "Payward, 미국 고객에게 온체인 무기한 선물 도입 추진—Hyperliquid부터 시작",
+      "cxmt": "암호화폐 시장, 중국 반도체 CXMT 상장 전 베팅 등장",
+      "wsjConvenience": "이 암호화폐 거래 플랫폼, 월스트리트의 편의점으로 부상",
+      "colossus": "Beyond the Sky — Jeffrey Yan 인터뷰",
+      "sp500": "S&P 다우존스 지수, Trade[XYZ]에 Hyperliquid S&P 500® 무기한 계약 라이선스 부여",
+      "oilFutures": "가장 뜨거운 암호화폐 신규 트레이드, 24/7 원유 선물",
+      "oilBooming": "24/7 암호화폐 거래소 Hyperliquid에서 원유 거래 급증",
+      "policyShop": "Hyperliquid, 유명 암호화폐 변호사 Jake Chervinsky가 이끄는 DeFi 정책팀 출범"
+    },
+    "articleItems": [
+      {
+        "slug": "hip-3",
+        "title": "HIP-3",
+        "tag": "제품 업데이트",
+        "date": "Jun 2026",
+        "datetime": "2026-06-23",
+        "image": "BgTJj5fLOjwyvaB2ZzAwDMR69A.png",
+        "sections": [
+          {
+            "id": "hip-3-spec",
+            "title": "HIP-3 사양",
+            "paragraphs": [
+              "Hyperliquid Improvement Proposal 3(HIP-3)는 빌더가 자체 무기한 시장을 배포할 수 있게 합니다. 50만 HYPE를 스테이킹한 배포자는 무기한 DEX를 배포하고 시장·오라클·계약 사양을 정의해 온체인으로 운영할 수 있습니다. HIP-3 DEX는 고성능 마진과 호가창을 포함한 전체 HyperCore 스택을 상속합니다. 각 DEX는 독립된 마진·호가창·배포자 설정을 가지며, 거래 API는 다른 모든 HyperCore 작업과 통합됩니다. 어떤 호가 자산이든 담보로 사용할 수 있습니다.",
+              "그 대가로 배포자는 시장 운영 책임을 집니다. 악의적 운영 시 검증인은 스테이크 가중 투표로 배포자 스테이크를 슬래시할 수 있습니다. 슬래시의 원칙은 프로토콜 정확성·가동시간·성능을 위협하는 행위를 막는 것입니다. 각 HIP-3 DEX에는 완전 온체인 백스톱 청산자도 있어 교차 마진 자산의 담보 부족 포지션을 흡수하고 ADL 필요성을 줄입니다."
+            ]
+          },
+          {
+            "id": "adoption-to-date",
+            "title": "현재까지의 채택",
+            "paragraphs": [
+              "2025년 10월 메인넷 출시 이후 HIP-3 시장은 Hyperliquid에서 가장 빠르게 성장하는 영역입니다. 최대 HIP-3 배포자 Trade[XYZ]는 주식·지수·원자재·FX·상장 전 기업 등 100개 이상의 시장을 상장했습니다. Trade[XYZ] 시장의 24시간 거래량은 현재 약 30–40억 달러입니다.",
+              "HIP-3 시장은 기관의 인정도 받았습니다. 2026년 3월 S&P 다우존스 지수는 Trade[XYZ]에 S&P 500을 라이선스해 첫 공식 라이선스 무기한 계약을 가능하게 했습니다. Hyperliquid의 24/7 원유 무기한 거래는 <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">월스트리트 저널</a>과 <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">블룸버그</a>에도 보도되었습니다."
+            ]
+          },
+          {
+            "id": "hyperliquid-as-infrastructure",
+            "title": "인프라로서의 Hyperliquid",
+            "paragraphs": [
+              "HIP-3는 전통적으로 단일 거래소에 묶여 있던 기능을 분리합니다. 배포자가 시장을 설계·출시하고, 프로토콜이 중립적 매칭·청산·결제를 제공합니다. 높은 비용으로 구축·라이선스되던 거래 인프라가 공공 유틸리티가 됩니다. 배포자, 인터페이스, 등록 거래소까지 프로토콜에 연결해 첫날부터 기관급 체결과 유동성을 상속할 수 있습니다.",
+              "결과는 품질을 포기하지 않는 무허가 시장 생성입니다. 배포자는 인프라 재구축이 아니라 시장 설계와 유통에서 경쟁하고, 사용자는 하나의 통합 계정과 API로 모든 시장에 접근합니다. 전통 시장 구조가 다루지 못한 자산과 시간이 온체인에서 투명하게 거래됩니다. 빌더 코드와 마찬가지로 HIP-3 시장은 Hyperliquid가 모든 금융을 수용하는 인프라임을 보여 줍니다."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "valr",
+        "title": "중앙화 거래소 VALR, Hyperliquid를 인프라 계층으로 사용",
+        "tag": "생태계",
+        "date": "Jul 2026",
+        "datetime": "2026-07-02",
+        "image": "aFT7zmRA4yZCAQFAQUoLtUt79p4.png",
+        "sections": [
+          {
+            "id": "valr-integrates-hyperliquid",
+            "title": "VALR의 Hyperliquid 연동",
+            "paragraphs": [
+              "거래량 기준 아프리카 최대 암호화폐 거래소 VALR는 사용자에게 무기한 선물을 제공하기 위해 Hyperliquid를 온체인 인프라 계층으로 사용하고 있습니다.",
+              "중앙화 거래소가 Hyperliquid를 직접 연동한 것은 처음입니다. VALR는 이전에는 자체 백엔드에서 무기한 거래를 제공했으나, 더 나은 사용자 경험을 위해 그 인프라를 Hyperliquid로 전면 교체했습니다. Hyperliquid 위에 구축함으로써 VALR는 사용자가 신뢰하는 인터페이스와 경험에 집중할 수 있고, 사용자는 VALR를 떠나지 않고도 깊은 유동성과 온체인 투명성을 얻습니다."
+            ]
+          },
+          {
+            "id": "powered-by-builder-codes",
+            "title": "빌더 코드로 구동",
+            "paragraphs": [
+              "이 연동은 빌더 코드로 가능합니다. 빌더 코드를 통해 어떤 애플리케이션이든 백엔드를 직접 개발하지 않고 Hyperliquid 유동성에 접속해 주문 단위로 수수료를 받을 수 있습니다. 클라우드의 AWS처럼 빌더는 사용자를 소유하고, Hyperliquid가 유동성과 체결을 제공합니다.",
+              "빌더 코드를 쓰면 빌더는 기술 인프라가 아니라 유통과 UX에서 경쟁하고, 유동성은 하나의 투명한 온체인 거래소에 집중됩니다.",
+              "연동에 관한 VALR CEO 인터뷰는 아래와 같습니다:"
+            ]
+          }
+        ],
+        "media": {
+          "type": "youtube",
+          "id": "7FxR2AfQESI",
+          "badge": "팟캐스트",
+          "title": "The VALR Podcast",
+          "subtitle": "Farzam Ehsani & Jeff Yan"
+        }
+      },
+      {
+        "slug": "portfolio-margin",
+        "title": "포트폴리오 마진",
+        "tag": "제품 업데이트",
+        "date": "Dec 2025",
+        "datetime": "2025-12-23",
+        "image": "e1VQOaswkqDbvvAUZip6JUbSI.png",
+        "sections": [],
+        "paragraphs": [
+          "포트폴리오 마진은 모든 거래를 단일 계정 잔액으로 통합해 자본 효율을 높입니다. 담보를 매도하지 않고 거래할 수 있으며, 거래에 쓰이지 않는 차입 가능 자산은 자동으로 수익을 얻습니다.",
+          "사용자는 BTC와 HYPE를 담보로 USDC·USDT를 빌려 현물·무기한·outcomes를 거래할 수 있습니다. 예를 들어 HYPE만 보유한 채 ETH/USDC 호가창에서 ETH를 살 수 있습니다. 공급 측에서는 적격 호가 자산(USDC·USDT)을 공급해 수익을 얻을 수 있습니다. 차입자가 지불하고 유휴 공급자가 얻는 수익은 동일한 이용률에 따라 시간 단위로 발생합니다.",
+          "포트폴리오 마진은 현물 잔액을 숏 무기한으로 상쇄하고 그 현물을 담보로 쓰는 캐리 트레이드 등을 가능하게 합니다. 현물과 무기한 손익이 상쇄되어 무기한 청산 위험을 줄입니다. 결과적으로 리밸런싱 거래 비용 없이 더 넓은 헤지 가격 구간을 얻습니다."
+        ]
+      },
+      {
+        "slug": "aqav2",
+        "title": "Aligned Quote Assets v2 (AQAv2)",
+        "tag": "제품 업데이트",
+        "date": "May 2026",
+        "datetime": "2026-05-14",
+        "image": "6eOA0YljXxqMAmYzuzoHBX6OC8s.png",
+        "sections": [
+          {
+            "id": "aqav2-spec",
+            "title": "AQAv2 사양",
+            "paragraphs": [
+              "사용자와 배포자 피드백을 바탕으로 Aligned Quote Asset v2(AQAv2) 사양은 “정렬된 호가 자산” 지정을 Hyperliquid 전용이 아닌 스테이블코인으로 확장합니다. AQAv2에서 스테이블코인 배포자는 Hyperliquid 공급에 대한 준비금 수익의 대부분을 프로토콜과 공유합니다.",
+              "AQAv2는 기술 배포자와 트레저리 배포자 두 역할을 도입합니다. 트레저리 배포자는 비용 조정 온체인 기준금리 오라클인 AQA rate의 100%를 프로토콜과 공유하는 트레저리 주소를 지정합니다. 이는 원래 AQA 사양 수익 배분의 두 배입니다. 트레저리 배포자는 50만 HYPE를 스테이킹하며, 온체인 수익 차감에 충분한 잔액이 없으면 슬래시될 수 있습니다. 기술 배포자도 50만 HYPE를 스테이킹하고 정렬된 호가 자산의 신뢰할 수 있는 발행·상환·크로스체인 전송 인프라를 담당합니다. HyperCore에 연결되는 HyperEVM 계약은 트레저리 주소와 리밸런싱합니다. 발행된 HyperCore 토큰에 대응하는 HyperEVM 잔액은 트레저리 주소와 기술 배포자의 연결 EVM 계약 주소 사이에 9:1로 보유됩니다."
+            ]
+          },
+          {
+            "id": "usdc",
+            "title": "USDC",
+            "paragraphs": [
+              "Coinbase가 트레저리 배포자로 USDC에서 AQAv2를 활성화했고, Circle이 CCTP와 네이티브 크로스체인 인프라를 담당하는 기술 배포자입니다. 양측 모두 50만 HYPE를 스테이킹해 AQAv2를 활성화했습니다. Coinbase가 준비금 수익의 대부분을 프로토콜과 공유하면서 USDC는 Hyperliquid에서 가장 정렬된 스테이블코인이 됩니다. 파편화는 경험을 해친다는 피드백은 일관되며, 커뮤니티는 더 이상 유동성과 프로토콜 정렬 중 하나를 선택할 필요가 없습니다."
+            ]
+          }
+        ]
+      }
+    ]
   },
   "notFound": {
     "title": "페이지를 찾을 수 없음",

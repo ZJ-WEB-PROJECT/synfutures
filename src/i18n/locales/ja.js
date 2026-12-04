@@ -227,7 +227,127 @@ export default {
     "back": "ニュース",
     "onThisPage": "このページ内",
     "noHeadings": "このページに見出しはありません",
-    "notFound": "記事が見つかりません"
+    "notFound": "記事が見つかりません",
+    "pressTitles": {
+      "nyse": "NYSE親会社、米国でHyperliquid永久先物市場の開設を計画",
+      "payward": "Payward、米国顧客向けにオンチェーン永久先物を導入へ——まずHyperliquidから",
+      "cxmt": "暗号市場で中国半導体メーカーCXMTの上場前ベットが登場",
+      "wsjConvenience": "この暗号取引プラットフォームはウォール街のコンビニになりつつある",
+      "colossus": "Beyond the Sky —— Jeffrey Yanインタビュー",
+      "sp500": "S&Pダウ・ジョーンズ指数、Trade[XYZ]にS&P 500®永久契約のライセンスを付与（Hyperliquid）",
+      "oilFutures": "いま最も熱い暗号トレードは24時間原油先物",
+      "oilBooming": "24時間稼働の暗号取引所Hyperliquidで原油取引が急増",
+      "policyShop": "Hyperliquid、著名暗号弁護士Jake Chervinsky率いるDeFi政策チームを発足"
+    },
+    "articleItems": [
+      {
+        "slug": "hip-3",
+        "title": "HIP-3",
+        "tag": "プロダクト更新",
+        "date": "Jun 2026",
+        "datetime": "2026-06-23",
+        "image": "BgTJj5fLOjwyvaB2ZzAwDMR69A.png",
+        "sections": [
+          {
+            "id": "hip-3-spec",
+            "title": "HIP-3仕様",
+            "paragraphs": [
+              "Hyperliquid Improvement Proposal 3（HIP-3）により、ビルダーは独自の無期限市場をデプロイできます。50万 HYPE をステークしたデプロイヤーは perp DEX を展開し、市場・オラクル・契約仕様を定義してオンチェーンで運営できます。HIP-3 DEX は高性能な証拠金とオーダーブックを含む HyperCore スタック全体を継承します。各 DEX は独立した証拠金・オーダーブック・デプロイヤー設定を持ちつつ、取引 API は他の HyperCore 操作と統一されています。任意の建値資産を担保にできます。",
+              "その代わり、デプロイヤーは市場運営の責任を負います。悪意ある運営があった場合、バリデータはステーク加重投票でデプロイヤーのステークをスラッシュできます。スラッシュの原則は、プロトコルの正しさ・稼働・性能を脅かす行為を防ぐことです。各 HIP-3 DEX には完全オンチェーンのバックストップ清算もあり、クロス証拠金資産の担保不足ポジションを吸収し、ADL の必要性を下げます。"
+            ]
+          },
+          {
+            "id": "adoption-to-date",
+            "title": "これまでの採用",
+            "paragraphs": [
+              "2025年10月のメインネット開始以降、HIP-3市場は Hyperliquid で最も成長の速い分野です。最大の HIP-3 デプロイヤーである Trade[XYZ] は、株式・指数・商品・FX・プレIPO企業にわたる100超の市場を上場しています。Trade[XYZ] 市場の24時間出来高は現在およそ30〜40億ドルです。",
+              "HIP-3市場は機関からの認識も得ています。2026年3月、S&Pダウ・ジョーンズ指数は Trade[XYZ] に S&P 500 をライセンスし、初の公式ライセンス永久契約としました。Hyperliquid 上の24時間原油パープ取引は <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> と <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> でも取り上げられました。"
+            ]
+          },
+          {
+            "id": "hyperliquid-as-infrastructure",
+            "title": "インフラとしての Hyperliquid",
+            "paragraphs": [
+              "HIP-3 は、従来ひとつの取引所に束ねられてきた機能を分離します。デプロイヤーが市場を設計・立ち上げ、プロトコルが中立なマッチング・清算・決済を提供します。高価に構築・ライセンスされてきた取引インフラが公共ユーティリティになります。デプロイヤー、インターフェース、登録取引所さえもプロトコルに接続し、初日から機関級の執行と流動性を継承できます。",
+              "結果として、品質を犠牲にしないパーミッションレスな市場創出が可能になります。デプロイヤーはインフラ再構築ではなく市場設計と流通で競い、ユーザーは一つの統一口座と API ですべての市場にアクセスします。従来の市場構造が取り残してきた資産と時間帯が、オンチェーンで透明に取引されます。ビルダーコードと同様、HIP-3市場は Hyperliquid があらゆる金融を収容するインフラであることを示しています。"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "valr",
+        "title": "中央集権取引所 VALR が Hyperliquid をインフラ層として利用",
+        "tag": "エコシステム",
+        "date": "Jul 2026",
+        "datetime": "2026-07-02",
+        "image": "aFT7zmRA4yZCAQFAQUoLtUt79p4.png",
+        "sections": [
+          {
+            "id": "valr-integrates-hyperliquid",
+            "title": "VALR が Hyperliquid を統合",
+            "paragraphs": [
+              "取引高でアフリカ最大の暗号資産取引所 VALR は、ユーザーにパーペチュアルを提供するため、オンチェーンインフラ層として Hyperliquid を利用しています。",
+              "中央集権取引所が Hyperliquid を直接統合するのは初めてです。VALR は以前自前バックエンドでパープ取引を提供していましたが、ユーザー体験向上のためそのインフラを Hyperliquid に全面置換しました。Hyperliquid 上に構築することで、VALR はユーザーが信頼する UI と体験に集中できます。ユーザーは VALR を離れずに、深い流動性とオンチェーンの透明性を得られます。"
+            ]
+          },
+          {
+            "id": "powered-by-builder-codes",
+            "title": "ビルダーコードで実現",
+            "paragraphs": [
+              "この統合はビルダーコードによって可能になります。ビルダーコードにより、任意のアプリがバックエンドを自作せずに Hyperliquid の流動性を利用し、注文ごとに手数料を課金できます。クラウドの AWS と同様、ビルダーはユーザーを保有し、Hyperliquid が流動性と執行を提供します。",
+              "ビルダーコードにより、ビルダーは技術インフラではなく流通と UX で競争し、流動性は一つの透明なオンチェーン会場に集中します。",
+              "統合に関する VALR CEO へのインタビューは以下です："
+            ]
+          }
+        ],
+        "media": {
+          "type": "youtube",
+          "id": "7FxR2AfQESI",
+          "badge": "ポッドキャスト",
+          "title": "The VALR Podcast",
+          "subtitle": "Farzam Ehsani & Jeff Yan"
+        }
+      },
+      {
+        "slug": "portfolio-margin",
+        "title": "ポートフォリオ証拠金",
+        "tag": "プロダクト更新",
+        "date": "Dec 2025",
+        "datetime": "2025-12-23",
+        "image": "e1VQOaswkqDbvvAUZip6JUbSI.png",
+        "sections": [],
+        "paragraphs": [
+          "ポートフォリオ証拠金は、すべての取引を単一の口座残高に統合し資本効率を高めます。担保を売却せずに取引でき、取引に使われていない借入可能資産は自動で利回りを得ます。",
+          "ユーザーは BTC と HYPE を担保に USDC・USDT を借り、スポット・パープ・outcomes を取引できます。例えば HYPE のみを保有し、ETH/USDC 板で ETH を買うことも可能です。供給側では適格建値資産（USDC・USDT）を供給して利回りを得られます。借り手の支払いと遊休供給者の収益は、同じ利用率に基づき時間単位で発生します。",
+          "ポートフォリオ証拠金は、スポット残高をショートパープでオフセットし、そのスポットを担保とするキャリー取引なども可能にします。スポットとパープの損益が相殺し、パープ清算リスクを抑えます。結果として、リバランスの取引コストなしにより広いヘッジ価格帯が得られます。"
+        ]
+      },
+      {
+        "slug": "aqav2",
+        "title": "Aligned Quote Assets v2（AQAv2）",
+        "tag": "プロダクト更新",
+        "date": "May 2026",
+        "datetime": "2026-05-14",
+        "image": "6eOA0YljXxqMAmYzuzoHBX6OC8s.png",
+        "sections": [
+          {
+            "id": "aqav2-spec",
+            "title": "AQAv2仕様",
+            "paragraphs": [
+              "ユーザーとデプロイヤーのフィードバックに基づき、Aligned Quote Asset v2（AQAv2）仕様は「アライン建値資産」の指定を Hyperliquid 専有でないステーブルコインにも拡張します。AQAv2 では、ステーブルコインデプロイヤーが Hyperliquid 供給上の準備金利回りの大部分をプロトコルと共有します。",
+              "AQAv2 は技術デプロイヤーとトレジャリーデプロイヤーの二役を導入します。トレジャリーデプロイヤーは、コスト調整済みオンチェーン参照金利オラクルである AQA レートの100%をプロトコルと共有するトレジャリー住所を指定します。これは当初の AQA 仕様の収益シェアの2倍です。トレジャリーデプロイヤーは50万 HYPE をステークし、オンチェーン収益控除に十分な残高がない場合スラッシュ可能です。技術デプロイヤーも50万 HYPE をステークし、アライン建値資産の信頼できるミント・償還・クロスチェーン送金インフラを担います。HyperCore に接続する HyperEVM 契約はトレジャリー住所とリバランスします。ミント済み HyperCore トークンに対応する HyperEVM 残高は、トレジャリー住所と技術デプロイヤーのリンク EVM 契約住所の間で 9:1 で保有されます。"
+            ]
+          },
+          {
+            "id": "usdc",
+            "title": "USDC",
+            "paragraphs": [
+              "Coinbase がトレジャリーデプロイヤーとして USDC で AQAv2 を有効化し、Circle が CCTP とネイティブ・クロスチェーンインフラを担う技術デプロイヤーです。双方が50万 HYPE をステークして AQAv2 を起動しました。Coinbase が準備金利回りの大部分をプロトコルと共有することで、USDC は Hyperliquid 上で最もアラインしたステーブルコインになります。断片化は体験を損なうというフィードバックは一貫しており、コミュニティは流動性とプロトコル整合の二者択一を迫られなくなります。"
+            ]
+          }
+        ]
+      }
+    ]
   },
   "notFound": {
     "title": "ページが見つかりません",

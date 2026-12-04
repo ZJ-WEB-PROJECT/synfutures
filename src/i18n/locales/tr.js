@@ -227,7 +227,127 @@ export default {
     "back": "Haberler",
     "onThisPage": "Bu sayfada",
     "noHeadings": "Sayfada başlık yok",
-    "notFound": "Makale bulunamadı"
+    "notFound": "Makale bulunamadı",
+    "pressTitles": {
+      "nyse": "NYSE sahibi, ABD’de Hyperliquid perpetual piyasası planlıyor",
+      "payward": "Payward, ABD’li müşterilere onchain perpetual vadeli işlemler getirmeyi planlıyor — önce Hyperliquid",
+      "cxmt": "Kripto piyasası, Çinli çip üreticisi CXMT için halka arz öncesi bahisler sunuyor",
+      "wsjConvenience": "Bu kripto işlem platformu Wall Street’in convenience store’u oluyor",
+      "colossus": "Beyond the Sky – Jeffrey Yan röportajı",
+      "sp500": "S&P Dow Jones Indices, Trade[XYZ]’ye Hyperliquid’de S&P 500® perpetual sözleşmeleri için lisans verdi",
+      "oilFutures": "En sıcak yeni kripto işlemi: 7/24 petrol vadeli işlemleri",
+      "oilBooming": "7/24 kripto borsası Hyperliquid’de petrol işlemleri patlıyor",
+      "policyShop": "Hyperliquid, ünlü kripto avukatı Jake Chervinsky liderliğinde DeFi politika ekibi kuruyor"
+    },
+    "articleItems": [
+      {
+        "slug": "hip-3",
+        "title": "HIP-3",
+        "tag": "Ürün Güncellemesi",
+        "date": "Jun 2026",
+        "datetime": "2026-06-23",
+        "image": "BgTJj5fLOjwyvaB2ZzAwDMR69A.png",
+        "sections": [
+          {
+            "id": "hip-3-spec",
+            "title": "HIP-3 spesifikasyonu",
+            "paragraphs": [
+              "Hyperliquid Improvement Proposal 3 (HIP-3), builder’ların kendi perpetual piyasalarını deploy etmesini sağlar. 500k HYPE stake eden herhangi bir deployer, bir perp DEX deploy edebilir; piyasaları, oracle’ları ve sözleşme spesifikasyonlarını tanımlayıp onchain işletebilir. HIP-3 DEX’leri, yüksek performanslı marjin ve emir defterleri dahil tüm HyperCore yığınını miras alır. Her DEX bağımsız marjin, emir defteri ve deployer ayarlarına sahiptir; trading API ise diğer tüm HyperCore işlemleriyle birleşik kalır. Herhangi bir quote varlık teminat olabilir.",
+              "Karşılığında deployer’lar piyasa işletiminden sorumludur: kötü niyetli işletimde validator’lar stake ağırlıklı oyla deployer stake’ini slash edebilir. İlkeler, protokol doğruluğunu, uptime’ı veya performansı tehlikeye atan davranışı önlemektir. Her HIP-3 DEX ayrıca çapraz marjinli varlıklardaki yetersiz teminatlı pozisyonları emen ve ADL ihtiyacını azaltan tamamen onchain bir backstop tasfiye ediciye sahiptir."
+            ]
+          },
+          {
+            "id": "adoption-to-date",
+            "title": "Bugüne kadarki benimsenme",
+            "paragraphs": [
+              "Ekim 2025 mainnet lansmanından bu yana HIP-3 piyasaları Hyperliquid’in en hızlı büyüyen segmentidir. En büyük HIP-3 deployer’ı Trade[XYZ], hisse, endeks, emtia, FX ve halka arz öncesi şirketlerde 100’den fazla piyasa listeledi. Trade[XYZ] piyasaları şu an ~$3–4B 24s hacim ortalamasına sahip.",
+              "HIP-3 piyasaları kurumsal tanınırlık da kazandı. Mart 2026’da S&P Dow Jones Indices, Trade[XYZ]’ye ilk resmi lisanslı perpetual sözleşmesi için S&P 500 lisansı verdi. Hyperliquid’deki 7/24 petrol perps ticareti <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> ve <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> tarafından ele alındı."
+            ]
+          },
+          {
+            "id": "hyperliquid-as-infrastructure",
+            "title": "Altyapı olarak Hyperliquid",
+            "paragraphs": [
+              "HIP-3, geleneksel olarak tek bir borsada birleştirilen işlevleri ayırır. Deployer’lar piyasaları tasarlar ve başlatır; protokol nötr eşleşme, takas ve settlement sağlar. Tarihsel olarak pahalı inşa edilip lisanslanan trading altyapısı kamusal bir utility olur. Deployer’lar, arayüzler ve hatta kayıtlı borsalar protokole bağlanıp ilk günden kurumsal düzeyde yürütme ve likiditeyi miras alabilir.",
+              "Sonuç, kaliteden ödün vermeden permissionless piyasa yaratımıdır. Deployer’lar altyapıyı yeniden kurmak yerine piyasa tasarımı ve dağıtımda rekabet eder. Kullanıcılar tüm piyasalara tek birleşik hesap ve API ile erişir. Geleneksel piyasa yapısının hizmet etmediği varlıklar ve saatler onchain şeffaf şekilde işlem görür. Builder codes gibi HIP-3 piyasaları, Hyperliquid’in tüm finansı barındıran altyapı olduğunu gösterir."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "valr",
+        "title": "Merkezi borsa VALR, Hyperliquid’i altyapı katmanı olarak kullanıyor",
+        "tag": "Ekosistem",
+        "date": "Jul 2026",
+        "datetime": "2026-07-02",
+        "image": "aFT7zmRA4yZCAQFAQUoLtUt79p4.png",
+        "sections": [
+          {
+            "id": "valr-integrates-hyperliquid",
+            "title": "VALR Hyperliquid’i entegre ediyor",
+            "paragraphs": [
+              "Hacme göre Afrika’nın en büyük kripto borsası VALR, kullanıcılarına perpetual sunmak için Hyperliquid’i onchain altyapı katmanı olarak kullanıyor.",
+              "Merkezi bir borsanın Hyperliquid’i doğrudan entegre etmesi ilk kez. VALR daha önce kendi backend’inde perps sunuyordu; daha iyi deneyim için o altyapıyı tamamen Hyperliquid ile değiştirdi. Hyperliquid üzerine inşa ederek VALR, kullanıcıların güvendiği arayüze odaklanabilir; kullanıcılar VALR’dan ayrılmadan derin likidite ve onchain şeffaflık elde eder."
+            ]
+          },
+          {
+            "id": "powered-by-builder-codes",
+            "title": "Builder codes ile güçlendirildi",
+            "paragraphs": [
+              "Entegrasyon builder codes sayesinde mümkün. Builder codes, herhangi bir uygulamanın backend geliştirmeden Hyperliquid likiditesine bağlanıp emir başına ücret almasını sağlar. Bulutta AWS gibi builder’lar kullanıcılarına sahip olurken Hyperliquid likidite ve yürütmeyi sağlar.",
+              "Builder codes ile builder’lar teknik altyapı yerine dağıtım ve UX’te rekabet ederken likidite tek şeffaf onchain mekânda toplanır.",
+              "Entegrasyon hakkında VALR CEO’su ile röportaj aşağıda:"
+            ]
+          }
+        ],
+        "media": {
+          "type": "youtube",
+          "id": "7FxR2AfQESI",
+          "badge": "Podcast",
+          "title": "The VALR Podcast",
+          "subtitle": "Farzam Ehsani & Jeff Yan ile"
+        }
+      },
+      {
+        "slug": "portfolio-margin",
+        "title": "Portföy marjini",
+        "tag": "Ürün Güncellemesi",
+        "date": "Dec 2025",
+        "datetime": "2025-12-23",
+        "image": "e1VQOaswkqDbvvAUZip6JUbSI.png",
+        "sections": [],
+        "paragraphs": [
+          "Portföy marjini, sermaye verimliliği için tüm ticareti tek hesap bakiyesinde birleştirir. Kullanıcılar teminatı satmadan işlem yapabilir; işlemde kullanılmayan borçlanılabilir varlıklar otomatik getiri kazanır.",
+          "Kullanıcılar BTC ve HYPE’ı teminat olarak kullanıp USDC ve USDT borçlanarak spot, perps ve outcomes işlemleri yapabilir. Örneğin yalnızca HYPE tutup ETH/USDC defterinden ETH almak. Arz tarafında uygun quote varlıklar (USDC ve USDT) sağlanabilir. Borçlananlar öder, atıl sağlayıcılar aynı kullanım oranına göre saatlik kazanır.",
+          "Portföy marjini, spot bakiyenin kısa perps ile dengelendiği ve o spot ile teminatlandığı carry trade gibi işlevleri açar. Spot ve perp pnl birbirini dengeler ve perp tasfiyesine karşı korur. Sonuç: yeniden dengeleme ticaret maliyeti olmadan daha geniş hedge fiyat aralığı."
+        ]
+      },
+      {
+        "slug": "aqav2",
+        "title": "Aligned Quote Assets v2 (AQAv2)",
+        "tag": "Ürün Güncellemesi",
+        "date": "May 2026",
+        "datetime": "2026-05-14",
+        "image": "6eOA0YljXxqMAmYzuzoHBX6OC8s.png",
+        "sections": [
+          {
+            "id": "aqav2-spec",
+            "title": "AQAv2 spesifikasyonu",
+            "paragraphs": [
+              "Kullanıcı ve deployer geri bildirimlerine dayanarak Aligned Quote Asset v2 (AQAv2) spesifikasyonu, “aligned quote asset” tanımını Hyperliquid’e özgü olmayan stablecoin’lere genişletir. AQAv2 altında stablecoin deployer’ları Hyperliquid arzları üzerindeki rezerv getirisi gelirinin büyük çoğunluğunu protokolle paylaşır.",
+              "AQAv2 iki rol getirir: teknik deployer ve hazine deployer’ı. Hazine deployer’ı, AQA rate’in (maliyet ayarlı onchain referans faiz oracle’ı) %100’ünü protokolle paylaşan bir hazine adresi belirler — orijinal AQA spesifikasyonunun iki katı gelir paylaşımı. 500k HYPE stake eder; onchain kesintiler için bakiye yetersizse slash edilebilir. Teknik deployer da 500k HYPE stake eder ve güvenilir mint, redemption ve zincirler arası transfer altyapısından sorumludur. HyperCore’a bağlı HyperEVM sözleşmesi hazine adresiyle rebalance olur. Mint edilen HyperCore token’larına karşılık gelen HyperEVM bakiyesi hazine adresi ile teknik deployer’ın bağlı EVM sözleşmesi arasında 9:1 tutulur."
+            ]
+          },
+          {
+            "id": "usdc",
+            "title": "USDC",
+            "paragraphs": [
+              "Coinbase, hazine deployer’ı olarak USDC’de AQAv2’yi etkinleştirdi; Circle CCTP ve native zincirler arası altyapı için teknik deployer. Her ikisi de 500k HYPE stake etti. Coinbase rezerv getirisi gelirinin büyük kısmını protokolle paylaştıkça USDC, Hyperliquid’deki en aligned stablecoin olacak. Geri bildirim tutarlı: parçalanma deneyimi bozar. Topluluk artık likidite ile protokol hizalaması arasında seçim yapmak zorunda değil."
+            ]
+          }
+        ]
+      }
+    ]
   },
   "notFound": {
     "title": "Sayfa bulunamadı",

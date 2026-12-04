@@ -89,9 +89,9 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRoute } from 'vue-router'
-import { getNewsArticle } from '@/data/newsArticles'
+import { getNewsArticle } from '@/i18n'
 
-const { t } = useI18n()
+const { t, locale } = useI18n()
 
 const images = import.meta.glob('../assets/images/*.{png,webp,svg,gif,jpg,jpeg}', { eager: true, import: 'default' })
 
@@ -105,7 +105,7 @@ const content = ref(null)
 const activeId = ref('')
 let scrollFrame = 0
 
-const article = computed(() => getNewsArticle(String(route.params.slug || '')))
+const article = computed(() => getNewsArticle(String(route.params.slug || ''), locale.value))
 const tocSections = computed(() => (article.value?.sections || []).filter((section) => section.title))
 const plainParagraphs = computed(() => article.value?.paragraphs || [])
 const hasBody = computed(() =>

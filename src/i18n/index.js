@@ -99,6 +99,19 @@ export function getGuideDocuments(code = i18n.global.locale.value) {
   return Array.isArray(docs) ? docs : []
 }
 
+/** News article cards/detail copy for a locale. */
+export function getNewsArticles(code = i18n.global.locale.value) {
+  const packs = i18n.global.messages.value
+  const items = packs[code]?.news?.articleItems
+    || packs[DEFAULT_LOCALE]?.news?.articleItems
+    || packs[FALLBACK_LOCALE]?.news?.articleItems
+  return Array.isArray(items) ? items : []
+}
+
+export function getNewsArticle(slug, code = i18n.global.locale.value) {
+  return getNewsArticles(code).find((item) => item.slug === slug) || null
+}
+
 /** 读取当前语言下的数组文案 */
 export function useLocaleList(path) {
   const { messages: localeMessages, locale } = useI18n()

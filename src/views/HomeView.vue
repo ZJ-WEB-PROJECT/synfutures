@@ -27,6 +27,6 @@ function scrollToSection() {
   el?.scrollIntoView({ behavior: 'smooth' })
 }
 
-onMounted(scrollToSection)
+onMounted()
 watch(() => route.query.s, scrollToSection)
 </script>

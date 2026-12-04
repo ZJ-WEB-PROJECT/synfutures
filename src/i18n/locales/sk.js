@@ -227,7 +227,127 @@ export default {
     "back": "Správy",
     "onThisPage": "Na tejto stránke",
     "noHeadings": "Na stránke nie sú nadpisy",
-    "notFound": "Článok sa nenašiel"
+    "notFound": "Článok sa nenašiel",
+    "pressTitles": {
+      "nyse": "Vlastník NYSE plánuje trh s Hyperliquid perpetualmi v USA",
+      "payward": "Payward chce priniesť onchain perpetual futures americkým klientom, začínajúc na Hyperliquide",
+      "cxmt": "Kryptotrh ponúka pre-IPO stávky na čínskeho výrobcu čipov CXMT",
+      "wsjConvenience": "Táto kryptoiná obchodná platforma sa stáva convenience store Wall Streetu",
+      "colossus": "Beyond the Sky – Rozhovor s Jeffreym Yanom",
+      "sp500": "S&P Dow Jones Indices udeľuje licenciu S&P 500® spoločnosti Trade[XYZ] na perpetual kontrakty na Hyperliquide",
+      "oilFutures": "Najhorúcejší nový krypto obchod: 24/7 ropné futures",
+      "oilBooming": "Obchodovanie s ropou boomuje na 24/7 krypto burze Hyperliquid",
+      "policyShop": "Hyperliquid spúšťa DeFi politický tím vedený krypto právnikom Jakeom Chervinskym"
+    },
+    "articleItems": [
+      {
+        "slug": "hip-3",
+        "title": "HIP-3",
+        "tag": "Aktualizácia produktu",
+        "date": "Jun 2026",
+        "datetime": "2026-06-23",
+        "image": "BgTJj5fLOjwyvaB2ZzAwDMR69A.png",
+        "sections": [
+          {
+            "id": "hip-3-spec",
+            "title": "Špecifikácia HIP-3",
+            "paragraphs": [
+              "Hyperliquid Improvement Proposal 3 (HIP-3) umožňuje builderom deployovať vlastné perpetual trhy. Akýkoľvek deployer, ktorý stakeuje 500k HYPE, môže deployovať perp DEX, definovať trhy, oracle a špecifikácie kontraktov a prevádzkovať ich onchain. HIP-3 DEX-y dedia celý HyperCore stack vrátane vysokovýkonného marginu a order bookov. Každý DEX má nezávislý margin, order booky a nastavenia deployera, pričom trading API zostáva zjednotená s ostatnými akciami HyperCore. Akékoľvek quote aktívum môže slúžiť ako kolaterál.",
+              "Výmenou za to deployeri nesú zodpovednosť za prevádzku trhu: pri škodlivej prevádzke môžu validátori slashnúť stake deployera stake-váženým hlasovaním. Princíp je predchádzať správaniu, ktoré ohrozuje správnosť, uptime alebo výkon protokolu. Každý HIP-3 DEX má aj plne onchain backstop likvidátora, ktorý absorbuje podkolateralizované pozície na cross-margin aktívach a znižuje potrebu ADL."
+            ]
+          },
+          {
+            "id": "adoption-to-date",
+            "title": "Adopcia doteraz",
+            "paragraphs": [
+              "Od spustenia mainnetu v októbri 2025 sú HIP-3 trhy najrýchlejšie rastúcim segmentom Hyperliquid. Najväčší HIP-3 deployer Trade[XYZ] zalistoval viac ako 100 trhov v akciách, indexoch, komoditách, FX a pre-IPO spoločnostiach. Trhy Trade[XYZ] majú teraz priemerne ~$3–4B 24h objemu.",
+              "HIP-3 trhy získali aj inštitucionálne uznanie. V marci 2026 S&P Dow Jones Indices licencovali S&P 500 spoločnosti Trade[XYZ] pre jej prvý oficiálne licencovaný perpetual kontrakt. 24/7 obchodovanie oil perps na Hyperliquid pokryli <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> a <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+            ]
+          },
+          {
+            "id": "hyperliquid-as-infrastructure",
+            "title": "Hyperliquid ako infraštruktúra",
+            "paragraphs": [
+              "HIP-3 oddeľuje funkcie, ktoré boli tradične spojené v jednej burze. Deployeri navrhujú a spúšťajú trhy; protokol poskytuje neutrálne matching, clearing a settlement. Obchodná infraštruktúra, historicky drahá na výstavbu a licencovanie, sa stáva verejným utility. Deployeri, rozhrania a dokonca registrované burzy sa môžu pripojiť a od prvého dňa dediť inštitucionálne vykonávanie a likviditu.",
+              "Výsledkom je permissionless tvorba trhov bez obetovania kvality. Deployeri súťažia v dizajne a distribúcii namiesto znovuvýstavby infraštruktúry. Používatelia pristupujú ku všetkým trhom cez jeden jednotný účet a API. Aktíva a hodiny, ktoré tradičná trhová štruktúra neobslúžila, sa obchodujú transparentne onchain. Podobne ako builder codes ukazujú HIP-3 trhy, ako Hyperliquid slúži ako infraštruktúra na ubytovanie všetkých financií."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "valr",
+        "title": "Centralizovaná burza VALR používa Hyperliquid ako infraštruktúrnu vrstvu",
+        "tag": "Ekosystém",
+        "date": "Jul 2026",
+        "datetime": "2026-07-02",
+        "image": "aFT7zmRA4yZCAQFAQUoLtUt79p4.png",
+        "sections": [
+          {
+            "id": "valr-integrates-hyperliquid",
+            "title": "VALR integruje Hyperliquid",
+            "paragraphs": [
+              "VALR, najväčšia africká krypto burza podľa objemu, používa Hyperliquid ako onchain infraštruktúrnu vrstvu na prinesenie perpetualov svojim používateľom.",
+              "Ide o prvý prípad, keď centralizovaná burza priamo integruje Hyperliquid. VALR predtým ponúkala perps na vlastnom backende a túto infraštruktúru úplne nahradila Hyperliquidom pre lepší zážitok. Stavbou na Hyperliquid sa VALR môže sústrediť na rozhranie, ktorému používatelia dôverujú; oni získajú hlbokú likviditu a onchain transparentnosť bez opustenia VALR."
+            ]
+          },
+          {
+            "id": "powered-by-builder-codes",
+            "title": "Poháňané builder codes",
+            "paragraphs": [
+              "Integráciu umožňujú builder codes. Umožňujú akejkoľvek aplikácii napojiť sa na likviditu Hyperliquid a účtovať poplatky podľa objednávky bez vývoja backendu. Podobne ako AWS v cloude, builderi vlastnia svojich používateľov a Hyperliquid poskytuje likviditu a vykonávanie.",
+              "S builder codes builderi súťažia v distribúcii a UX namiesto technickej infraštruktúry, zatiaľ čo likvidita sa koncentruje na jednom transparentnom onchain venue.",
+              "Nižšie je rozhovor s CEO VALR o integrácii:"
+            ]
+          }
+        ],
+        "media": {
+          "type": "youtube",
+          "id": "7FxR2AfQESI",
+          "badge": "Podcast",
+          "title": "The VALR Podcast",
+          "subtitle": "s Farzamom Ehsanim & Jeffom Yanom"
+        }
+      },
+      {
+        "slug": "portfolio-margin",
+        "title": "Portfóliový margin",
+        "tag": "Aktualizácia produktu",
+        "date": "Dec 2025",
+        "datetime": "2025-12-23",
+        "image": "e1VQOaswkqDbvvAUZip6JUbSI.png",
+        "sections": [],
+        "paragraphs": [
+          "Portfóliový margin zjednocuje všetko obchodovanie do jedného zostatku účtu pre kapitálovú efektivitu. Používatelia môžu obchodovať bez predaja kolaterálu a všetky nepoužívané požičateľné aktíva automaticky zarábajú yield.",
+          "BTC a HYPE možno použiť ako kolaterál na požičanie USDC a USDT na obchodovanie spotu, perps a outcomes. Príklad: držať iba HYPE a kúpiť ETH na knihe ETH/USDC. Na strane ponuky možno poskytnúť oprávnené quote aktíva (USDC a USDT). Dlžníci platia a idle poskytovatelia zarábajú hodinovo podľa rovnakej miery využitia.",
+          "Portfóliový margin odomyká funkcie ako carry trade, kde spotový zostatok kompenzuje short perp kolateralizovaný týmto spotom. Spot a perp pnl sa vyvažujú a chránia pred likvidáciou perpu. Výsledok: širší hedžovaný cenový rozsah bez nákladov na rebalancovanie."
+        ]
+      },
+      {
+        "slug": "aqav2",
+        "title": "Aligned Quote Assets v2 (AQAv2)",
+        "tag": "Aktualizácia produktu",
+        "date": "May 2026",
+        "datetime": "2026-05-14",
+        "image": "6eOA0YljXxqMAmYzuzoHBX6OC8s.png",
+        "sections": [
+          {
+            "id": "aqav2-spec",
+            "title": "Špecifikácia AQAv2",
+            "paragraphs": [
+              "Na základe spätnej väzby používateľov a deployerov špecifikácia Aligned Quote Asset v2 (AQAv2) rozširuje označenie „aligned quote asset“ na stablecoiny, ktoré nie sú exkluzívne pre Hyperliquid. Pod AQAv2 deployeri stablecoinov zdieľajú s protokolom drvivú väčšinu výnosov z rezerv na ich Hyperliquid supply.",
+              "AQAv2 zavádza dve role: technického deployera a treasury deployera. Treasury deployer určuje treasury adresu, ktorá zdieľa 100 % AQA rate (onchain referenčný úrok oracle upravený o náklady) s protokolom — dvojnásobok pôvodnej AQA špecifikácie. Stakeuje 500k HYPE, slashovateľné, ak zostatok nestačí na onchain zrážky. Technický deployer tiež stakeuje 500k HYPE a zodpovedá za spoľahlivý mint, redemption a cross-chain transfery. HyperEVM kontrakt prepojený na HyperCore sa rebalancuje s treasury adresou. HyperEVM zostatok mintovaných HyperCore tokenov sa drží 9:1 medzi treasury adresou a prepojeným EVM kontraktom technického deployera."
+            ]
+          },
+          {
+            "id": "usdc",
+            "title": "USDC",
+            "paragraphs": [
+              "Coinbase aktivovala AQAv2 na USDC ako treasury deployer, Circle je technický deployer pre CCTP a natívnu cross-chain infraštruktúru. Obaja stakeovali 500k HYPE. Keďže Coinbase zdieľa väčšinu výnosov z rezerv s protokolom, USDC sa stane najviac aligned stablecoinom na Hyperliquid. Spätná väzba je konzistentná: fragmentácia zhoršuje skúsenosť. Komunita už nemusí voliť medzi likviditou a zarovnaním s protokolom."
+            ]
+          }
+        ]
+      }
+    ]
   },
   "notFound": {
     "title": "Stránka sa nenašla",

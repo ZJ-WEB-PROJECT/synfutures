@@ -15,7 +15,7 @@
     <div class="news">
       <p class="kicker pd-80">{{ $t('home.news.kicker') }}</p>
       <ul>
-        <li v-for="item in articles" :key="item.href">
+        <li v-for="item in articles" :key="item.id">
           <a :href="item.href" target="_blank" rel="noopener noreferrer">
             <span class="meta">
               <span class="source">{{ item.source }}</span>
@@ -69,7 +69,8 @@
 </template>
 
 <script setup>
-import { onMounted, ref } from 'vue'
+import { computed, onMounted, ref } from 'vue'
+import { useI18n } from 'vue-i18n'
 import { useLocaleList } from '@/i18n'
 import stripeSrc from '@/assets/media/HL-webstripe_2-full.mp4'
 import stripePoster from '@/assets/images/d8FwOPCxPsqogeHih5TDytUfuVE.png'
@@ -81,29 +82,38 @@ function srcFor(file) {
   return hit?.[1]
 }
 
-const articles = [
+const { t } = useI18n()
+
+const articleMeta = [
   {
+    id: 'cxmt',
     source: 'Bloomberg',
     date: 'Jul 15, 2026',
     datetime: '2026-07-15',
-    title: 'Crypto Market Offers Pre-IPO Bets on Chinese Chipmaker CXMT',
     href: 'https://www.bloomberg.com/news/articles/2026-07-15/crypto-market-offers-pre-ipo-bets-on-chinese-chipmaker-cxmt',
   },
   {
+    id: 'wsjConvenience',
     source: 'Wall Street Journal',
     date: 'Jun 2, 2026',
     datetime: '2026-06-02',
-    title: 'This Crypto-Trading Platform Is Emerging as Wall Street’s Convenience Store',
     href: 'https://www.wsj.com/finance/currencies/this-crypto-trading-platform-is-emerging-as-wall-streets-convenience-store-012e050c',
   },
   {
+    id: 'colossus',
     source: 'Colossus',
     date: 'Apr 1, 2026',
     datetime: '2026-04-01',
-    title: 'Beyond the Sky – Interview with Jeffrey Yan',
     href: 'https://colossus.com/article/beyond-the-sky-jeffrey-yan-hyperliquid/',
   },
 ]
+
+const articles = computed(() =>
+  articleMeta.map((item) => ({
+    ...item,
+    title: t(`news.pressTitles.${item.id}`),
+  })),
+)
 
 const faqs = useLocaleList('home.faq.items')
 const open = ref(-1)

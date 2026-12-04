@@ -227,7 +227,127 @@ export default {
     "back": "Hírek",
     "onThisPage": "Ezen az oldalon",
     "noHeadings": "Nincs cím az oldalon",
-    "notFound": "Cikk nem található"
+    "notFound": "Cikk nem található",
+    "pressTitles": {
+      "nyse": "A NYSE tulajdonosa Hyperliquid perpetual piacot tervez az USA-ban",
+      "payward": "A Payward onchain perpetual határidősökkel lépne be az amerikai ügyfelekhez, Hyperliquiden kezdve",
+      "cxmt": "A kriptopiac pre-IPO fogadásokat kínál a kínai chipgyártó CXMT-re",
+      "wsjConvenience": "Ez a kriptokereskedési platform a Wall Street convenience store-jává válik",
+      "colossus": "Beyond the Sky – Interjú Jeffrey Yannal",
+      "sp500": "Az S&P Dow Jones Indices S&P 500® licencet ad a Trade[XYZ]-nek Hyperliquid perpetual szerződésekhez",
+      "oilFutures": "A legforróbb új kriptoügylet: 24/7 olajhatáridősök",
+      "oilBooming": "Az olajkereskedés robban a 24/7 kriptotőzsdén, a Hyperliquiden",
+      "policyShop": "A Hyperliquid DeFi szakpolitikai csapatot indít Jake Chervinsky kriptoügyvéd vezetésével"
+    },
+    "articleItems": [
+      {
+        "slug": "hip-3",
+        "title": "HIP-3",
+        "tag": "Termékfrissítés",
+        "date": "Jun 2026",
+        "datetime": "2026-06-23",
+        "image": "BgTJj5fLOjwyvaB2ZzAwDMR69A.png",
+        "sections": [
+          {
+            "id": "hip-3-spec",
+            "title": "HIP-3 specifikáció",
+            "paragraphs": [
+              "A Hyperliquid Improvement Proposal 3 (HIP-3) lehetővé teszi, hogy a builderek saját perpetual piacokat deployoljanak. Bármely deployer, aki 500k HYPE-ot stakeel, deployolhat egy perp DEX-et, meghatározhatja a piacokat, oracle-öket és szerződés-specifikációkat, és onchain üzemeltetheti őket. A HIP-3 DEX-ek öröklik a teljes HyperCore stacket, beleértve a nagy teljesítményű margint és order bookokat. Minden DEX független marginnel, order bookokkal és deployer-beállításokkal rendelkezik, miközben a trading API egységes marad a többi HyperCore-művelettel. Bármely quote eszköz fedezetként szolgálhat.",
+              "Cserébe a deployerek felelnek a piacüzemeltetésért: rosszindulatú működés esetén a validátorok stake-súlyozott szavazással slasholhatják a deployer stakejét. Az elv az, hogy megakadályozzák a protokoll helyességét, uptime-ját vagy teljesítményét veszélyeztető viselkedést. Minden HIP-3 DEX-nek van teljesen onchain backstop likvidátora is, amely elnyeli az alulfedezett pozíciókat cross-margin eszközökön, és csökkenti az ADL szükségét."
+            ]
+          },
+          {
+            "id": "adoption-to-date",
+            "title": "Eddigi elfogadás",
+            "paragraphs": [
+              "A 2025. októberi mainnet indulás óta a HIP-3 piacok a Hyperliquid leggyorsabban növekvő szegmense. A legnagyobb HIP-3 deployer, a Trade[XYZ], több mint 100 piacot listázott részvények, indexek, árucikkek, FX és pre-IPO cégek körében. A Trade[XYZ] piacok jelenlegi 24 órás volumene ~$3–4B.",
+              "A HIP-3 piacok intézményi elismerést is szereztek. 2026 márciusában az S&P Dow Jones Indices az S&P 500-at licencelte a Trade[XYZ]-nek az első hivatalosan licencelt perpetual szerződéséhez. A Hyperliquid 24/7 olaj-perp kereskedését a <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> és a <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> is tárgyalta."
+            ]
+          },
+          {
+            "id": "hyperliquid-as-infrastructure",
+            "title": "Hyperliquid mint infrastruktúra",
+            "paragraphs": [
+              "A HIP-3 szétválasztja azokat a funkciókat, amelyeket hagyományosan egyetlen tőzsdébe csomagoltak. A deployerek tervezik és indítják a piacokat; a protokoll semleges matchinget, clearinget és settlementet nyújt. A történelmileg drágán épített és licencelt kereskedési infrastruktúra közüzemi jellegűvé válik. Deployerek, felületek és akár regisztrált tőzsdék is csatlakozhatnak, és az első naptól intézményi szintű végrehajtást és likviditást örökölnek.",
+              "Az eredmény permissionless piaclétrehozás minőségfeláldozás nélkül. A deployerek a piacdizájnon és a disztribúción versenyeznek, nem az infrastruktúra újraépítésén. A felhasználók minden piachoz egy egységes számlán és API-n férnek hozzá. Azok az eszközök és órák, amelyeket a hagyományos piacszerkezet nem szolgált ki, átláthatóan forognak onchain. A builder codes-hoz hasonlóan a HIP-3 piacok megmutatják, hogyan szolgál a Hyperliquid a teljes pénzügyi világ befogadó infrastruktúrájaként."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "valr",
+        "title": "A központosított VALR tőzsde a Hyperliquidet infrastruktúra-rétegként használja",
+        "tag": "Ökoszisztéma",
+        "date": "Jul 2026",
+        "datetime": "2026-07-02",
+        "image": "aFT7zmRA4yZCAQFAQUoLtUt79p4.png",
+        "sections": [
+          {
+            "id": "valr-integrates-hyperliquid",
+            "title": "A VALR integrálja a Hyperliquidet",
+            "paragraphs": [
+              "A VALR, Afrika legnagyobb kriptotőzsdéje forgalom alapján, a Hyperliquidet onchain infrastruktúra-rétegként használja, hogy perpetualokat vigyen a felhasználóihoz.",
+              "Ez az első alkalom, hogy egy központosított tőzsde közvetlenül integrálja a Hyperliquidet. A VALR korábban saját backendjén kínált perps-kereskedést, és a jobb élmény érdekében azt teljesen Hyperliquidre cserélte. A Hyperliquidre építve a VALR a felhasználók által megbízott felületre koncentrálhat; ők a VALR elhagyása nélkül kapnak mély likviditást és onchain átláthatóságot."
+            ]
+          },
+          {
+            "id": "powered-by-builder-codes",
+            "title": "Builder codes által támogatva",
+            "paragraphs": [
+              "Az integrációt a builder codes teszi lehetővé. Ezekkel bármely alkalmazás elérheti a Hyperliquid likviditását, és rendelésenkénti díjat számíthat fel backend fejlesztése nélkül. Mint az AWS a felhőben, a builderek birtokolják a felhasználóikat, a Hyperliquid pedig a likviditást és a végrehajtást adja.",
+              "Builder codes mellett a builderek a disztribúción és UX-en versenyeznek a technikai infrastruktúra helyett, miközben a likviditás egy átlátható onchain helyszínre koncentrálódik.",
+              "Alább a VALR CEO-jának interjúja az integrációról:"
+            ]
+          }
+        ],
+        "media": {
+          "type": "youtube",
+          "id": "7FxR2AfQESI",
+          "badge": "Podcast",
+          "title": "The VALR Podcast",
+          "subtitle": "Farzam Ehsanival & Jeff Yannal"
+        }
+      },
+      {
+        "slug": "portfolio-margin",
+        "title": "Portfóliómargin",
+        "tag": "Termékfrissítés",
+        "date": "Dec 2025",
+        "datetime": "2025-12-23",
+        "image": "e1VQOaswkqDbvvAUZip6JUbSI.png",
+        "sections": [],
+        "paragraphs": [
+          "A portfóliómargin az összes kereskedést egyetlen számlaegyenlegbe egyesíti a tőkehatékonyság érdekében. A felhasználók fedezet eladása nélkül kereskedhetnek, és a nem használt kölcsönözhető eszközök automatikusan hozamot termelnek.",
+          "BTC és HYPE fedezetként használható USDC és USDT kölcsönzésére spot, perps és outcomes kereskedéshez. Példa: csak HYPE tartása és ETH vétele az ETH/USDC könyvön. A kínálati oldalon jogosult quote eszközök (USDC és USDT) nyújthatók. A hitelfelvevők fizetnek, az idle szolgáltatók óránként ugyanazon kihasználtsági ráta szerint keresnek.",
+          "A portfóliómargin olyan funkciókat nyit meg, mint a carry trade, ahol egy spot egyenleget short perp ellensúlyoz, amelyet az a spot fedez. A spot és perp pnl kiegyenlíti egymást, és véd a perp likvidáció ellen. Eredmény: szélesebb hedgelt ársáv újrasúlyozási kereskedési költség nélkül."
+        ]
+      },
+      {
+        "slug": "aqav2",
+        "title": "Aligned Quote Assets v2 (AQAv2)",
+        "tag": "Termékfrissítés",
+        "date": "May 2026",
+        "datetime": "2026-05-14",
+        "image": "6eOA0YljXxqMAmYzuzoHBX6OC8s.png",
+        "sections": [
+          {
+            "id": "aqav2-spec",
+            "title": "AQAv2 specifikáció",
+            "paragraphs": [
+              "Felhasználói és deployer visszajelzések alapján az Aligned Quote Asset v2 (AQAv2) specifikáció kiterjeszti az „aligned quote asset” megjelölést a Hyperliquidre nem kizárólagos stablecoinokra. Az AQAv2 alatt a stablecoin-deployerek a Hyperliquid-supplyjuk tartalékhozam-bevételének túlnyomó részét megosztják a protokollal.",
+              "Az AQAv2 két szerepet vezet be: technikai deployert és treasury deployert. A treasury deployer olyan treasury címet jelöl ki, amely az AQA rate (költségkorrigált onchain referencia-kamat oracle) 100%-át megosztja a protokollal — kétszerese az eredeti AQA specifikáció bevételmegosztásának. 500k HYPE-ot stakeel, slasholható, ha az egyenleg nem elegendő az onchain levonásokhoz. A technikai deployer szintén 500k HYPE-ot stakeel, és a megbízható mint, redemption és cross-chain átutalás infrastruktúrájáért felel. A HyperCore-hoz kapcsolt HyperEVM szerződés a treasury címmel rebalanceol. A mintelt HyperCore tokenekhez tartozó HyperEVM egyenleg 9:1 arányban van a treasury cím és a technikai deployer kapcsolt EVM szerződése között."
+            ]
+          },
+          {
+            "id": "usdc",
+            "title": "USDC",
+            "paragraphs": [
+              "A Coinbase treasury deployerként aktiválta az AQAv2-t USDC-n, a Circle a CCTP és a natív cross-chain infrastruktúra technikai deployere. Mindketten 500k HYPE-ot stakeeltek. A Coinbase a tartalékhozam nagy részét a protokollal megosztva az USDC lesz a leginkább aligned stablecoin a Hyperliquiden. A visszajelzés konzisztens: a széttagoltság rontja az élményt. A közösségnek többé nem kell a likviditás és a protokoll-illeszkedés között választania."
+            ]
+          }
+        ]
+      }
+    ]
   },
   "notFound": {
     "title": "Az oldal nem található",

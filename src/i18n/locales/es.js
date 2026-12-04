@@ -227,7 +227,127 @@ export default {
     "back": "Noticias",
     "onThisPage": "En esta página",
     "noHeadings": "No hay encabezados en la página",
-    "notFound": "Artículo no encontrado"
+    "notFound": "Artículo no encontrado",
+    "pressTitles": {
+      "nyse": "El dueño de la NYSE planea un mercado de perpetuos de Hyperliquid en EE. UU.",
+      "payward": "Payward planea llevar futuros perpetuos onchain a clientes de EE. UU., empezando en Hyperliquid",
+      "cxmt": "El mercado cripto ofrece apuestas pre-IPO sobre el fabricante chino de chips CXMT",
+      "wsjConvenience": "Esta plataforma de trading cripto se perfila como el convenience store de Wall Street",
+      "colossus": "Beyond the Sky – Entrevista con Jeffrey Yan",
+      "sp500": "S&P Dow Jones Indices licencia el S&P 500® a Trade[XYZ] para contratos perpetuos en Hyperliquid",
+      "oilFutures": "La operación cripto más candente: futuros de petróleo 24/7",
+      "oilBooming": "El trading de petróleo explota en el exchange cripto 24/7 Hyperliquid",
+      "policyShop": "Hyperliquid lanza un equipo de política DeFi liderado por el abogado cripto Jake Chervinsky"
+    },
+    "articleItems": [
+      {
+        "slug": "hip-3",
+        "title": "HIP-3",
+        "tag": "Actualización de producto",
+        "date": "Jun 2026",
+        "datetime": "2026-06-23",
+        "image": "BgTJj5fLOjwyvaB2ZzAwDMR69A.png",
+        "sections": [
+          {
+            "id": "hip-3-spec",
+            "title": "Especificación HIP-3",
+            "paragraphs": [
+              "Hyperliquid Improvement Proposal 3 (HIP-3) permite a los builders desplegar sus propios mercados perpetuos. Cualquier deployer que stakee 500k HYPE puede desplegar un perp DEX, definir mercados, oráculos y especificaciones de contrato, y operarlos onchain. Los DEX HIP-3 heredan todo el stack HyperCore, incluido el margen y los libros de órdenes de alto rendimiento. Cada DEX tiene margen, libros y ajustes de deployer independientes, mientras la API de trading permanece unificada con el resto de acciones de HyperCore. Cualquier activo de cotización puede servir de colateral.",
+              "A cambio, los deployers asumen la responsabilidad operativa: ante un comportamiento malicioso, los validadores pueden hacer slash del stake del deployer por voto ponderado por stake. El principio guía es prevenir conductas que pongan en riesgo la corrección, el uptime o el rendimiento del protocolo. Cada DEX HIP-3 también cuenta con un liquidador de respaldo totalmente onchain que absorbe posiciones infracolateralizadas en activos con margen cruzado y reduce la necesidad de ADL."
+            ]
+          },
+          {
+            "id": "adoption-to-date",
+            "title": "Adopción hasta la fecha",
+            "paragraphs": [
+              "Desde su lanzamiento en mainnet en octubre de 2025, los mercados HIP-3 han sido el segmento de mayor crecimiento de Hyperliquid. Trade[XYZ], el mayor deployer HIP-3, ha listado más de 100 mercados en acciones, índices, materias primas, FX y empresas pre-IPO. Los mercados de Trade[XYZ] promedian hoy ~$3–4B de volumen en 24h.",
+              "Los mercados HIP-3 también han logrado reconocimiento institucional. En marzo de 2026, S&P Dow Jones Indices licenciaron el S&P 500 a Trade[XYZ] para su primer contrato perpetuo con licencia oficial. El trading de perps de petróleo 24/7 en Hyperliquid ha sido cubierto por <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> y <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+            ]
+          },
+          {
+            "id": "hyperliquid-as-infrastructure",
+            "title": "Hyperliquid como infraestructura",
+            "paragraphs": [
+              "HIP-3 separa funciones que tradicionalmente iban unidas en un solo exchange. Los deployers diseñan y lanzan mercados; el protocolo aporta matching, clearing y settlement neutrales. La infraestructura de trading, históricamente cara de construir y licenciar, se convierte en utilidad pública. Deployers, interfaces e incluso exchanges registrados pueden conectarse y heredar ejecución y liquidez de grado institucional desde el primer día.",
+              "El resultado es creación de mercados sin permiso sin sacrificar calidad. Los deployers compiten en diseño y distribución en lugar de reconstruir infraestructura. Los usuarios acceden a todos los mercados con una cuenta y API unificadas. Activos y horarios que la estructura tradicional dejó sin servir se negocian de forma transparente onchain. Como los builder codes, los mercados HIP-3 muestran cómo Hyperliquid es la infraestructura para alojar toda la finanza."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "valr",
+        "title": "El exchange centralizado VALR usa Hyperliquid como capa de infraestructura",
+        "tag": "Ecosistema",
+        "date": "Jul 2026",
+        "datetime": "2026-07-02",
+        "image": "aFT7zmRA4yZCAQFAQUoLtUt79p4.png",
+        "sections": [
+          {
+            "id": "valr-integrates-hyperliquid",
+            "title": "VALR integra Hyperliquid",
+            "paragraphs": [
+              "VALR, el mayor exchange cripto de África por volumen, usa Hyperliquid como capa de infraestructura onchain para ofrecer perpetuos a sus usuarios.",
+              "Es la primera vez que un exchange centralizado integra Hyperliquid de forma directa. VALR ofrecía perps en su propio backend y lo sustituyó por completo por Hyperliquid para mejorar la experiencia. Al construir sobre Hyperliquid, VALR se centra en la interfaz que sus usuarios confían; ellos obtienen liquidez profunda y transparencia onchain sin salir de VALR."
+            ]
+          },
+          {
+            "id": "powered-by-builder-codes",
+            "title": "Impulsado por builder codes",
+            "paragraphs": [
+              "La integración es posible gracias a los builder codes. Permiten a cualquier aplicación acceder a la liquidez de Hyperliquid y cobrar comisiones por orden sin desarrollar el backend. Como AWS en la nube, los builders poseen a sus usuarios y Hyperliquid aporta liquidez y ejecución.",
+              "Con builder codes, los builders compiten en distribución y experiencia, no en infraestructura técnica, mientras la liquidez se concentra en un venue onchain transparente.",
+              "A continuación, una entrevista con el CEO de VALR sobre la integración:"
+            ]
+          }
+        ],
+        "media": {
+          "type": "youtube",
+          "id": "7FxR2AfQESI",
+          "badge": "Podcast",
+          "title": "The VALR Podcast",
+          "subtitle": "con Farzam Ehsani y Jeff Yan"
+        }
+      },
+      {
+        "slug": "portfolio-margin",
+        "title": "Margen de cartera",
+        "tag": "Actualización de producto",
+        "date": "Dec 2025",
+        "datetime": "2025-12-23",
+        "image": "e1VQOaswkqDbvvAUZip6JUbSI.png",
+        "sections": [],
+        "paragraphs": [
+          "El margen de cartera unifica todo el trading en un solo saldo para eficiencia de capital. Los usuarios pueden operar sin vender colateral, y los activos prestables no usados en trading generan yield automáticamente.",
+          "Se puede usar BTC y HYPE como colateral para pedir prestado USDC y USDT y operar spot, perps y outcomes. Por ejemplo, mantener solo HYPE y comprar ETH en el libro ETH/USDC. En la oferta, se pueden aportar quote assets elegibles (USDC y USDT). Prestatarios pagan y proveedores ociosos cobran por hora según la misma tasa de utilización.",
+          "El margen de cartera habilita operaciones como el carry trade, donde un saldo spot se compensa con un short de perps colateralizado por ese spot. El pnl de spot y perp se compensan y protegen frente a liquidación del perp. Resultado: un rango hedged más amplio sin coste de rebalanceo."
+        ]
+      },
+      {
+        "slug": "aqav2",
+        "title": "Aligned Quote Assets v2 (AQAv2)",
+        "tag": "Actualización de producto",
+        "date": "May 2026",
+        "datetime": "2026-05-14",
+        "image": "6eOA0YljXxqMAmYzuzoHBX6OC8s.png",
+        "sections": [
+          {
+            "id": "aqav2-spec",
+            "title": "Especificación AQAv2",
+            "paragraphs": [
+              "Según el feedback de usuarios y deployers, la especificación Aligned Quote Asset v2 (AQAv2) amplía la designación de “aligned quote asset” a stablecoins no exclusivas de Hyperliquid. Bajo AQAv2, los deployers de stablecoins comparten con el protocolo la gran mayoría del yield de reservas de su supply en Hyperliquid.",
+              "AQAv2 introduce dos roles: deployer técnico y deployer de tesorería. El de tesorería designa una dirección que comparte el 100% de la AQA rate (oráculo onchain de tipo de referencia ajustado por coste) con el protocolo: el doble que la especificación AQA original. Stakea 500k HYPE, slashable si el saldo no alcanza para deducir ingresos onchain. El técnico también stakea 500k HYPE y responde de mint, redención y transfers cross-chain fiables. El contrato HyperEVM vinculado a HyperCore rebalancea con la tesorería. El saldo HyperEVM de los tokens HyperCore minteados se mantiene 9:1 entre tesorería y el contrato EVM vinculado del deployer técnico."
+            ]
+          },
+          {
+            "id": "usdc",
+            "title": "USDC",
+            "paragraphs": [
+              "Coinbase activó AQAv2 en USDC como deployer de tesorería, con Circle como deployer técnico de CCTP e infraestructura cross-chain nativa. Ambos stakearon 500k HYPE. Al compartir Coinbase la mayor parte del yield de reservas con el protocolo, USDC será el stablecoin más aligned en Hyperliquid. El feedback es claro: la fragmentación degrada la experiencia. La comunidad ya no debe elegir entre liquidez y alineación con el protocolo."
+            ]
+          }
+        ]
+      }
+    ]
   },
   "notFound": {
     "title": "Página no encontrada",

@@ -227,7 +227,127 @@ export default {
     "back": "Berita",
     "onThisPage": "Di halaman ini",
     "noHeadings": "Tidak ada heading di halaman",
-    "notFound": "Artikel tidak ditemukan"
+    "notFound": "Artikel tidak ditemukan",
+    "pressTitles": {
+      "nyse": "Pemilik NYSE merencanakan pasar perpetuals Hyperliquid di AS",
+      "payward": "Payward berniat membawa futures perpetual onchain ke klien AS, dimulai di Hyperliquid",
+      "cxmt": "Pasar kripto menawarkan taruhan pra-IPO pada pembuat chip China CXMT",
+      "wsjConvenience": "Platform trading kripto ini muncul sebagai convenience store Wall Street",
+      "colossus": "Beyond the Sky – Wawancara dengan Jeffrey Yan",
+      "sp500": "S&P Dow Jones Indices melisensikan S&P 500® ke Trade[XYZ] untuk kontrak perpetual di Hyperliquid",
+      "oilFutures": "Trade kripto terpanas: futures minyak 24/7",
+      "oilBooming": "Perdagangan minyak booming di bursa kripto 24/7 Hyperliquid",
+      "policyShop": "Hyperliquid meluncurkan tim kebijakan DeFi yang dipimpin pengacara kripto Jake Chervinsky"
+    },
+    "articleItems": [
+      {
+        "slug": "hip-3",
+        "title": "HIP-3",
+        "tag": "Pembaruan Produk",
+        "date": "Jun 2026",
+        "datetime": "2026-06-23",
+        "image": "BgTJj5fLOjwyvaB2ZzAwDMR69A.png",
+        "sections": [
+          {
+            "id": "hip-3-spec",
+            "title": "Spesifikasi HIP-3",
+            "paragraphs": [
+              "Hyperliquid Improvement Proposal 3 (HIP-3) memungkinkan builder men-deploy pasar perpetual mereka sendiri. Deployer mana pun yang men-stake 500k HYPE dapat men-deploy perp DEX, menentukan pasar, oracle, dan spesifikasi kontrak, serta mengoperasikannya onchain. DEX HIP-3 mewarisi seluruh stack HyperCore, termasuk margin dan order book berperforma tinggi. Setiap DEX memiliki margin, order book, dan pengaturan deployer yang independen, sementara API trading tetap terpadu dengan semua aksi HyperCore lainnya. Aset quote apa pun dapat menjadi jaminan.",
+              "Sebagai imbalannya, deployer bertanggung jawab atas operasi pasar: jika terjadi operasi berbahaya, validator dapat melakukan slash stake deployer melalui pemungutan suara berbobot stake. Prinsipnya adalah mencegah perilaku yang membahayakan kebenaran, uptime, atau kinerja protokol. Setiap DEX HIP-3 juga didukung liquidator backstop sepenuhnya onchain yang menyerap posisi undercollateralized pada aset cross-margin dan mengurangi kebutuhan ADL."
+            ]
+          },
+          {
+            "id": "adoption-to-date",
+            "title": "Adopsi hingga kini",
+            "paragraphs": [
+              "Sejak peluncuran mainnet Oktober 2025, pasar HIP-3 menjadi segmen dengan pertumbuhan tercepat di Hyperliquid. Trade[XYZ], deployer HIP-3 terbesar, telah listing lebih dari 100 pasar di ekuitas, indeks, komoditas, FX, dan perusahaan pra-IPO. Pasar Trade[XYZ] kini rata-rata ~$3–4B volume 24 jam.",
+              "Pasar HIP-3 juga mendapat pengakuan institusional. Pada Maret 2026, S&P Dow Jones Indices melisensikan S&P 500 kepada Trade[XYZ] untuk kontrak perpetual berlisensi resmi pertamanya. Perdagangan oil perps 24/7 di Hyperliquid diliput <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> dan <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+            ]
+          },
+          {
+            "id": "hyperliquid-as-infrastructure",
+            "title": "Hyperliquid sebagai infrastruktur",
+            "paragraphs": [
+              "HIP-3 memisahkan fungsi yang secara tradisional digabung dalam satu exchange. Deployer merancang dan meluncurkan pasar; protokol menyediakan matching, clearing, dan settlement yang netral. Infrastruktur trading yang historically mahal dibangun dan dilisensikan menjadi utilitas publik. Deployer, antarmuka, bahkan exchange terdaftar dapat terhubung dan mewarisi eksekusi serta likuiditas kelas institusi sejak hari pertama.",
+              "Hasilnya adalah penciptaan pasar permissionless tanpa mengorbankan kualitas. Deployer bersaing pada desain dan distribusi pasar, bukan membangun ulang infrastruktur. Pengguna mengakses setiap pasar melalui satu akun dan API terpadu. Aset dan jam yang tidak dilayani struktur pasar tradisional diperdagangkan secara transparan onchain. Seperti builder codes, pasar HIP-3 menunjukkan bagaimana Hyperliquid menjadi infrastruktur untuk menampung seluruh keuangan."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "valr",
+        "title": "Exchange terpusat VALR menggunakan Hyperliquid sebagai lapisan infrastruktur",
+        "tag": "Ekosistem",
+        "date": "Jul 2026",
+        "datetime": "2026-07-02",
+        "image": "aFT7zmRA4yZCAQFAQUoLtUt79p4.png",
+        "sections": [
+          {
+            "id": "valr-integrates-hyperliquid",
+            "title": "VALR mengintegrasikan Hyperliquid",
+            "paragraphs": [
+              "VALR, exchange kripto terbesar di Afrika berdasarkan volume, menggunakan Hyperliquid sebagai lapisan infrastruktur onchain untuk menghadirkan perpetual kepada penggunanya.",
+              "Ini pertama kalinya exchange terpusat mengintegrasikan Hyperliquid secara langsung. VALR sebelumnya menawarkan perdagangan perps di backend sendiri dan menggantinya sepenuhnya dengan Hyperliquid demi pengalaman yang lebih baik. Dengan membangun di atas Hyperliquid, VALR dapat fokus pada antarmuka yang dipercaya pengguna; mereka mendapatkan likuiditas dalam dan transparansi onchain tanpa meninggalkan VALR."
+            ]
+          },
+          {
+            "id": "powered-by-builder-codes",
+            "title": "Didukung builder codes",
+            "paragraphs": [
+              "Integrasi ini dimungkinkan oleh builder codes. Builder codes memungkinkan aplikasi apa pun mengakses likuiditas Hyperliquid dan membebankan biaya per order tanpa membangun backend. Mirip AWS untuk cloud, builder memiliki penggunanya sendiri, sementara Hyperliquid menyediakan likuiditas dan eksekusi.",
+              "Dengan builder codes, builder bersaing pada distribusi dan pengalaman pengguna, bukan infrastruktur teknis, sementara likuiditas terkonsentrasi di satu venue onchain yang transparan.",
+              "Berikut wawancara dengan CEO VALR tentang integrasi ini:"
+            ]
+          }
+        ],
+        "media": {
+          "type": "youtube",
+          "id": "7FxR2AfQESI",
+          "badge": "Podcast",
+          "title": "The VALR Podcast",
+          "subtitle": "bersama Farzam Ehsani & Jeff Yan"
+        }
+      },
+      {
+        "slug": "portfolio-margin",
+        "title": "Margin portofolio",
+        "tag": "Pembaruan Produk",
+        "date": "Dec 2025",
+        "datetime": "2025-12-23",
+        "image": "e1VQOaswkqDbvvAUZip6JUbSI.png",
+        "sections": [],
+        "paragraphs": [
+          "Margin portofolio menyatukan semua trading ke satu saldo akun demi efisiensi modal. Pengguna dapat berdagang tanpa menjual jaminan, dan semua aset yang dapat dipinjam yang tidak aktif digunakan otomatis menghasilkan yield.",
+          "Pengguna dapat memakai BTC dan HYPE sebagai jaminan untuk meminjam USDC dan USDT guna berdagang spot, perps, dan outcomes. Contoh: hanya memegang HYPE dan membeli ETH di buku ETH/USDC. Di sisi pasokan, aset quote yang memenuhi syarat (USDC dan USDT) dapat disuplai. Peminjam membayar dan pemasok idle mendapat hasil per jam menurut tingkat utilisasi yang sama.",
+          "Margin portofolio membuka fungsi seperti carry trade, di mana saldo spot diimbangi posisi short perps yang dijamin saldo spot tersebut. PnL spot dan perp saling mengimbangi dan melindungi dari likuidasi perp. Hasilnya: rentang harga hedge yang lebih lebar tanpa biaya rebalance trading."
+        ]
+      },
+      {
+        "slug": "aqav2",
+        "title": "Aligned Quote Assets v2 (AQAv2)",
+        "tag": "Pembaruan Produk",
+        "date": "May 2026",
+        "datetime": "2026-05-14",
+        "image": "6eOA0YljXxqMAmYzuzoHBX6OC8s.png",
+        "sections": [
+          {
+            "id": "aqav2-spec",
+            "title": "Spesifikasi AQAv2",
+            "paragraphs": [
+              "Berdasarkan umpan balik pengguna dan deployer, spesifikasi Aligned Quote Asset v2 (AQAv2) memperluas penunjukan “aligned quote asset” ke stablecoin yang tidak eksklusif untuk Hyperliquid. Di bawah AQAv2, deployer stablecoin berbagi sebagian besar pendapatan yield cadangan dari supply Hyperliquid mereka dengan protokol.",
+              "AQAv2 memperkenalkan dua peran: deployer teknis dan deployer treasury. Deployer treasury menunjuk alamat treasury yang berbagi 100% AQA rate (oracle suku bunga referensi onchain yang disesuaikan biaya) dengan protokol — dua kali bagi hasil spesifikasi AQA asli. Ia men-stake 500k HYPE, dapat di-slash jika saldo tidak cukup untuk pemotongan onchain. Deployer teknis juga men-stake 500k HYPE dan bertanggung jawab atas infrastruktur mint, redemption, dan transfer lintas rantai yang andal. Kontrak HyperEVM tertaut ke HyperCore melakukan rebalance dengan alamat treasury. Saldo HyperEVM dari token HyperCore yang di-mint dipegang 9:1 antara alamat treasury dan kontrak EVM tertaut deployer teknis."
+            ]
+          },
+          {
+            "id": "usdc",
+            "title": "USDC",
+            "paragraphs": [
+              "Coinbase mengaktifkan AQAv2 pada USDC sebagai deployer treasury, dengan Circle sebagai deployer teknis untuk CCTP dan infrastruktur lintas rantai native. Keduanya men-stake 500k HYPE. Dengan Coinbase membagikan sebagian besar yield cadangan kepada protokol, USDC menjadi stablecoin paling aligned di Hyperliquid. Umpan balik konsisten: fragmentasi menurunkan pengalaman. Komunitas tidak lagi harus memilih antara likuiditas dan alignment protokol."
+            ]
+          }
+        ]
+      }
+    ]
   },
   "notFound": {
     "title": "Halaman tidak ditemukan",

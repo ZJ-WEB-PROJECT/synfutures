@@ -227,7 +227,127 @@ export default {
     "back": "Uutiset",
     "onThisPage": "Tällä sivulla",
     "noHeadings": "Ei otsikoita sivulla",
-    "notFound": "Artikkelia ei löytynyt"
+    "notFound": "Artikkelia ei löytynyt",
+    "pressTitles": {
+      "nyse": "NYSEn omistaja suunnittelee Hyperliquid-perpetual-markkinoita Yhdysvaltoihin",
+      "payward": "Payward aikoo tuoda onchain-perpetual-futuurit yhdysvaltalaisille asiakkaille, aloittaen Hyperliquidista",
+      "cxmt": "Kryptomarkkina tarjoaa pre-IPO-vetoja kiinalaisesta siruvalmistajasta CXMT:stä",
+      "wsjConvenience": "Tämä kryptokauppapaikka on nousemassa Wall Streetin convenience storeksi",
+      "colossus": "Beyond the Sky – Haastattelu Jeffrey Yanin kanssa",
+      "sp500": "S&P Dow Jones Indices lisensoi S&P 500®:n Trade[XYZ]:lle perpetual-sopimuksiin Hyperliquidissa",
+      "oilFutures": "Kuumin uusi kryptokauppa: 24/7 öljyfutuurit",
+      "oilBooming": "Öljykauppa käy kuumana 24/7-kryptopörssi Hyperliquidissa",
+      "policyShop": "Hyperliquid käynnistää DeFi-politiikkatiimin, jota johtaa kryptolakimies Jake Chervinsky"
+    },
+    "articleItems": [
+      {
+        "slug": "hip-3",
+        "title": "HIP-3",
+        "tag": "Tuotepäivitys",
+        "date": "Jun 2026",
+        "datetime": "2026-06-23",
+        "image": "BgTJj5fLOjwyvaB2ZzAwDMR69A.png",
+        "sections": [
+          {
+            "id": "hip-3-spec",
+            "title": "HIP-3-määritys",
+            "paragraphs": [
+              "Hyperliquid Improvement Proposal 3 (HIP-3) antaa buildereille mahdollisuuden deployata omat perpetual-markkinat. Kuka tahansa deployer, joka stakeaa 500k HYPE:a, voi deployata perp DEX:n, määritellä markkinat, orakkelit ja sopimusmääritykset sekä operoida niitä onchain. HIP-3-DEX:t perivät koko HyperCore-pinon, mukaan lukien korkean suorituskyvyn marginin ja order bookit. Jokaisella DEX:llä on itsenäinen margin, order bookit ja deployer-asetukset, kun trading-API pysyy yhtenäisenä muiden HyperCore-toimintojen kanssa. Mikä tahansa noteerausomaisuus voi toimia vakuutena.",
+              "Vastineeksi deployerit vastaavat markkinoiden operoinnista: pahantahtoisessa toiminnassa validaattorit voivat slashata deployerin staken stake-painotetulla äänestyksellä. Periaate on estää käyttäytyminen, joka vaarantaa protokollan oikeellisuuden, uptimen tai suorituskyvyn. Jokaisella HIP-3-DEX:llä on myös täysin onchain backstop-likvidaattori, joka absorboi alivakuudellisia positioita cross-margin-omaisuuksissa ja vähentää ADL-tarvetta."
+            ]
+          },
+          {
+            "id": "adoption-to-date",
+            "title": "Käyttöönotto tähän mennessä",
+            "paragraphs": [
+              "Lokakuun 2025 mainnet-julkaisun jälkeen HIP-3-markkinat ovat olleet Hyperliquidin nopeimmin kasvava segmentti. Suurin HIP-3-deployer Trade[XYZ] on listannut yli 100 markkinaa osakkeissa, indekseissä, raaka-aineissa, FX:ssä ja pre-IPO-yhtiöissä. Trade[XYZ]-markkinoiden 24h-volyymi on nyt noin $3–4B.",
+              "HIP-3-markkinat ovat saaneet myös institutionaalista tunnustusta. Maaliskuussa 2026 S&P Dow Jones Indices lisensoi S&P 500:n Trade[XYZ]:lle sen ensimmäiseen virallisesti lisensoituun perpetual-sopimukseen. 24/7 öljyperps-kauppaa Hyperliquidissa ovat käsitelleet <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> ja <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+            ]
+          },
+          {
+            "id": "hyperliquid-as-infrastructure",
+            "title": "Hyperliquid infrastruktuurina",
+            "paragraphs": [
+              "HIP-3 erottaa toiminnot, jotka perinteisesti on niputettu yhteen pörssiin. Deployerit suunnittelevat ja julkaisevat markkinoita; protokolla tarjoaa neutraalin matchingin, clearingin ja settlementin. Historiallisesti kalliisti rakennettu ja lisensoitu kaupankäynti-infra muuttuu julkiseksi utilityksi. Deployerit, käyttöliittymät ja jopa rekisteröidyt pörssit voivat kytkeytyä ja periä institutionaalisen tason executionin ja likviditeetin ensimmäisestä päivästä.",
+              "Tuloksena on permissionless markkinoiden luonti ilman laadun uhraamista. Deployerit kilpailevat markkinasuunnittelulla ja jakelulla eivätkä rakentamalla infraa uudelleen. Käyttäjät käyttävät kaikkia markkinoita yhden yhtenäisen tilin ja API:n kautta. Varat ja tunnit, joita perinteinen markkinarakenne ei palvele, käyvät kauppaa läpinäkyvästi onchain. Builder codes -koodien tavoin HIP-3-markkinat näyttävät, miten Hyperliquid on infrastruktuuri kaiken finanssin majoittamiseen."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "valr",
+        "title": "Keskitetty pörssi VALR käyttää Hyperliquidia infrastruktuurikerroksena",
+        "tag": "Ekosysteemi",
+        "date": "Jul 2026",
+        "datetime": "2026-07-02",
+        "image": "aFT7zmRA4yZCAQFAQUoLtUt79p4.png",
+        "sections": [
+          {
+            "id": "valr-integrates-hyperliquid",
+            "title": "VALR integroi Hyperliquidin",
+            "paragraphs": [
+              "VALR, Afrikan suurin kryptopörssi volyymilla mitattuna, käyttää Hyperliquidia onchain-infrastruktuurikerroksena tuodakseen perpetualit käyttäjilleen.",
+              "Ensimmäistä kertaa keskitetty pörssi integroi Hyperliquidin suoraan. VALR tarjosi aiemmin perps-kauppaa omalla backendillään ja korvasi sen kokonaan Hyperliquidilla paremman kokemuksen vuoksi. Rakentamalla Hyperliquidin päälle VALR voi keskittyä käyttöliittymään, johon käyttäjät luottavat; he saavat syvän likviditeetin ja onchain-läpinäkyvyyden poistumatta VALRista."
+            ]
+          },
+          {
+            "id": "powered-by-builder-codes",
+            "title": "Builder codes -pohjainen",
+            "paragraphs": [
+              "Integraation mahdollistavat builder codes. Niiden avulla mikä tahansa sovellus voi käyttää Hyperliquidin likviditeettiä ja periä maksuja per tilaus rakentamatta backendia. Kuten AWS pilvessä, builderit omistavat käyttäjänsä ja Hyperliquid tarjoaa likviditeetin ja executionin.",
+              "Builder codes -koodeilla builderit kilpailevat jakelulla ja UX:llä teknisen infran sijaan, kun likviditeetti keskittyy yhteen läpinäkyvään onchain-venueen.",
+              "Alla haastattelu VALRin CEO:n kanssa integraatiosta:"
+            ]
+          }
+        ],
+        "media": {
+          "type": "youtube",
+          "id": "7FxR2AfQESI",
+          "badge": "Podcast",
+          "title": "The VALR Podcast",
+          "subtitle": "Farzam Ehsanin & Jeff Yanin kanssa"
+        }
+      },
+      {
+        "slug": "portfolio-margin",
+        "title": "Salkkumargin",
+        "tag": "Tuotepäivitys",
+        "date": "Dec 2025",
+        "datetime": "2025-12-23",
+        "image": "e1VQOaswkqDbvvAUZip6JUbSI.png",
+        "sections": [],
+        "paragraphs": [
+          "Salkkumargin yhdistää kaiken kaupankäynnin yhteen tilisaldoon pääomatehokkuuden vuoksi. Käyttäjät voivat käydä kauppaa myymättä vakuutta, ja käyttämättömät lainattavat varat tuottavat automaattisesti yieldiä.",
+          "BTC:tä ja HYPE:a voi käyttää vakuutena lainatakseen USDC:tä ja USDT:tä spot-, perps- ja outcomes-kauppaan. Esimerkki: pitää vain HYPE:a ja ostaa ETH ETH/USDC-kirjasta. Tarjontapuolella kelvollisia quote-varoja (USDC ja USDT) voi tarjota. Lainaajat maksavat ja idle-tarjoajat ansaitsevat tuntikohtaisesti saman käyttöasteen mukaan.",
+          "Salkkumargin avaa esimerkiksi carry traden, jossa spot-saldoa kompensoi short-perp, jonka vakuutena on kyseinen spot. Spot- ja perp-pnl kuittaavat toisensa ja suojaavat perp-likvidaatiolta. Tulos: laajempi hedged-hintaväli ilman uudelleentasauksen kaupankäyntikustannuksia."
+        ]
+      },
+      {
+        "slug": "aqav2",
+        "title": "Aligned Quote Assets v2 (AQAv2)",
+        "tag": "Tuotepäivitys",
+        "date": "May 2026",
+        "datetime": "2026-05-14",
+        "image": "6eOA0YljXxqMAmYzuzoHBX6OC8s.png",
+        "sections": [
+          {
+            "id": "aqav2-spec",
+            "title": "AQAv2-määritys",
+            "paragraphs": [
+              "Käyttäjä- ja deployer-palautteen perusteella Aligned Quote Asset v2 (AQAv2) -määritys laajentaa “aligned quote asset” -nimityksen Hyperliquidille ei-yksinomaisiin stablecoineihin. AQAv2:ssa stablecoin-deployerit jakavat valtaosan Hyperliquid-supplynsä reserviyield-tuotoista protokollan kanssa.",
+              "AQAv2 tuo kaksi roolia: teknisen deployerin ja treasury-deployerin. Treasury-deployer nimeää treasury-osoitteen, joka jakaa 100 % AQA rate -korosta (kustannuskorjattu onchain-viitekorko-orakkeli) protokollan kanssa — kaksinkertainen alkuperäiseen AQA-määritykseen nähden. Se stakeaa 500k HYPE:a, slashattavissa jos saldo ei riitä onchain-vähennyksiin. Tekninen deployer stakeaa myös 500k HYPE:a ja vastaa luotettavasta mintistä, lunastuksesta ja cross-chain-siirroista. HyperCoreen kytketty HyperEVM-sopimus tasapainottuu treasury-osoitteen kanssa. Mintattujen HyperCore-tokenien HyperEVM-saldo pidetään 9:1 treasury-osoitteen ja teknisen deployerin linkitetyn EVM-sopimuksen välillä."
+            ]
+          },
+          {
+            "id": "usdc",
+            "title": "USDC",
+            "paragraphs": [
+              "Coinbase aktivoi AQAv2:n USDC:llä treasury-deployerina, Circlen toimiessa teknisenä deployerina CCTP:lle ja native cross-chain -infralle. Molemmat stakeasivat 500k HYPE:a. Kun Coinbase jakaa valtaosan reserviyieldistä protokollan kanssa, USDC:stä tulee Hyperliquidin eniten aligned stablecoin. Palaute on johdonmukaista: pirstaloituminen heikentää kokemusta. Yhteisön ei enää tarvitse valita likviditeetin ja protokollalinjauksen välillä."
+            ]
+          }
+        ]
+      }
+    ]
   },
   "notFound": {
     "title": "Sivua ei löytynyt",
