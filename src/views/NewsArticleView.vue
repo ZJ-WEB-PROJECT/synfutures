@@ -6,7 +6,7 @@
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
             <path d="M10.5 3.5 6 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
-          News
+          {{ $t('news.back') }}
         </RouterLink>
         <h1>{{ article.title }}</h1>
         <div class="tags">
@@ -17,8 +17,8 @@
       </header>
 
       <div v-if="hasBody" class="body">
-        <aside class="toc" aria-label="On this page">
-          <p class="toc-label">On this page</p>
+        <aside class="toc" :aria-label="$t('news.onThisPage')">
+          <p class="toc-label">{{ $t('news.onThisPage') }}</p>
           <nav v-if="tocSections.length">
             <a
               v-for="section in tocSections"
@@ -28,7 +28,7 @@
               @click.prevent="scrollTo(section.id)"
             >{{ section.title }}</a>
           </nav>
-          <p v-else class="toc-empty">No headings found on page</p>
+          <p v-else class="toc-empty">{{ $t('news.noHeadings') }}</p>
         </aside>
 
         <div ref="content" class="content">
@@ -78,17 +78,20 @@
         <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
           <path d="M10.5 3.5 6 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
         </svg>
-        News
+        {{ $t('news.back') }}
       </RouterLink>
-      <h1>Article not found</h1>
+      <h1>{{ $t('news.notFound') }}</h1>
     </div>
   </section>
 </template>
 
 <script setup>
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { useI18n } from 'vue-i18n'
 import { useRoute } from 'vue-router'
 import { getNewsArticle } from '@/data/newsArticles'
+
+const { t } = useI18n()
 
 const images = import.meta.glob('../assets/images/*.{png,webp,svg,gif,jpg,jpeg}', { eager: true, import: 'default' })
 
@@ -127,7 +130,7 @@ function scrollTo(id) {
 }
 
 watch(article, async (value) => {
-  document.title = value ? `${value.title} | News` : 'Article not found'
+  document.title = value ? `${value.title} | ${t('news.back')}` : t('news.notFound')
   await nextTick()
   trackSection()
 }, { immediate: true })

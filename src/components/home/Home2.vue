@@ -15,11 +15,11 @@
         <span class="mark-wrap">
           <img class="mark" :src="srcFor('a0j6ey3g5tCiaXgIElavjeyF6Sw.gif')" alt="" />
         </span>
-        <p class="eyebrow">STAY IN CONTROL OF YOUR OWN FINANCES</p>
-        <h2>BTC, S&amp;P 500, oil, FX, and other assets - available <br>24/7.</h2>
+        <p class="eyebrow">{{ $t('home.promo.eyebrow') }}</p>
+        <h2 v-html="$t('home.promo.title')"></h2>
         <a v-if="tradeLinkAttrs.href" class="trade" :href="tradeLinkAttrs.href" :target="tradeLinkAttrs.target"
           :rel="tradeLinkAttrs.rel">
-          Trade
+          {{ $t('nav.trade') }}
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
             <path d="M4.5 11.5 11.5 4.5M6.5 4.5h5v5" fill="none" stroke="currentColor" stroke-width="1.4"
               stroke-linecap="round" stroke-linejoin="round" />
@@ -27,10 +27,10 @@
         </a>
       </div>
 
-      <div class="ticker" aria-label="Top perpetual markets by 24-hour volume">
+      <div class="ticker" :aria-label="$t('home.ticker.aria')">
         <div class="ticker-track">
           <a v-for="market in markets" :key="market.name" class="ticker-card" :href="market.href" target="_blank"
-            rel="noopener noreferrer" :aria-label="`Trade ${market.name} at $${market.price}`">
+            rel="noopener noreferrer" :aria-label="$t('home.ticker.tradeAt', { name: market.name, price: market.price })">
             <img :src="market.icon" alt="" />
             <span>
               <span class="ticker-name">{{ market.name }}</span>
@@ -53,7 +53,7 @@
         <!-- <img class="screen" :src="srcFor('rgMexOrPsYctoC9CivybDI3BQ.png')" alt="Hyperliquid app" /> -->
       </div>
 
-      <p class="apps-label">OTHER APPS</p>
+      <p class="apps-label">{{ $t('home.apps.label') }}</p>
       <ul class="apps">
         <li v-for="app in apps" :key="app.name">
           <a :href="app.href" target="_blank" rel="noopener noreferrer">
@@ -73,8 +73,8 @@
               <img :src="srcFor('Jk79h54KMwgq7qeDCxyBFUwLo.jpg')" alt="" />
               <img :src="srcFor('dbhgVnig4kxJi3s6kr5GXbMNxvU.jpg')" alt="" />
             </span>
-            <span class="app-name">All apps</span>
-            <span class="app-host">View all apps</span>
+            <span class="app-name">{{ $t('home.apps.allApps') }}</span>
+            <span class="app-host">{{ $t('home.apps.viewAll') }}</span>
             <svg class="arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
               <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
                 stroke-linejoin="round" />
@@ -85,17 +85,13 @@
 
       <div class="builder">
         <div class="particle-frame">
-          <img class="particles" :src="srcFor('9rgENqDj06UDo6fSVyTC3qeVw.gif')" alt="Builder codes particles" />
+          <img class="particles" :src="srcFor('9rgENqDj06UDo6fSVyTC3qeVw.gif')" :alt="$t('home.builder.particlesAlt')" />
         </div>
-        <p class="eyebrow">Builder codes</p>
-        <h2>Integrate Hyperliquid</h2>
-        <p class="body">
-          Builder codes allow builders to tap into Hyperliquid’s liquidity and charge fees on a per order basis
-          without developing the backend. Similar to AWS for cloud infrastructure, builders own their users, while
-          Hyperliquid provides the underlying liquidity and execution.
-        </p>
-        <a  class="build" href="/guide" target="_blank" rel="noopener noreferrer">
-          Start building
+        <p class="eyebrow">{{ $t('home.builder.eyebrow') }}</p>
+        <h2>{{ $t('home.builder.title') }}</h2>
+        <p class="body">{{ $t('home.builder.body') }}</p>
+        <a class="build" :href="docsHref" target="_blank" rel="noopener noreferrer">
+          {{ $t('home.builder.cta') }}
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
             <path d="M4.5 11.5 11.5 4.5M6.5 4.5h5v5" fill="none" stroke="currentColor" stroke-width="1.4"
               stroke-linecap="round" stroke-linejoin="round" />
@@ -107,9 +103,14 @@
 </template>
 
 <script setup>
+import { computed } from 'vue'
+import { useI18n } from 'vue-i18n'
+import { guidePath } from '@/guide/navigation.js'
 import { getTradeLinkAttrs } from '@/utils/tradeUrl'
 
+const { t, locale } = useI18n()
 const tradeLinkAttrs = getTradeLinkAttrs()
+const docsHref = computed(() => guidePath(locale.value, 'about'))
 const images = import.meta.glob('../../assets/images/*.{png,webp,svg,gif,jpg,jpeg}', { eager: true, import: 'default' })
 
 function srcFor(file) {
@@ -117,12 +118,12 @@ function srcFor(file) {
   return hit?.[1]
 }
 
-const metrics = [
-  { unit: '$', value: '2.7B', label: '24H volume' },
-  { unit: '$', value: '10.3B', label: 'Open interest' },
-  { unit: '', value: '3.5M', label: 'USERS' },
-  { unit: '', value: '10.7k / 200k', label: 'TPS / MAX TPS' },
-]
+const metrics = computed(() => [
+  { unit: '$', value: '2.7B', label: t('home.metrics.volume24h') },
+  { unit: '$', value: '10.3B', label: t('home.metrics.openInterest') },
+  { unit: '', value: '3.5M', label: t('home.metrics.users') },
+  { unit: '', value: '10.7k / 200k', label: t('home.metrics.tps') },
+])
 
 const markets = [
   ['BTC', '59,383', 'BTC'],

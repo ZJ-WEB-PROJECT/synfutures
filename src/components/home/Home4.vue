@@ -2,31 +2,18 @@
   <section id="stats" class="lower">
     <div class="column">
     <div id="security" class="security">
-      <img class="planet" :src="srcFor('bbQMeedee7wKRzcBOulZefgSE7I.gif')" alt="Hyperliquid planet particles" />
-      <p class="kicker pd-80">Security</p>
-      <h2 class="pd-80">
-        Hyperliquid is secured by <a class="term" href="./tech#diagram">HyperBFT</a>, a delegated
-        proof-of-stake consensus mechanism optimized specifically for latency and throughput.
-      </h2>
+      <img class="planet" :src="srcFor('bbQMeedee7wKRzcBOulZefgSE7I.gif')" :alt="$t('home.security.planetAlt')" />
+      <p class="kicker pd-80">{{ $t('home.security.kicker') }}</p>
+      <h2 class="pd-80" v-html="$t('home.security.title')"></h2>
       <div class="copy pd-80">
-        <p>HyperBFT supports ~200,000 transactions per second with a 0.07-second block time.</p>
-        <p>
-          Token holders delegate their HYPE to validators, and an active set of 27 validators is selected based on
-          stake. A quorum of more than 2/3 of total stake is required to commit each block. A 7-day unstaking queue
-          deters large-scale consensus attacks.
-        </p>
-        <p>
-          The full execution state, including both HyperCore and the HyperEVM, is secured by HyperBFT. Every order,
-          cancel, trade, and liquidation happens onchain, transparently with one-block finality. In addition,
-          Hyperliquid is non-custodial: unlike centralized exchanges, it does not take custody of user funds. Those
-          who prefer to use a qualified custodian can choose from several established providers, including Anchorage,
-          BitGo, FalconX, Fireblocks, and Komainu.
-        </p>
+        <p>{{ $t('home.security.p1') }}</p>
+        <p>{{ $t('home.security.p2') }}</p>
+        <p>{{ $t('home.security.p3') }}</p>
       </div>
     </div>
 
     <div class="news">
-      <p class="kicker pd-80">News</p>
+      <p class="kicker pd-80">{{ $t('home.news.kicker') }}</p>
       <ul>
         <li v-for="item in articles" :key="item.href">
           <a :href="item.href" target="_blank" rel="noopener noreferrer">
@@ -42,7 +29,7 @@
         </li>
         <li>
           <RouterLink class="read-all" to="/news">
-            <span>Read all</span>
+            <span>{{ $t('home.news.readAll') }}</span>
             <svg class="arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
               <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
@@ -62,7 +49,7 @@
     </div>
 
     <div class="faq">
-      <p class="kicker pd-80">FAQ</p>
+      <p class="kicker pd-80">{{ $t('home.faq.kicker') }}</p>
       <div class="questions pd-80">
         <article v-for="(item, index) in faqs" :key="item.q" :class="{ open: open === index }">
           <button type="button" :aria-expanded="open === index" @click="open = open === index ? -1 : index">
@@ -83,6 +70,7 @@
 
 <script setup>
 import { onMounted, ref } from 'vue'
+import { useLocaleList } from '@/i18n'
 import stripeSrc from '@/assets/media/HL-webstripe_2-full.mp4'
 import stripePoster from '@/assets/images/d8FwOPCxPsqogeHih5TDytUfuVE.png'
 
@@ -117,35 +105,7 @@ const articles = [
   },
 ]
 
-const faqs = [
-  {
-    q: 'What is Hyperliquid?',
-    a: [
-      'Hyperliquid is a layer one (L1) blockchain best known for perpetual futures and spot trading. Beyond its flagship DEX trading platform, the ecosystem supports borrowing, lending, real world assets (RWAs), and a full-fledged Ethereum Virtual Machine (EVM), making it a leading force in decentralized finance (defi).',
-      'Just as electronic trading dramatically improved markets in the 2000s, Hyperliquid offers an opportunity for a massive technical upgrade of the existing financial system through a transparent, efficient, and resilient blockchain.',
-    ],
-  },
-  {
-    q: 'What is Hyperliquid used for?',
-    a: [
-      'Hyperliquid is best known for perpetual futures and spot trading of crypto, equities, commodities, FX, and more. Users can also borrow, lend, issue, and send assets. A full-fledged EVM enables developers to build apps directly on the same chain using smart contracts.',
-    ],
-  },
-  {
-    q: 'What makes Hyperliquid unique?',
-    a: [
-      'The Hyperliquid blockchain state comprises two components, HyperCore and the HyperEVM. They are secured by the same underlying consensus mechanism, HyperBFT. Both the algorithm and blockchain are optimized from the ground up to support the unique demands of the L1 blockchain. Every order, cancel, trade, and liquidation happens transparently, and all transactions are verifiable on the blockchain. The network currently supports 200,000 orders per second.',
-    ],
-  },
-  {
-    q: 'What is the HYPE token?',
-    a: [
-      'HYPE is the native token of the Hyperliquid blockchain, with a maximum supply of 1 billion. It is used for staking, governance, gas fees, trading fee discounts, and asset deployment fees.',
-      '99% of protocol revenue is directed to the Assistance Fund, which purchases HYPE in a fully automated manner as part of the blockchain’s execution. HYPE in the Assistance Fund is burned, removing the tokens permanently from the supply.',
-    ],
-  },
-]
-
+const faqs = useLocaleList('home.faq.items')
 const open = ref(-1)
 
 onMounted(() => {

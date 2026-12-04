@@ -1,22 +1,109 @@
 import { computed } from 'vue'
 import { createI18n, useI18n } from 'vue-i18n'
-import ja from './locales/ja'
+import {
+  DEFAULT_LOCALE,
+  FALLBACK_LOCALE,
+  LANGUAGES,
+  LEGACY_LOCALE_KEYS,
+  LOCALE_STORAGE_KEY,
+} from './config.js'
 import en from './locales/en'
+import zhCN from './locales/zh-CN'
+import zhTW from './locales/zh-TW'
+import id from './locales/id'
+import ja from './locales/ja'
+import ko from './locales/ko'
+import pt from './locales/pt'
+import es from './locales/es'
+import de from './locales/de'
+import fr from './locales/fr'
+import fi from './locales/fi'
+import hu from './locales/hu'
+import sk from './locales/sk'
+import sv from './locales/sv'
+import it from './locales/it'
+import tr from './locales/tr'
+import nl from './locales/nl'
 
-// 默认日语；英语 locale 已保留，日后切换时直接启用即可
+export {
+  DEFAULT_LOCALE,
+  FALLBACK_LOCALE,
+  LANGUAGES,
+  LOCALE_STORAGE_KEY,
+} from './config.js'
+
+/** @deprecated Prefer `LANGUAGES`. */
+export const SITE_LANGUAGES = LANGUAGES
+/** @deprecated Prefer `LOCALE_STORAGE_KEY`. */
+export const SITE_LOCALE_KEY = LOCALE_STORAGE_KEY
+
+const localeModules = {
+  'zh-CN': zhCN,
+  'zh-TW': zhTW,
+  en,
+  id,
+  ja,
+  ko,
+  pt,
+  es,
+  de,
+  fr,
+  fi,
+  hu,
+  sk,
+  sv,
+  it,
+  tr,
+  nl,
+}
+
+export function isSiteLocale(code) {
+  return LANGUAGES.some((item) => item.code === code)
+}
+
+export function readStoredLocale(fallback = DEFAULT_LOCALE) {
+  try {
+    for (const key of [LOCALE_STORAGE_KEY, ...LEGACY_LOCALE_KEYS]) {
+      const saved = localStorage.getItem(key)
+      if (isSiteLocale(saved)) return saved
+    }
+  } catch { /* private storage */ }
+  return fallback
+}
+
+export function writeStoredLocale(code) {
+  if (!isSiteLocale(code)) return
+  try {
+    localStorage.setItem(LOCALE_STORAGE_KEY, code)
+  } catch { /* private storage */ }
+}
+
+const messages = Object.fromEntries(
+  LANGUAGES.map(({ code }) => [code, localeModules[code] || en]),
+)
+
 const i18n = createI18n({
   legacy: false,
-  locale: 'en',
-  fallbackLocale: 'en',
+  locale: typeof window === 'undefined' ? FALLBACK_LOCALE : readStoredLocale(DEFAULT_LOCALE),
+  fallbackLocale: FALLBACK_LOCALE,
   warnHtmlMessage: false,
-  messages: { ja, en },
+  messages,
 })
+
+/** Guide article pages for a locale (from the unified locale module). */
+export function getGuideDocuments(code = i18n.global.locale.value) {
+  const packs = i18n.global.messages.value
+  const docs = packs[code]?.guideDocuments
+    || packs[DEFAULT_LOCALE]?.guideDocuments
+    || packs[FALLBACK_LOCALE]?.guideDocuments
+  return Array.isArray(docs) ? docs : []
+}
 
 /** 读取当前语言下的数组文案 */
 export function useLocaleList(path) {
-  const { messages, locale } = useI18n()
+  const { messages: localeMessages, locale } = useI18n()
   return computed(() => {
-    const value = path.split('.').reduce((acc, key) => acc?.[key], messages.value[locale.value])
+    const value = path.split('.').reduce((acc, key) => acc?.[key], localeMessages.value[locale.value])
     return Array.isArray(value) ? value : []
   })
 }

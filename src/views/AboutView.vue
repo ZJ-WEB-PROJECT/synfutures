@@ -2,31 +2,25 @@
   <section class="about">
     <div class="columns">
       <div class="hero">
-        <p class="kicker">About</p>
-        <h1>The global community behind Hyperliquid.</h1>
+        <p class="kicker">{{ $t('about.kicker') }}</p>
+        <h1>{{ $t('about.title') }}</h1>
       </div>
 
-      <nav class="marks" aria-label="About">
+      <nav class="marks" :aria-label="$t('about.navAria')">
         <a v-for="item in marks" :key="item.href" :href="item.href">
           <img :src="srcFor(item.icon)" :alt="item.name" />
         </a>
       </nav>
 
       <img class="hero-photo" :src="srcFor('xdW8Syt1r9PdLdfm8vcz1Vfw1wo.webp')"
-        alt="Hyperliquid artwork display in front of large windows and greenery" />
+        :alt="$t('about.heroAlt')" />
 
       <article id="local-communities" class="block-1">
         <p class="num">01</p>
         <div class="content-1">
-          <h2>Local communities</h2>
+          <h2>{{ $t('about.localCommunities.title') }}</h2>
           <div class="copy">
-            <p>
-              Hyperliquid’s grassroots community organizes events across the world, led primarily by
-              <a target="_blank" rel="noopener noreferrer">Hypurr Collective</a>
-              and
-              <a href="https://hlglobal.xyz/" target="_blank" rel="noopener noreferrer">HL Global</a>.
-              Local meetups, conferences, and developer gatherings have taken place in 20+ countries.
-            </p>
+            <p v-html="$t('about.localCommunities.p1')"></p>
           </div>
         </div>
       </article>
@@ -84,7 +78,7 @@
             </svg>
           </a>
           <div v-if="section.apps" class="apps">
-            <p class="label">Open-source contributions</p>
+            <p class="label">{{ $t('about.builders.ossLabel') }}</p>
             <a v-for="item in contributions" :key="item.name" :href="item.href" target="_blank"
               rel="noopener noreferrer">
               <img :src="srcFor(item.icon)" :alt="item.name + ' logo'" />
@@ -98,8 +92,8 @@
               <span class="stack">
                 <img v-for="file in appIcons" :key="file" :src="srcFor(file)" alt="" />
               </span>
-              <span class="all-desktop">All apps</span>
-              <span class="all-mobile">View all apps</span>
+              <span class="all-desktop">{{ $t('home.apps.allApps') }}</span>
+              <span class="all-mobile">{{ $t('home.apps.viewAll') }}</span>
               <svg class="arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
                 <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"
                   stroke-linecap="round" stroke-linejoin="round" />
@@ -117,10 +111,12 @@
 </template>
 
 <script setup>
-import { onMounted, onUnmounted, ref } from 'vue'
+import { computed, onMounted, onUnmounted, ref } from 'vue'
+import { useI18n } from 'vue-i18n'
 import lottie from 'lottie-web/build/player/lottie_light'
 import pawData from '@/assets/files/NP4xcA9izm5Kn9RQt5txvTFKUvk.json'
 
+const { t } = useI18n()
 const images = import.meta.glob('../assets/images/*.{png,webp,svg,gif,jpg,jpeg}', { eager: true, import: 'default' })
 
 function srcFor(file) {
@@ -128,65 +124,53 @@ function srcFor(file) {
   return hit?.[1]
 }
 
-const marks = [
-  { name: 'Community', href: '#local-communities', icon: 'yd9V4EzfiVH7hG8k4TzUsOSuQ.png' },
-  { name: 'Hyperliquid Labs', href: '#hyperliquid-labs', icon: '17qzEfB1neWTeQjES9eik5BNUs.png' },
-  { name: 'Hyper Foundation', href: '#hyperfoundation', icon: 'iwuYHrwTStvZ8WStodkHKe6Y.png' },
-  { name: 'Hyperliquid Policy Center', href: '#hyperliquid-policy-center', icon: 'sNeulQwrtQHMeIZENIfHj3jJB4.png' },
-  { name: 'Builders', href: '#builders', icon: 'uh1oe3e0tVGcscKX9vKsYiJ8ho.png' },
-]
+const marks = computed(() => [
+  { name: t('about.marks.community'), href: '#local-communities', icon: 'yd9V4EzfiVH7hG8k4TzUsOSuQ.png' },
+  { name: t('about.marks.labs'), href: '#hyperliquid-labs', icon: '17qzEfB1neWTeQjES9eik5BNUs.png' },
+  { name: t('about.marks.foundation'), href: '#hyperfoundation', icon: 'iwuYHrwTStvZ8WStodkHKe6Y.png' },
+  { name: t('about.marks.policy'), href: '#hyperliquid-policy-center', icon: 'sNeulQwrtQHMeIZENIfHj3jJB4.png' },
+  { name: t('about.marks.builders'), href: '#builders', icon: 'uh1oe3e0tVGcscKX9vKsYiJ8ho.png' },
+])
 
-const sections = [
+const sections = computed(() => [
   {
     id: 'hyperliquid-labs',
     n: '02',
-    title: ['Hyperliquid Labs'],
+    title: [t('about.labs.title')],
     paragraphs: [
-      [{ text: 'Hyperliquid Labs leads core development of the Hyperliquid blockchain.' }],
-      [{ text: 'Founded by Harvard classmates Jeff Yan and iliensinc, Hyperliquid Labs is entirely self-funded and has not taken any external capital. This independence allows the team to focus on technical and product excellence.' }],
+      [{ text: t('about.labs.p1') }],
+      [{ text: t('about.labs.p2') }],
     ],
     news: {
-      label: 'Latest news',
-      // href: 'https://colossus.com/article/beyond-the-sky-jeffrey-yan-hyperliquid/',
+      label: t('about.labs.newsLabel'),
       source: 'Colossus',
       date: 'Apr 1, 2026',
       datetime: '2026-04-01',
-      title: 'Beyond the Sky – Interview with Jeffrey Yan',
+      title: t('about.labs.newsTitle'),
     },
   },
   {
     id: 'hyperfoundation',
     n: '03',
-    title: ['Hyper Foundation'],
-    paragraphs: [[
-      { text: 'Hyper Foundation supports the long-term growth and decentralization of the Hyperliquid ecosystem and blockchain. It runs a bug bounty program to enhance network security, staking delegation program to support a diverse validator set, and ecosystem grants program.' },
-    ]],
-    pill: {
-      // href: 'https://hyperfoundation.org/',
-      label: 'Hyper Foundation'
-    },
+    title: [t('about.foundation.title')],
+    paragraphs: [[{ text: t('about.foundation.p1') }]],
+    pill: { label: t('about.foundation.pill') },
   },
   {
     id: 'hyperliquid-policy-center',
     n: '04',
-    title: ['Hyperliquid Policy Center'],
-    paragraphs: [[
-      { text: 'The ' },
-      { text: 'Hyperliquid Policy Center' },
-      { text: ' advocates for a clear regulatory path for Americans to access decentralized markets and for the entrepreneurs building those markets to do so in the United States.' },
-    ]],
-    pill: { label: 'Hyperliquid Policy Center' },
+    title: [t('about.policy.title')],
+    paragraphs: [[{ text: t('about.policy.p1') }]],
+    pill: { label: t('about.policy.pill') },
   },
   {
     id: 'builders',
     n: '05',
-    title: ['Builders and', 'open-source community'],
-    paragraphs: [[
-      { text: 'Many of the most important financial primitives and applications on Hyperliquid are built by independent teams. Community members have also contributed open source archive node implementation for HyperEVM used by many application developers, open source methodology for market assessment, and SDKs in various languages.' },
-    ]],
+    title: [t('about.builders.titleLine1'), t('about.builders.titleLine2')],
+    paragraphs: [[{ text: t('about.builders.p1') }]],
     apps: true,
   },
-]
+])
 
 const contributions = [
   { name: 'Nanoreth', icon: 'D9FMZU83iYmSNhwoWmICZ2ZaIPo.png' },

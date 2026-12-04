@@ -1,8 +1,0 @@
-{
-  "projectName":"Project Name","brand":"Project Docs","documentTitle":"Project documentation","skip":"Skip to content",
-  "openNavigation":"Open navigation","closeNavigation":"Close navigation","navigation":"Chapter navigation","tabsLabel":"Documentation sections",
-  "tabs":{"intro":"Project Docs","guide":"User Guide","support":"Help & Support"},
-  "language":"Select language","search":"Search documentation","searchPlaceholder":"Search introductions, trading rules, and help…","searchButton":"Search…","searchQuery":"Search query","closeSearch":"Close search","searchNote":"Search all documentation · Select a result to read","searchResults":"{count} results","searchEmpty":"No results. Try “orders”, “fees”, or “wallet”.",
-  "copy":"Copy","copyLabel":"Copy this page","copied":"Copied","copyFailed":"Select the text to copy","onThisPage":"ON THIS PAGE","previous":"Previous","next":"Next","pagination":"Previous and next chapters","chapterCount":"Project Docs · {count} chapters","documentationCenter":"Documentation","description":"Project documentation: introduction, onboarding, and trading mechanisms.",
-  "groups":{"introduction":"Introduction","onboarding":"Getting started","core":"Core mechanisms","ecosystem":"Ecosystem and governance","trading":"Trading guide","network":"Network and participation","security":"Security and brand","support":"Help and support"}
-}

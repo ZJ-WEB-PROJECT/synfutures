@@ -1,20 +1,19 @@
 <template>
   <section class="hero">
     <div class="grid">
-      <h1 class="title">Infrastructure to House All Finance</h1>
+      <h1 class="title">{{ $t('home.hero.title') }}</h1>
       <div class="aside">
-        <p class="lede">Crypto, commodities, indices, and FX markets. Available 24/7 onchain, without intermediaries.
-        </p>
+        <p class="lede">{{ $t('home.hero.lede') }}</p>
         <a v-if="tradeLinkAttrs.href" class="trade" :href="tradeLinkAttrs.href" :target="tradeLinkAttrs.target"
           :rel="tradeLinkAttrs.rel">
-          Trade
+          {{ $t('nav.trade') }}
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
             <path d="M4.5 11.5 11.5 4.5M6.5 4.5h5v5" fill="none" stroke="currentColor" stroke-width="1.4"
               stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </a>
         <button v-else type="button" class="trade">
-          Trade
+          {{ $t('nav.trade') }}
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
             <path d="M4.5 11.5 11.5 4.5M6.5 4.5h5v5" fill="none" stroke="currentColor" stroke-width="1.4"
               stroke-linecap="round" stroke-linejoin="round" />
@@ -23,7 +22,7 @@
       </div>
     </div>
 
-    <div class="strip" aria-label="Partners">
+    <div class="strip" :aria-label="$t('home.hero.partners')">
       <div class="track">
         <ul class="set">
           <li v-for="logo in logos" :key="logo.name">

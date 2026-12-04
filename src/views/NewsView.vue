@@ -2,14 +2,14 @@
   <section class="news-page">
     <div class="columns">
       <div class="hero">
-        <p class="kicker">News</p>
-        <h1>Dispatches from the network.</h1>
+        <p class="kicker">{{ $t('news.kicker') }}</p>
+        <h1>{{ $t('news.title') }}</h1>
       </div>
 
       <div class="press">
-        <p class="kicker">Recent press</p>
+        <p class="kicker">{{ $t('news.press') }}</p>
         <div class="list">
-          <a v-for="item in visiblePress" :key="item.href" :href="item.href" target="_blank" rel="noopener noreferrer">
+          <a v-for="item in visiblePress" :key="item.href || item.title" :href="item.href" target="_blank" rel="noopener noreferrer">
             <span class="meta">
               <strong>{{ item.source }}</strong>
               <time :datetime="item.datetime">{{ item.date }}</time>
@@ -21,7 +21,7 @@
             </svg>
           </a>
           <button v-if="!pressOpen" type="button" class="load-row" @click="pressOpen = true">
-            <span>Load more</span>
+            <span>{{ $t('news.loadMore') }}</span>
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
               <path d="M4 6.5 8 10.5 12 6.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
                 stroke-linejoin="round" />
@@ -31,7 +31,7 @@
       </div>
 
       <div class="articles">
-        <p class="kicker">Articles</p>
+        <p class="kicker">{{ $t('news.articles') }}</p>
         <div class="article-body">
           <div class="cards">
             <RouterLink v-for="item in visibleArticles" :key="item.slug" :to="`/news/${item.slug}`">
@@ -43,7 +43,7 @@
               </span>
             </RouterLink>
           </div>
-          <button v-if="!articlesOpen" type="button" class="load-more" @click="articlesOpen = true">Load more</button>
+          <button v-if="!articlesOpen" type="button" class="load-more" @click="articlesOpen = true">{{ $t('news.loadMore') }}</button>
         </div>
       </div>
     </div>

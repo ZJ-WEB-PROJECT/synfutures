@@ -2,17 +2,14 @@
   <section class="apps">
     <div class="columns">
       <div class="hero">
-        <p class="kicker">Apps</p>
-        <h1>
-          Explore markets for crypto, commodities, indices, FX, and more. Borrow, lend, earn yield, and bridge. Build
-          with direct access to HyperCore liquidity. All in one ecosystem.
-        </h1>
+        <p class="kicker">{{ $t('apps.kicker') }}</p>
+        <h1>{{ $t('apps.title') }}</h1>
       </div>
 
-      <div class="filters" role="tablist" aria-label="Categories">
+      <div class="filters" role="tablist" :aria-label="$t('apps.categoriesAria')">
         <button v-for="cat in categories" :key="cat" type="button" role="tab" :aria-selected="active === cat"
           :class="{ on: active === cat }" @click="active = cat">
-          {{ cat }}
+          {{ $t(`apps.categories.${cat}`) }}
         </button>
       </div>
 
@@ -22,7 +19,7 @@
           <img :src="srcFor(app.icon)" :alt="app.name" />
           <span>
             <strong>{{ app.name }}</strong>
-            <small>{{ app.category }}</small>
+            <small>{{ $t(`apps.categories.${app.category}`) }}</small>
           </span>
         </a>
       </div>

@@ -1,10 +1,10 @@
 <script setup>
 import { ref, onBeforeUnmount } from 'vue'
 import { guidePath, localizeLinks, plainText } from '../navigation.js'
-import { useDocsI18n } from '../i18n.js'
+import { useGuideI18n } from '../useGuideI18n.js'
 
 const props = defineProps({ page: Object, previous: Object, next: Object, count: Number })
-const { t, locale } = useDocsI18n()
+const { t, locale } = useGuideI18n()
 const copyState = ref('copy')
 let timer
 onBeforeUnmount(() => clearTimeout(timer))

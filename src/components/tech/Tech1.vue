@@ -2,15 +2,11 @@
   <section class="story">
     <div class="columns">
       <div class="hero">
-        <p class="kicker">Tech</p>
+        <p class="kicker">{{ $t('tech.kicker') }}</p>
         <div class="hero-copy">
-          <h1>
-            Hyperliquid is a layer one blockchain purpose-built for finance. The network supports 200,000 transactions
-            per
-            second.
-          </h1>
-          <a class="pill" href="/guide" target="_blank" rel="noopener noreferrer">
-            Read the docs
+          <h1>{{ $t('tech.hero') }}</h1>
+          <a class="pill" :href="docsHref" target="_blank" rel="noopener noreferrer">
+            {{ $t('tech.readDocs') }}
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
               <path d="M4.5 11.5 11.5 4.5M6.5 4.5h5v5" fill="none" stroke="currentColor" stroke-width="1.4"
                 stroke-linecap="round" stroke-linejoin="round" />
@@ -21,7 +17,7 @@
 
       <div id="diagram" class="arch">
         <div class="arch-copy">
-          <p class="kicker">Architecture</p>
+          <p class="kicker">{{ $t('tech.architecture') }}</p>
           <div class="layers">
             <article v-for="item in layers" :key="item.n">
               <header>
@@ -40,14 +36,10 @@
       <div class="security column">
         <img class="planet" :src="srcFor('bbQMeedee7wKRzcBOulZefgSE7I.gif')" alt="" />
         <div>
-          <p class="kicker">Security</p>
-          <p class="lead">
-            27 independent validators secure the network by executing transactions and participating in HyperBFT
-            consensus. The active validator set is determined by total HYPE stake. Users delegate HYPE to validators
-            without transferring custody.
-          </p>
+          <p class="kicker">{{ $t('tech.security.kicker') }}</p>
+          <p class="lead">{{ $t('tech.security.lead') }}</p>
           <a class="pill" href="/#security">
-            Learn more
+            {{ $t('tech.security.learnMore') }}
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
               <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
                 stroke-linejoin="round" />
@@ -57,7 +49,7 @@
       </div>
 
       <div class="explorers column">
-        <p class="kicker">Explorers</p>
+        <p class="kicker">{{ $t('tech.explorers') }}</p>
         <a v-for="item in explorers" :key="item.name" :href="item.href" target="_blank" rel="noopener noreferrer">
           <img :src="srcFor(item.icon)" alt="" />
           <span class="name">{{ item.name }}</span>
@@ -73,6 +65,12 @@
 </template>
 
 <script setup>
+import { computed } from 'vue'
+import { useI18n } from 'vue-i18n'
+import { guidePath } from '@/guide/navigation.js'
+
+const { t, locale } = useI18n()
+const docsHref = computed(() => guidePath(locale.value, 'about'))
 const images = import.meta.glob('../../assets/images/*.{png,webp,svg,gif,jpg,jpeg}', { eager: true, import: 'default' })
 
 function srcFor(file) {
@@ -80,23 +78,11 @@ function srcFor(file) {
   return hit?.[1]
 }
 
-const layers = [
-  {
-    n: '01',
-    title: 'HyperBFT',
-    body: 'The Hyperliquid blockchain state comprises two components, HyperCore and HyperEVM, both secured by the same underlying consensus mechanism, HyperBFT.',
-  },
-  {
-    n: '02',
-    title: 'HyperCore',
-    body: 'Financial primitives that require high performance and are built natively, such as fully onchain perpetuals and spot order books, prediction markets, and staking.',
-  },
-  {
-    n: '03',
-    title: 'HyperEVM',
-    body: 'A general-purpose programmable layer that enables users and builders to access HyperCore liquidity directly and build apps using smart contracts.',
-  },
-]
+const layers = computed(() => [
+  { n: '01', title: t('tech.layers.hyperbft.title'), body: t('tech.layers.hyperbft.body') },
+  { n: '02', title: t('tech.layers.hypercore.title'), body: t('tech.layers.hypercore.body') },
+  { n: '03', title: t('tech.layers.hyperevm.title'), body: t('tech.layers.hyperevm.body') },
+])
 
 const diagram = [
   'tKthBPk2kWOyP8CZO5AdKxSf5JI.png',

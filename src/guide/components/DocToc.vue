@@ -1,9 +1,9 @@
 <script setup>
 import { guidePath } from '../navigation.js'
-import { useDocsI18n } from '../i18n.js'
+import { useGuideI18n } from '../useGuideI18n.js'
 
 defineProps({ page: Object, activeSection: Number })
-const { t, locale } = useDocsI18n()
+const { t, locale } = useGuideI18n()
 </script>
 <template>
   <aside class="toc" :aria-label="t('onThisPage')">

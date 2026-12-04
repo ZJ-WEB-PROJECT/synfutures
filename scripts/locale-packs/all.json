@@ -1,0 +1,2152 @@
+{
+  "fr": {
+    "meta": {
+      "homeTitle": "Hyperliquid – Infrastructure pour abriter toute la finance",
+      "aboutTitle": "À propos | Hyperliquid",
+      "techTitle": "Tech | Hyperliquid",
+      "appsTitle": "Apps | Hyperliquid",
+      "newsTitle": "Actualités | Hyperliquid",
+      "docsTitle": "Docs | Hyperliquid",
+      "notFoundTitle": "Page introuvable | Hyperliquid"
+    },
+    "common": {
+      "customerService": "Service client",
+      "back": "Retour",
+      "tradeNow": "Trader maintenant"
+    },
+    "nav": {
+      "home": "Accueil",
+      "tech": "Tech",
+      "about": "À propos",
+      "apps": "Apps",
+      "news": "Actualités",
+      "build": "Build",
+      "trade": "Trade",
+      "language": "Choisir la langue",
+      "toggleMenu": "Ouvrir/fermer le menu"
+    },
+    "footer": {
+      "learn": "En savoir plus"
+    },
+    "hero": {
+      "title": "Infrastructure pour abriter toute la finance",
+      "lede": "Marchés crypto, matières premières, indices et FX. Disponibles 24/7 onchain, sans intermédiaires.",
+      "partners": "Partenaires"
+    },
+    "metrics": {
+      "volume24h": "Volume 24h",
+      "openInterest": "Open interest",
+      "users": "UTILISATEURS",
+      "tps": "TPS / TPS MAX"
+    },
+    "promo": {
+      "eyebrow": "GARDEZ LE CONTRÔLE DE VOS FINANCES",
+      "title": "BTC, S&P 500, pétrole, FX et autres actifs - disponibles <br>24/7."
+    },
+    "ticker": {
+      "aria": "Principaux marchés perpetual par volume sur 24h",
+      "tradeAt": "Trader {name} à ${price}"
+    },
+    "homeApps": {
+      "label": "AUTRES APPS",
+      "allApps": "Toutes les apps",
+      "viewAll": "Voir toutes les apps"
+    },
+    "builder": {
+      "eyebrow": "Builder codes",
+      "title": "Intégrer Hyperliquid",
+      "body": "Les Builder codes permettent aux builders d’accéder à la liquidité Hyperliquid et de facturer des frais par ordre sans développer le backend. Comme AWS pour le cloud : les builders possèdent leurs utilisateurs, Hyperliquid fournit liquidité et exécution.",
+      "cta": "Commencer à construire",
+      "particlesAlt": "Particules builder codes"
+    },
+    "principlesLogoAlt": "Logo particules Hyperliquid",
+    "principles": [
+      "La vision d’Hyperliquid est d’abriter toute la finance sur un système unique, ouvert, transparent et crédiblement neutre.",
+      "Le système financier traditionnel a été bâti autour d’intermédiaires qui détiennent la garde, contrôlent l’accès et extraient la valeur créée par les utilisateurs. Comme internet a révolutionné la communication mondiale, Hyperliquid est l’infrastructure qui démocratisera et propulsera la finance mondiale.",
+      "Hyperliquid a été construit sans investisseurs privés, sans market makers rémunérés et sans initiés. Les piliers du réseau sont construits par des équipes qui s’imposent dans une concurrence équitable. Les revenus du protocole reviennent au réseau via l’Assistance Fund.",
+      "Le réseau financier mondial doit appartenir à ceux qui le construisent et l’utilisent."
+    ],
+    "securityKicker": "Sécurité",
+    "planetAlt": "Particules planète Hyperliquid",
+    "securityTitle": "Hyperliquid est sécurisé par {BFT}, un mécanisme de consensus proof-of-stake délégué optimisé pour la latence et le débit.",
+    "securityP1": "HyperBFT prend en charge ~200 000 transactions par seconde avec un temps de bloc de 0,07 seconde.",
+    "securityP2": "Les détenteurs de tokens délèguent HYPE aux validateurs, et un ensemble actif de 27 validateurs est sélectionné selon le stake. Un quorum de plus de 2/3 du stake total est requis pour valider chaque bloc. Une file d’unstaking de 7 jours dissuade les attaques de consensus à grande échelle.",
+    "securityP3": "L’état d’exécution complet, incluant HyperCore et HyperEVM, est sécurisé par HyperBFT. Chaque ordre, annulation, trade et liquidation se produit onchain, de façon transparente, avec finalité en un bloc. De plus, Hyperliquid est non custodial : contrairement aux exchanges centralisés, il ne conserve pas les fonds des utilisateurs. Ceux qui préfèrent un dépositaire qualifié peuvent choisir Anchorage, BitGo, FalconX, Fireblocks et Komainu.",
+    "homeNews": {
+      "kicker": "Actualités",
+      "readAll": "Tout lire"
+    },
+    "faqKicker": "FAQ",
+    "faq": [
+      {
+        "q": "Qu’est-ce qu’Hyperliquid ?",
+        "a": [
+          "Hyperliquid est une blockchain de couche un (L1) connue pour les futures perpétuels et le trading spot. Au-delà de son DEX phare, l’écosystème prend en charge l’emprunt, le prêt, les real world assets (RWAs) et une Ethereum Virtual Machine (EVM) complète, ce qui en fait une force majeure de la finance décentralisée (DeFi).",
+          "Comme le trading électronique a transformé les marchés dans les années 2000, Hyperliquid offre une mise à niveau technique majeure du système financier via une blockchain transparente, efficace et résiliente."
+        ]
+      },
+      {
+        "q": "À quoi sert Hyperliquid ?",
+        "a": [
+          "Hyperliquid est connue pour les futures perpétuels et le trading spot de crypto, actions, matières premières, FX et plus. Les utilisateurs peuvent aussi emprunter, prêter, émettre et envoyer des actifs. Une EVM complète permet aux développeurs de créer des apps sur la même chaîne avec des smart contracts."
+        ]
+      },
+      {
+        "q": "Qu’est-ce qui rend Hyperliquid unique ?",
+        "a": [
+          "L’état de la blockchain Hyperliquid comprend deux composants, HyperCore et HyperEVM, tous deux sécurisés par le même mécanisme de consensus HyperBFT. L’algorithme et la chaîne sont optimisés dès le départ pour les exigences d’une L1. Chaque ordre, annulation, trade et liquidation est transparent et vérifiable onchain. Le réseau prend actuellement en charge 200 000 ordres par seconde."
+        ]
+      },
+      {
+        "q": "Qu’est-ce que le token HYPE ?",
+        "a": [
+          "HYPE est le token natif de la blockchain Hyperliquid, avec une offre maximale d’un milliard. Il sert au staking, à la gouvernance, au gas, aux remises de frais de trading et aux frais de déploiement d’actifs.",
+          "99 % des revenus du protocole vont à l’Assistance Fund, qui achète HYPE de façon entièrement automatisée dans l’exécution de la blockchain. Le HYPE de l’Assistance Fund est brûlé et retiré définitivement de l’offre."
+        ]
+      }
+    ],
+    "aboutKicker": "À propos",
+    "aboutTitle": "La communauté mondiale derrière Hyperliquid.",
+    "aboutHeroAlt": "Œuvre Hyperliquid devant de grandes fenêtres et de la végétation",
+    "localTitle": "Communautés locales",
+    "localP1": "La communauté de terrain d’Hyperliquid organise des événements dans le monde entier, principalement menée par {HC} et {HL}. Meetups locaux, conférences et rencontres de développeurs ont eu lieu dans plus de 20 pays.",
+    "marks": {
+      "community": "Communauté",
+      "labs": "Hyperliquid Labs",
+      "foundation": "Hyper Foundation",
+      "policy": "Hyperliquid Policy Center",
+      "builders": "Builders"
+    },
+    "labs": {
+      "title": "Hyperliquid Labs",
+      "p1": "Hyperliquid Labs dirige le développement cœur de la blockchain Hyperliquid.",
+      "p2": "Fondée par les camarades de Harvard Jeff Yan et iliensinc, Hyperliquid Labs est entièrement autofinancée et n’a pris aucun capital externe. Cette indépendance permet à l’équipe de se concentrer sur l’excellence technique et produit.",
+      "newsLabel": "Dernières actualités",
+      "newsTitle": "Beyond the Sky – Interview avec Jeffrey Yan"
+    },
+    "foundation": {
+      "title": "Hyper Foundation",
+      "p1": "Hyper Foundation soutient la croissance à long terme et la décentralisation de l’écosystème et de la blockchain Hyperliquid. Elle gère un bug bounty pour la sécurité du réseau, un programme de délégation de staking pour un ensemble diversifié de validateurs, et des grants écosystème.",
+      "pill": "Hyper Foundation"
+    },
+    "policy": {
+      "title": "Hyperliquid Policy Center",
+      "p1": "Le Hyperliquid Policy Center défend une voie réglementaire claire pour que les Américains accèdent aux marchés décentralisés et pour que les entrepreneurs qui construisent ces marchés puissent le faire aux États-Unis.",
+      "pill": "Hyperliquid Policy Center"
+    },
+    "builders": {
+      "titleLine1": "Builders et",
+      "titleLine2": "communauté open source",
+      "p1": "Beaucoup des primitives financières et applications les plus importantes sur Hyperliquid sont construites par des équipes indépendantes. Des membres de la communauté ont aussi contribué une implémentation open source d’archive node pour HyperEVM utilisée par de nombreux développeurs d’apps, une méthodologie open source d’évaluation de marchés, et des SDK dans diverses langues.",
+      "ossLabel": "Contributions open source"
+    },
+    "techKicker": "Tech",
+    "techHero": "Hyperliquid est une blockchain de couche un conçue pour la finance. Le réseau prend en charge 200 000 transactions par seconde.",
+    "readDocs": "Lire la documentation",
+    "architecture": "Architecture",
+    "layers": {
+      "hyperbft": {
+        "title": "HyperBFT",
+        "body": "L’état de la blockchain Hyperliquid comprend deux composants, HyperCore et HyperEVM, tous deux sécurisés par le même mécanisme de consensus HyperBFT."
+      },
+      "hypercore": {
+        "title": "HyperCore",
+        "body": "Primitives financières nécessitant de hautes performances et construites nativement, comme des carnets d’ordres perpetual et spot entièrement onchain, des marchés de prédiction et le staking."
+      },
+      "hyperevm": {
+        "title": "HyperEVM",
+        "body": "Une couche programmable généraliste qui permet aux utilisateurs et builders d’accéder directement à la liquidité HyperCore et de créer des apps avec des smart contracts."
+      }
+    },
+    "techSecurityLead": "27 validateurs indépendants sécurisent le réseau en exécutant les transactions et en participant au consensus HyperBFT. L’ensemble actif de validateurs est déterminé par le stake total de HYPE. Les utilisateurs délèguent HYPE aux validateurs sans transférer la garde.",
+    "learnMore": "En savoir plus",
+    "explorers": "Explorers",
+    "tokenTitle": "HYPE est le token natif de la blockchain Hyperliquid.",
+    "tokenItems": [
+      {
+        "label": "Staking",
+        "body": "Les utilisateurs délèguent HYPE aux validateurs qui sécurisent le réseau"
+      },
+      {
+        "label": "Remises de trading",
+        "body": "Les utilisateurs obtiennent des remises de frais sur HyperCore en stakant HYPE"
+      },
+      {
+        "label": "Déploiement d’actifs",
+        "body": "Les émetteurs d’actifs de cotation et les deployers HIP-3 stakent HYPE pour déployer des marchés sur HyperCore"
+      },
+      {
+        "label": "Gas",
+        "body": "Les utilisateurs paient HYPE pour les transactions sur HyperEVM, et les deployers HIP-1 et HIP-3 paient HYPE pour le déploiement permissionless de marchés sur HyperCore"
+      },
+      {
+        "label": "Gouvernance",
+        "body": "Les validateurs votent les décisions du protocole, pondérées par le stake délégué par les utilisateurs"
+      }
+    ],
+    "appsKicker": "Apps",
+    "appsTitle": "Explorez les marchés crypto, matières premières, indices, FX et plus. Empruntez, prêtez, générez du rendement et bridgez. Construisez avec un accès direct à la liquidité HyperCore. Le tout dans un seul écosystème.",
+    "categoriesAria": "Catégories",
+    "categories": {
+      "All": "Tous",
+      "Exchanges": "Exchanges",
+      "Mobile apps": "Apps mobiles",
+      "Borrow and Lend": "Emprunt",
+      "Earn": "Rendement",
+      "NFTs": "NFTs",
+      "Bridges": "Bridges",
+      "Builder tools": "Outils builder"
+    },
+    "news": {
+      "kicker": "Actualités",
+      "title": "Dépêches du réseau.",
+      "press": "Presse récente",
+      "articles": "Articles",
+      "loadMore": "Charger plus",
+      "back": "Actualités",
+      "onThisPage": "Sur cette page",
+      "noHeadings": "Aucun titre sur la page",
+      "notFound": "Article introuvable"
+    },
+    "notFound": {
+      "title": "Page introuvable",
+      "body": "La page que vous cherchez n’existe pas ou a été déplacée.",
+      "backHome": "Retour à l’accueil"
+    }
+  },
+  "pt": {
+    "meta": {
+      "homeTitle": "Hyperliquid – Infraestrutura para Abranger Todas as Finanças",
+      "aboutTitle": "Sobre | Hyperliquid",
+      "techTitle": "Tech | Hyperliquid",
+      "appsTitle": "Apps | Hyperliquid",
+      "newsTitle": "Notícias | Hyperliquid",
+      "docsTitle": "Docs | Hyperliquid",
+      "notFoundTitle": "Página não encontrada | Hyperliquid"
+    },
+    "common": {
+      "customerService": "Atendimento",
+      "back": "Voltar",
+      "tradeNow": "Negociar agora"
+    },
+    "nav": {
+      "home": "Início",
+      "tech": "Tech",
+      "about": "Sobre",
+      "apps": "Apps",
+      "news": "Notícias",
+      "build": "Build",
+      "trade": "Trade",
+      "language": "Selecionar idioma",
+      "toggleMenu": "Abrir/fechar menu"
+    },
+    "footer": {
+      "learn": "Saiba mais"
+    },
+    "hero": {
+      "title": "Infraestrutura para Abranger Todas as Finanças",
+      "lede": "Mercados de cripto, commodities, índices e FX. Disponíveis 24/7 onchain, sem intermediários.",
+      "partners": "Parceiros"
+    },
+    "metrics": {
+      "volume24h": "Volume 24h",
+      "openInterest": "Open interest",
+      "users": "USUÁRIOS",
+      "tps": "TPS / TPS MÁX"
+    },
+    "promo": {
+      "eyebrow": "MANTENHA O CONTROLE DAS SUAS FINANÇAS",
+      "title": "BTC, S&P 500, petróleo, FX e outros ativos - disponíveis <br>24/7."
+    },
+    "ticker": {
+      "aria": "Principais mercados perpetual por volume em 24h",
+      "tradeAt": "Negocie {name} a ${price}"
+    },
+    "homeApps": {
+      "label": "OUTROS APPS",
+      "allApps": "Todos os apps",
+      "viewAll": "Ver todos os apps"
+    },
+    "builder": {
+      "eyebrow": "Builder codes",
+      "title": "Integre a Hyperliquid",
+      "body": "Os Builder codes permitem que builders acessem a liquidez da Hyperliquid e cobrem taxas por ordem sem desenvolver o backend. Semelhante à AWS na nuvem: os builders possuem seus usuários, enquanto a Hyperliquid fornece liquidez e execução.",
+      "cta": "Começar a construir",
+      "particlesAlt": "Partículas builder codes"
+    },
+    "principlesLogoAlt": "Logo de partículas Hyperliquid",
+    "principles": [
+      "A visão da Hyperliquid é abranger todas as finanças em um único sistema aberto, transparente e credivelmente neutro.",
+      "O sistema financeiro legado foi construído em torno de intermediários que detêm a custódia, controlam o acesso e extraem o valor criado pelos usuários. Assim como a internet revolucionou a comunicação global, a Hyperliquid é a infraestrutura que democratizará e impulsará as finanças globais.",
+      "A Hyperliquid foi construída sem investidores privados, sem market makers pagos e sem insiders. Os pilares centrais da rede são construídos por equipes que sobem ao topo em competição justa. A receita do protocolo retorna à rede pelo Assistance Fund.",
+      "A rede financeira do mundo deve pertencer a quem a constrói e a usa."
+    ],
+    "securityKicker": "Segurança",
+    "planetAlt": "Partículas do planeta Hyperliquid",
+    "securityTitle": "A Hyperliquid é protegida por {BFT}, um mecanismo de consenso delegated proof-of-stake otimizado especificamente para latência e throughput.",
+    "securityP1": "O HyperBFT oferece ~200.000 transações por segundo com tempo de bloco de 0,07 segundo.",
+    "securityP2": "Os detentores de tokens delegam HYPE a validadores, e um conjunto ativo de 27 validadores é selecionado com base no stake. É necessário um quórum de mais de 2/3 do stake total para confirmar cada bloco. Uma fila de unstaking de 7 dias dissuade ataques de consenso em larga escala.",
+    "securityP3": "Todo o estado de execução, incluindo HyperCore e HyperEVM, é protegido pelo HyperBFT. Cada ordem, cancelamento, trade e liquidação ocorre onchain, de forma transparente, com finalidade de um bloco. Além disso, a Hyperliquid é não custodial: diferentemente das exchanges centralizadas, não custodia fundos dos usuários. Quem preferir um custodiante qualificado pode escolher Anchorage, BitGo, FalconX, Fireblocks e Komainu.",
+    "homeNews": {
+      "kicker": "Notícias",
+      "readAll": "Ler tudo"
+    },
+    "faqKicker": "FAQ",
+    "faq": [
+      {
+        "q": "O que é a Hyperliquid?",
+        "a": [
+          "A Hyperliquid é uma blockchain de camada um (L1) conhecida por futuros perpétuos e trading spot. Além da DEX principal, o ecossistema oferece empréstimo, real world assets (RWAs) e uma Ethereum Virtual Machine (EVM) completa, sendo uma força líder nas finanças descentralizadas (DeFi).",
+          "Assim como o trading eletrônico melhorou muito os mercados nos anos 2000, a Hyperliquid oferece uma grande atualização técnica do sistema financeiro por meio de uma blockchain transparente, eficiente e resiliente."
+        ]
+      },
+      {
+        "q": "Para que a Hyperliquid é usada?",
+        "a": [
+          "A Hyperliquid é conhecida por futuros perpétuos e trading spot de cripto, ações, commodities, FX e mais. Os usuários também podem tomar emprestado, emprestar, emitir e enviar ativos. Uma EVM completa permite que desenvolvedores criem apps na mesma chain com smart contracts."
+        ]
+      },
+      {
+        "q": "O que torna a Hyperliquid única?",
+        "a": [
+          "O estado da blockchain Hyperliquid compreende dois componentes, HyperCore e HyperEVM, ambos protegidos pelo mesmo mecanismo de consenso HyperBFT. O algoritmo e a blockchain são otimizados desde o início para as exigências de uma L1. Cada ordem, cancelamento, trade e liquidação ocorre de forma transparente e é verificável onchain. A rede atualmente oferece 200.000 ordens por segundo."
+        ]
+      },
+      {
+        "q": "O que é o token HYPE?",
+        "a": [
+          "HYPE é o token nativo da blockchain Hyperliquid, com oferta máxima de 1 bilhão. É usado para staking, governança, gas, descontos de taxas de trading e taxas de implantação de ativos.",
+          "99% da receita do protocolo vai para o Assistance Fund, que compra HYPE de forma totalmente automatizada como parte da execução da blockchain. O HYPE no Assistance Fund é queimado e removido permanentemente da oferta."
+        ]
+      }
+    ],
+    "aboutKicker": "Sobre",
+    "aboutTitle": "A comunidade global por trás da Hyperliquid.",
+    "aboutHeroAlt": "Obra de arte Hyperliquid diante de grandes janelas e vegetação",
+    "localTitle": "Comunidades locais",
+    "localP1": "A comunidade de base da Hyperliquid organiza eventos pelo mundo, liderada principalmente por {HC} e {HL}. Meetups locais, conferências e encontros de desenvolvedores ocorreram em mais de 20 países.",
+    "marks": {
+      "community": "Comunidade",
+      "labs": "Hyperliquid Labs",
+      "foundation": "Hyper Foundation",
+      "policy": "Hyperliquid Policy Center",
+      "builders": "Builders"
+    },
+    "labs": {
+      "title": "Hyperliquid Labs",
+      "p1": "A Hyperliquid Labs lidera o desenvolvimento central da blockchain Hyperliquid.",
+      "p2": "Fundada pelos colegas de Harvard Jeff Yan e iliensinc, a Hyperliquid Labs é totalmente autofinanciada e não aceitou capital externo. Essa independência permite foco em excelência técnica e de produto.",
+      "newsLabel": "Últimas notícias",
+      "newsTitle": "Beyond the Sky – Entrevista com Jeffrey Yan"
+    },
+    "foundation": {
+      "title": "Hyper Foundation",
+      "p1": "A Hyper Foundation apoia o crescimento de longo prazo e a descentralização do ecossistema e da blockchain Hyperliquid. Opera um bug bounty para segurança da rede, um programa de delegação de staking para um conjunto diversificado de validadores e grants do ecossistema.",
+      "pill": "Hyper Foundation"
+    },
+    "policy": {
+      "title": "Hyperliquid Policy Center",
+      "p1": "O Hyperliquid Policy Center defende um caminho regulatório claro para que americanos acessem mercados descentralizados e para que empreendedores que constroem esses mercados possam fazê-lo nos Estados Unidos.",
+      "pill": "Hyperliquid Policy Center"
+    },
+    "builders": {
+      "titleLine1": "Builders e",
+      "titleLine2": "comunidade open-source",
+      "p1": "Muitos dos primitivos financeiros e aplicações mais importantes na Hyperliquid são construídos por equipes independentes. Membros da comunidade também contribuíram com implementação open source de archive node para HyperEVM usada por muitos desenvolvedores de apps, metodologia open source de avaliação de mercados e SDKs em várias linguagens.",
+      "ossLabel": "Contribuições open-source"
+    },
+    "techKicker": "Tech",
+    "techHero": "A Hyperliquid é uma blockchain de camada um projetada para finanças. A rede oferece 200.000 transações por segundo.",
+    "readDocs": "Ler a documentação",
+    "architecture": "Arquitetura",
+    "layers": {
+      "hyperbft": {
+        "title": "HyperBFT",
+        "body": "O estado da blockchain Hyperliquid compreende dois componentes, HyperCore e HyperEVM, ambos protegidos pelo mesmo mecanismo de consenso HyperBFT."
+      },
+      "hypercore": {
+        "title": "HyperCore",
+        "body": "Primitivos financeiros que exigem alto desempenho e são construídos nativamente, como order books perpetual e spot totalmente onchain, mercados de previsão e staking."
+      },
+      "hyperevm": {
+        "title": "HyperEVM",
+        "body": "Uma camada programável de uso geral que permite a usuários e builders acessar diretamente a liquidez do HyperCore e criar apps com smart contracts."
+      }
+    },
+    "techSecurityLead": "27 validadores independentes protegem a rede executando transações e participando do consenso HyperBFT. O conjunto ativo de validadores é determinado pelo stake total de HYPE. Os usuários delegam HYPE aos validadores sem transferir a custódia.",
+    "learnMore": "Saiba mais",
+    "explorers": "Explorers",
+    "tokenTitle": "HYPE é o token nativo da blockchain Hyperliquid.",
+    "tokenItems": [
+      {
+        "label": "Staking",
+        "body": "Os usuários delegam HYPE a validadores que protegem a rede"
+      },
+      {
+        "label": "Descontos de trading",
+        "body": "Os usuários obtêm descontos de taxas no HyperCore ao fazer staking de HYPE"
+      },
+      {
+        "label": "Implantação de ativos",
+        "body": "Emissores de quote assets e deployers HIP-3 fazem staking de HYPE para implantar mercados no HyperCore"
+      },
+      {
+        "label": "Gas",
+        "body": "Os usuários pagam HYPE por transações no HyperEVM, e deployers HIP-1 e HIP-3 pagam HYPE pela implantação permissionless de mercados no HyperCore"
+      },
+      {
+        "label": "Governança",
+        "body": "Os validadores votam decisões do protocolo, ponderadas pelo stake delegado pelos usuários"
+      }
+    ],
+    "appsKicker": "Apps",
+    "appsTitle": "Explore mercados de cripto, commodities, índices, FX e mais. Tome emprestado, empreste, gere rendimento e faça bridge. Construa com acesso direto à liquidez do HyperCore. Tudo em um ecossistema.",
+    "categoriesAria": "Categorias",
+    "categories": {
+      "All": "Todos",
+      "Exchanges": "Exchanges",
+      "Mobile apps": "Apps móveis",
+      "Borrow and Lend": "Empréstimo",
+      "Earn": "Rendimento",
+      "NFTs": "NFTs",
+      "Bridges": "Bridges",
+      "Builder tools": "Ferramentas"
+    },
+    "news": {
+      "kicker": "Notícias",
+      "title": "Despachos da rede.",
+      "press": "Imprensa recente",
+      "articles": "Artigos",
+      "loadMore": "Carregar mais",
+      "back": "Notícias",
+      "onThisPage": "Nesta página",
+      "noHeadings": "Nenhum título nesta página",
+      "notFound": "Artigo não encontrado"
+    },
+    "notFound": {
+      "title": "Página não encontrada",
+      "body": "A página que você procura não existe ou foi movida.",
+      "backHome": "Voltar ao início"
+    }
+  },
+  "id": {
+    "meta": {
+      "homeTitle": "Hyperliquid – Infrastruktur untuk Menampung Semua Keuangan",
+      "aboutTitle": "Tentang | Hyperliquid",
+      "techTitle": "Teknologi | Hyperliquid",
+      "appsTitle": "Aplikasi | Hyperliquid",
+      "newsTitle": "Berita | Hyperliquid",
+      "docsTitle": "Dokumentasi | Hyperliquid",
+      "notFoundTitle": "Halaman Tidak Ditemukan | Hyperliquid"
+    },
+    "common": {
+      "customerService": "Layanan pelanggan",
+      "back": "Kembali",
+      "tradeNow": "Trading sekarang"
+    },
+    "nav": {
+      "home": "Beranda",
+      "tech": "Teknologi",
+      "about": "Tentang",
+      "apps": "Aplikasi",
+      "news": "Berita",
+      "build": "Build",
+      "trade": "Trade",
+      "language": "Pilih bahasa",
+      "toggleMenu": "Buka/tutup menu"
+    },
+    "footer": {
+      "learn": "Pelajari"
+    },
+    "hero": {
+      "title": "Infrastruktur untuk Menampung Semua Keuangan",
+      "lede": "Pasar kripto, komoditas, indeks, dan FX. Tersedia 24/7 onchain, tanpa perantara.",
+      "partners": "Mitra"
+    },
+    "metrics": {
+      "volume24h": "Volume 24 jam",
+      "openInterest": "Open interest",
+      "users": "PENGGUNA",
+      "tps": "TPS / TPS MAKS"
+    },
+    "promo": {
+      "eyebrow": "TETAP KENDALIKAN KEUANGAN ANDA SENDIRI",
+      "title": "BTC, S&P 500, minyak, FX, dan aset lain - tersedia <br>24/7."
+    },
+    "ticker": {
+      "aria": "Pasar perpetual teratas berdasarkan volume 24 jam",
+      "tradeAt": "Trade {name} di ${price}"
+    },
+    "homeApps": {
+      "label": "APLIKASI LAIN",
+      "allApps": "Semua aplikasi",
+      "viewAll": "Lihat semua aplikasi"
+    },
+    "builder": {
+      "eyebrow": "Builder codes",
+      "title": "Integrasikan Hyperliquid",
+      "body": "Builder codes memungkinkan pembangun mengakses likuiditas Hyperliquid dan memungut biaya per order tanpa membangun backend. Mirip AWS untuk infrastruktur cloud: builder memiliki penggunanya, sementara Hyperliquid menyediakan likuiditas dan eksekusi.",
+      "cta": "Mulai membangun",
+      "particlesAlt": "Partikel builder codes"
+    },
+    "principlesLogoAlt": "Logo partikel Hyperliquid",
+    "principles": [
+      "Visi Hyperliquid adalah menampung seluruh keuangan dalam satu sistem yang terbuka, transparan, dan netral secara kredibel.",
+      "Sistem keuangan lama dibangun di sekitar perantara yang menahan kustodi, membatasi akses, dan mengambil nilai yang diciptakan pengguna. Seperti internet merevolusi komunikasi global, Hyperliquid adalah infrastruktur yang akan mendemokratisasi dan menggerakkan keuangan global.",
+      "Hyperliquid dibangun tanpa investor swasta, tanpa market maker berbayar, dan tanpa insider. Pilar inti jaringan dibangun oleh tim yang naik ke puncak lewat kompetisi yang adil. Pendapatan protokol mengalir kembali ke jaringan melalui Assistance Fund.",
+      "Jaringan keuangan dunia seharusnya dimiliki oleh mereka yang membangun dan menggunakannya."
+    ],
+    "securityKicker": "Keamanan",
+    "planetAlt": "Partikel planet Hyperliquid",
+    "securityTitle": "Hyperliquid diamankan oleh {BFT}, mekanisme konsensus delegated proof-of-stake yang dioptimalkan khusus untuk latensi dan throughput.",
+    "securityP1": "HyperBFT mendukung ~200.000 transaksi per detik dengan waktu blok 0,07 detik.",
+    "securityP2": "Pemegang token mendelegasikan HYPE ke validator, dan 27 validator aktif dipilih berdasarkan stake. Kuorum lebih dari 2/3 total stake diperlukan untuk mengunci setiap blok. Antrian unstaking 7 hari mencegah serangan konsensus skala besar.",
+    "securityP3": "Seluruh state eksekusi, termasuk HyperCore dan HyperEVM, diamankan oleh HyperBFT. Setiap order, cancel, trade, dan liquidation terjadi onchain secara transparan dengan finalitas satu blok. Selain itu Hyperliquid bersifat non-kustodial: tidak seperti bursa terpusat, ia tidak menyimpan dana pengguna. Mereka yang ingin menggunakan kustodian berkualifikasi dapat memilih Anchorage, BitGo, FalconX, Fireblocks, dan Komainu.",
+    "homeNews": {
+      "kicker": "Berita",
+      "readAll": "Baca semua"
+    },
+    "faqKicker": "FAQ",
+    "faq": [
+      {
+        "q": "Apa itu Hyperliquid?",
+        "a": [
+          "Hyperliquid adalah blockchain layer one (L1) yang dikenal dengan perpetual futures dan spot trading. Selain platform DEX andalannya, ekosistem mendukung pinjam-meminjam, real world assets (RWA), dan Ethereum Virtual Machine (EVM) penuh, menjadikannya kekuatan utama di decentralized finance (DeFi).",
+          "Seperti perdagangan elektronik meningkatkan pasar di era 2000-an, Hyperliquid menawarkan peluang peningkatan teknis besar bagi sistem keuangan melalui blockchain yang transparan, efisien, dan tangguh."
+        ]
+      },
+      {
+        "q": "Untuk apa Hyperliquid digunakan?",
+        "a": [
+          "Hyperliquid dikenal dengan perpetual futures dan spot trading kripto, ekuitas, komoditas, FX, dan lainnya. Pengguna juga dapat meminjam, meminjamkan, menerbitkan, dan mengirim aset. EVM penuh memungkinkan developer membangun aplikasi di chain yang sama dengan smart contract."
+        ]
+      },
+      {
+        "q": "Apa yang membuat Hyperliquid unik?",
+        "a": [
+          "State blockchain Hyperliquid terdiri dari dua komponen, HyperCore dan HyperEVM. Keduanya diamankan oleh mekanisme konsensus yang sama, HyperBFT. Algoritma dan blockchain dioptimalkan dari dasar untuk kebutuhan L1. Setiap order, cancel, trade, dan liquidation terjadi secara transparan dan dapat diverifikasi onchain. Jaringan saat ini mendukung 200.000 order per detik."
+        ]
+      },
+      {
+        "q": "Apa itu token HYPE?",
+        "a": [
+          "HYPE adalah token native blockchain Hyperliquid dengan pasokan maksimum 1 miliar. Digunakan untuk staking, governance, biaya gas, diskon biaya trading, dan biaya deployment aset.",
+          "99% pendapatan protokol diarahkan ke Assistance Fund, yang membeli HYPE secara otomatis sebagai bagian dari eksekusi blockchain. HYPE di Assistance Fund dibakar, menghapusnya secara permanen dari pasokan."
+        ]
+      }
+    ],
+    "aboutKicker": "Tentang",
+    "aboutTitle": "Komunitas global di balik Hyperliquid.",
+    "aboutHeroAlt": "Karya seni Hyperliquid di depan jendela besar dan tanaman hijau",
+    "localTitle": "Komunitas lokal",
+    "localP1": "Komunitas akar rumput Hyperliquid mengorganisasi acara di seluruh dunia, terutama dipimpin oleh {HC} dan {HL}. Meetup lokal, konferensi, dan pertemuan developer telah berlangsung di 20+ negara.",
+    "marks": {
+      "community": "Komunitas",
+      "labs": "Hyperliquid Labs",
+      "foundation": "Hyper Foundation",
+      "policy": "Hyperliquid Policy Center",
+      "builders": "Builder"
+    },
+    "labs": {
+      "title": "Hyperliquid Labs",
+      "p1": "Hyperliquid Labs memimpin pengembangan inti blockchain Hyperliquid.",
+      "p2": "Didirikan oleh teman sekelas Harvard Jeff Yan dan iliensinc, Hyperliquid Labs sepenuhnya mandiri dan tidak menerima modal eksternal. Independensi ini memungkinkan tim fokus pada keunggulan teknis dan produk.",
+      "newsLabel": "Berita terbaru",
+      "newsTitle": "Beyond the Sky – Wawancara dengan Jeffrey Yan"
+    },
+    "foundation": {
+      "title": "Hyper Foundation",
+      "p1": "Hyper Foundation mendukung pertumbuhan jangka panjang dan desentralisasi ekosistem serta blockchain Hyperliquid. Ia menjalankan program bug bounty untuk keamanan jaringan, program delegasi staking untuk set validator yang beragam, dan program hibah ekosistem.",
+      "pill": "Hyper Foundation"
+    },
+    "policy": {
+      "title": "Hyperliquid Policy Center",
+      "p1": "Hyperliquid Policy Center menganjurkan jalur regulasi yang jelas agar orang Amerika dapat mengakses pasar terdesentralisasi, dan agar wirausahawan yang membangun pasar tersebut dapat melakukannya di Amerika Serikat.",
+      "pill": "Hyperliquid Policy Center"
+    },
+    "builders": {
+      "titleLine1": "Builder dan",
+      "titleLine2": "komunitas open-source",
+      "p1": "Banyak primitif keuangan dan aplikasi terpenting di Hyperliquid dibangun oleh tim independen. Anggota komunitas juga berkontribusi implementasi archive node open source untuk HyperEVM yang dipakai banyak developer aplikasi, metodologi open source untuk penilaian pasar, serta SDK dalam berbagai bahasa.",
+      "ossLabel": "Kontribusi open-source"
+    },
+    "techKicker": "Teknologi",
+    "techHero": "Hyperliquid adalah blockchain layer one yang dirancang khusus untuk keuangan. Jaringan mendukung 200.000 transaksi per detik.",
+    "readDocs": "Baca dokumentasi",
+    "architecture": "Arsitektur",
+    "layers": {
+      "hyperbft": {
+        "title": "HyperBFT",
+        "body": "State blockchain Hyperliquid terdiri dari dua komponen, HyperCore dan HyperEVM, keduanya diamankan oleh mekanisme konsensus yang sama, HyperBFT."
+      },
+      "hypercore": {
+        "title": "HyperCore",
+        "body": "Primitif keuangan yang membutuhkan kinerja tinggi dan dibangun secara native, seperti order book perpetual dan spot sepenuhnya onchain, prediction market, dan staking."
+      },
+      "hyperevm": {
+        "title": "HyperEVM",
+        "body": "Lapisan programmable tujuan umum yang memungkinkan pengguna dan builder mengakses likuiditas HyperCore secara langsung dan membangun aplikasi dengan smart contract."
+      }
+    },
+    "techSecurityLead": "27 validator independen mengamankan jaringan dengan mengeksekusi transaksi dan berpartisipasi dalam konsensus HyperBFT. Set validator aktif ditentukan oleh total stake HYPE. Pengguna mendelegasikan HYPE ke validator tanpa mentransfer kustodi.",
+    "learnMore": "Pelajari lebih lanjut",
+    "explorers": "Explorer",
+    "tokenTitle": "HYPE adalah token native blockchain Hyperliquid.",
+    "tokenItems": [
+      {
+        "label": "Staking",
+        "body": "Pengguna mendelegasikan HYPE ke validator yang mengamankan jaringan"
+      },
+      {
+        "label": "Diskon trading",
+        "body": "Pengguna mendapat diskon biaya di HyperCore dengan staking HYPE"
+      },
+      {
+        "label": "Deployment aset",
+        "body": "Penerbit quote asset dan deployer HIP-3 men-stake HYPE untuk men-deploy pasar di HyperCore"
+      },
+      {
+        "label": "Gas",
+        "body": "Pengguna membayar HYPE untuk transaksi di HyperEVM, dan deployer HIP-1 serta HIP-3 membayar HYPE untuk deployment pasar permissionless di HyperCore"
+      },
+      {
+        "label": "Governance",
+        "body": "Validator memilih keputusan protokol, dibobot berdasarkan stake yang didelegasikan pengguna"
+      }
+    ],
+    "appsKicker": "Aplikasi",
+    "appsTitle": "Jelajahi pasar kripto, komoditas, indeks, FX, dan lainnya. Pinjam, pinjamkan, hasilkan yield, dan bridge. Bangun dengan akses langsung ke likuiditas HyperCore. Semua dalam satu ekosistem.",
+    "categoriesAria": "Kategori",
+    "categories": {
+      "All": "Semua",
+      "Exchanges": "Bursa",
+      "Mobile apps": "Aplikasi seluler",
+      "Borrow and Lend": "Pinjam dan Pinjamkan",
+      "Earn": "Hasil",
+      "NFTs": "NFT",
+      "Bridges": "Bridge",
+      "Builder tools": "Alat builder"
+    },
+    "news": {
+      "kicker": "Berita",
+      "title": "Kabar dari jaringan.",
+      "press": "Liputan terkini",
+      "articles": "Artikel",
+      "loadMore": "Muat lebih banyak",
+      "back": "Berita",
+      "onThisPage": "Di halaman ini",
+      "noHeadings": "Tidak ada heading di halaman",
+      "notFound": "Artikel tidak ditemukan"
+    },
+    "notFound": {
+      "title": "Halaman tidak ditemukan",
+      "body": "Halaman yang Anda cari tidak ada atau telah dipindahkan.",
+      "backHome": "Kembali ke beranda"
+    }
+  },
+  "it": {
+    "meta": {
+      "homeTitle": "Hyperliquid – Infrastruttura per ospitare tutta la finanza",
+      "aboutTitle": "Chi siamo | Hyperliquid",
+      "techTitle": "Tech | Hyperliquid",
+      "appsTitle": "App | Hyperliquid",
+      "newsTitle": "News | Hyperliquid",
+      "docsTitle": "Docs | Hyperliquid",
+      "notFoundTitle": "Pagina non trovata | Hyperliquid"
+    },
+    "common": {
+      "customerService": "Assistenza clienti",
+      "back": "Indietro",
+      "tradeNow": "Fai trading ora"
+    },
+    "nav": {
+      "home": "Home",
+      "tech": "Tech",
+      "about": "Chi siamo",
+      "apps": "App",
+      "news": "News",
+      "build": "Build",
+      "trade": "Trade",
+      "language": "Seleziona lingua",
+      "toggleMenu": "Apri/chiudi menu"
+    },
+    "footer": {
+      "learn": "Scopri"
+    },
+    "hero": {
+      "title": "Infrastruttura per ospitare tutta la finanza",
+      "lede": "Mercati crypto, commodity, indici e FX. Disponibili 24/7 onchain, senza intermediari.",
+      "partners": "Partner"
+    },
+    "metrics": {
+      "volume24h": "Volume 24h",
+      "openInterest": "Open interest",
+      "users": "UTENTI",
+      "tps": "TPS / TPS MAX"
+    },
+    "promo": {
+      "eyebrow": "RESTA IN CONTROLLO DELLE TUE FINANZE",
+      "title": "BTC, S&P 500, petrolio, FX e altri asset - disponibili <br>24/7."
+    },
+    "ticker": {
+      "aria": "Principali mercati perpetual per volume 24h",
+      "tradeAt": "Fai trading di {name} a ${price}"
+    },
+    "homeApps": {
+      "label": "ALTRE APP",
+      "allApps": "Tutte le app",
+      "viewAll": "Vedi tutte le app"
+    },
+    "builder": {
+      "eyebrow": "Builder codes",
+      "title": "Integra Hyperliquid",
+      "body": "I Builder codes consentono ai builder di accedere alla liquidità di Hyperliquid e addebitare commissioni per ordine senza sviluppare il backend. Come AWS per il cloud: i builder possiedono i propri utenti, Hyperliquid fornisce liquidità ed esecuzione.",
+      "cta": "Inizia a costruire",
+      "particlesAlt": "Particelle builder codes"
+    },
+    "principlesLogoAlt": "Logo particelle Hyperliquid",
+    "principles": [
+      "La visione di Hyperliquid è ospitare tutta la finanza in un unico sistema aperto, trasparente e credibilmente neutrale.",
+      "Il sistema finanziario tradizionale è stato costruito attorno a intermediari che detengono la custodia, controllano l’accesso e estraggono il valore creato dagli utenti. Come internet ha rivoluzionato la comunicazione globale, Hyperliquid è l’infrastruttura che democratizzerà e alimenterà la finanza globale.",
+      "Hyperliquid è stata costruita senza investitori privati, senza market maker pagati e senza insider. I pilastri centrali della rete sono costruiti da team che emergono in una competizione equa. I ricavi del protocollo tornano alla rete tramite l’Assistance Fund.",
+      "La rete finanziaria del mondo dovrebbe appartenere a chi la costruisce e la usa."
+    ],
+    "securityKicker": "Sicurezza",
+    "planetAlt": "Particelle pianeta Hyperliquid",
+    "securityTitle": "Hyperliquid è protetta da {BFT}, un meccanismo di consenso delegated proof-of-stake ottimizzato specificamente per latenza e throughput.",
+    "securityP1": "HyperBFT supporta ~200.000 transazioni al secondo con un tempo di blocco di 0,07 secondi.",
+    "securityP2": "I detentori di token delegano HYPE ai validator e un set attivo di 27 validator è selezionato in base allo stake. È richiesto un quorum superiore a 2/3 dello stake totale per confermare ogni blocco. Una coda di unstaking di 7 giorni scoraggia attacchi di consenso su larga scala.",
+    "securityP3": "L’intero stato di esecuzione, inclusi HyperCore e HyperEVM, è protetto da HyperBFT. Ogni ordine, cancel, trade e liquidazione avviene onchain, in modo trasparente, con finalità a un blocco. Inoltre Hyperliquid è non-custodial: a differenza degli exchange centralizzati, non custodisce i fondi degli utenti. Chi preferisce un custode qualificato può scegliere Anchorage, BitGo, FalconX, Fireblocks e Komainu.",
+    "homeNews": {
+      "kicker": "News",
+      "readAll": "Leggi tutto"
+    },
+    "faqKicker": "FAQ",
+    "faq": [
+      {
+        "q": "Cos’è Hyperliquid?",
+        "a": [
+          "Hyperliquid è una blockchain layer one (L1) nota per perpetual futures e trading spot. Oltre alla DEX di punta, l’ecosistema supporta prestito, real world assets (RWA) e una Ethereum Virtual Machine (EVM) completa, ed è una forza leader nella finanza decentralizzata (DeFi).",
+          "Come il trading elettronico ha migliorato i mercati negli anni 2000, Hyperliquid offre un grande upgrade tecnico del sistema finanziario tramite una blockchain trasparente, efficiente e resiliente."
+        ]
+      },
+      {
+        "q": "A cosa serve Hyperliquid?",
+        "a": [
+          "Hyperliquid è nota per perpetual futures e trading spot di crypto, azioni, commodity, FX e altro. Gli utenti possono anche prendere in prestito, prestare, emettere e inviare asset. Un’EVM completa consente agli sviluppatori di creare app sulla stessa chain con smart contract."
+        ]
+      },
+      {
+        "q": "Cosa rende unica Hyperliquid?",
+        "a": [
+          "Lo stato della blockchain Hyperliquid comprende due componenti, HyperCore e HyperEVM, entrambi protetti dallo stesso meccanismo di consenso HyperBFT. Algoritmo e blockchain sono ottimizzati fin dall’inizio per le esigenze di una L1. Ogni ordine, cancel, trade e liquidazione avviene in modo trasparente ed è verificabile onchain. La rete supporta attualmente 200.000 ordini al secondo."
+        ]
+      },
+      {
+        "q": "Cos’è il token HYPE?",
+        "a": [
+          "HYPE è il token nativo della blockchain Hyperliquid, con supply massima di 1 miliardo. È usato per staking, governance, gas, sconti sulle commissioni di trading e fee di deployment degli asset.",
+          "Il 99% dei ricavi del protocollo va all’Assistance Fund, che acquista HYPE in modo completamente automatico come parte dell’esecuzione della blockchain. L’HYPE nell’Assistance Fund viene bruciato e rimosso permanentemente dalla supply."
+        ]
+      }
+    ],
+    "aboutKicker": "Chi siamo",
+    "aboutTitle": "La community globale dietro Hyperliquid.",
+    "aboutHeroAlt": "Opera Hyperliquid davanti a grandi finestre e vegetazione",
+    "localTitle": "Community locali",
+    "localP1": "La community di base di Hyperliquid organizza eventi in tutto il mondo, guidata principalmente da {HC} e {HL}. Meetup locali, conferenze e incontri per sviluppatori si sono svolti in oltre 20 paesi.",
+    "marks": {
+      "community": "Community",
+      "labs": "Hyperliquid Labs",
+      "foundation": "Hyper Foundation",
+      "policy": "Hyperliquid Policy Center",
+      "builders": "Builder"
+    },
+    "labs": {
+      "title": "Hyperliquid Labs",
+      "p1": "Hyperliquid Labs guida lo sviluppo core della blockchain Hyperliquid.",
+      "p2": "Fondata dai compagni di Harvard Jeff Yan e iliensinc, Hyperliquid Labs è interamente autofinanziata e non ha accettato capitale esterno. Questa indipendenza consente al team di concentrarsi sull’eccellenza tecnica e di prodotto.",
+      "newsLabel": "Ultime news",
+      "newsTitle": "Beyond the Sky – Intervista con Jeffrey Yan"
+    },
+    "foundation": {
+      "title": "Hyper Foundation",
+      "p1": "Hyper Foundation supporta la crescita a lungo termine e la decentralizzazione dell’ecosistema e della blockchain Hyperliquid. Gestisce un bug bounty per la sicurezza della rete, un programma di delega dello staking per un set diversificato di validator e grant per l’ecosistema.",
+      "pill": "Hyper Foundation"
+    },
+    "policy": {
+      "title": "Hyperliquid Policy Center",
+      "p1": "L’Hyperliquid Policy Center sostiene un percorso normativo chiaro affinché gli americani possano accedere ai mercati decentralizzati e gli imprenditori che li costruiscono possano farlo negli Stati Uniti.",
+      "pill": "Hyperliquid Policy Center"
+    },
+    "builders": {
+      "titleLine1": "Builder e",
+      "titleLine2": "community open-source",
+      "p1": "Molte delle primitive finanziarie e delle applicazioni più importanti su Hyperliquid sono costruite da team indipendenti. I membri della community hanno anche contribuito un’implementazione open source di archive node per HyperEVM usata da molti sviluppatori di app, una metodologia open source di valutazione dei mercati e SDK in varie lingue.",
+      "ossLabel": "Contributi open-source"
+    },
+    "techKicker": "Tech",
+    "techHero": "Hyperliquid è una blockchain layer one progettata per la finanza. La rete supporta 200.000 transazioni al secondo.",
+    "readDocs": "Leggi la documentazione",
+    "architecture": "Architettura",
+    "layers": {
+      "hyperbft": {
+        "title": "HyperBFT",
+        "body": "Lo stato della blockchain Hyperliquid comprende due componenti, HyperCore e HyperEVM, entrambi protetti dallo stesso meccanismo di consenso HyperBFT."
+      },
+      "hypercore": {
+        "title": "HyperCore",
+        "body": "Primitive finanziarie che richiedono alte prestazioni e sono costruite in modo nativo, come order book perpetual e spot completamente onchain, prediction market e staking."
+      },
+      "hyperevm": {
+        "title": "HyperEVM",
+        "body": "Uno strato programmabile general-purpose che consente a utenti e builder di accedere direttamente alla liquidità di HyperCore e creare app con smart contract."
+      }
+    },
+    "techSecurityLead": "27 validator indipendenti proteggono la rete eseguendo transazioni e partecipando al consenso HyperBFT. Il set attivo di validator è determinato dallo stake totale di HYPE. Gli utenti delegano HYPE ai validator senza trasferire la custodia.",
+    "learnMore": "Scopri di più",
+    "explorers": "Explorer",
+    "tokenTitle": "HYPE è il token nativo della blockchain Hyperliquid.",
+    "tokenItems": [
+      {
+        "label": "Staking",
+        "body": "Gli utenti delegano HYPE ai validator che proteggono la rete"
+      },
+      {
+        "label": "Sconti di trading",
+        "body": "Gli utenti ottengono sconti sulle commissioni su HyperCore facendo staking di HYPE"
+      },
+      {
+        "label": "Deployment di asset",
+        "body": "Gli emittenti di quote asset e i deployer HIP-3 fanno staking di HYPE per deployare mercati su HyperCore"
+      },
+      {
+        "label": "Gas",
+        "body": "Gli utenti pagano HYPE per le transazioni su HyperEVM, e i deployer HIP-1 e HIP-3 pagano HYPE per il deployment permissionless di mercati su HyperCore"
+      },
+      {
+        "label": "Governance",
+        "body": "I validator votano le decisioni del protocollo, ponderate dallo stake delegato dagli utenti"
+      }
+    ],
+    "appsKicker": "App",
+    "appsTitle": "Esplora mercati per crypto, commodity, indici, FX e altro. Prendi in prestito, presta, genera rendimento e fai bridge. Costruisci con accesso diretto alla liquidità di HyperCore. Tutto in un unico ecosistema.",
+    "categoriesAria": "Categorie",
+    "categories": {
+      "All": "Tutti",
+      "Exchanges": "Exchange",
+      "Mobile apps": "App mobili",
+      "Borrow and Lend": "Prestiti",
+      "Earn": "Rendimento",
+      "NFTs": "NFT",
+      "Bridges": "Bridge",
+      "Builder tools": "Strumenti builder"
+    },
+    "news": {
+      "kicker": "News",
+      "title": "Dispacci dalla rete.",
+      "press": "Stampa recente",
+      "articles": "Articoli",
+      "loadMore": "Carica altro",
+      "back": "News",
+      "onThisPage": "In questa pagina",
+      "noHeadings": "Nessun titolo nella pagina",
+      "notFound": "Articolo non trovato"
+    },
+    "notFound": {
+      "title": "Pagina non trovata",
+      "body": "La pagina che cerchi non esiste o è stata spostata.",
+      "backHome": "Torna alla home"
+    }
+  },
+  "nl": {
+    "meta": {
+      "homeTitle": "Hyperliquid – Infrastructuur voor alle financiën",
+      "aboutTitle": "Over | Hyperliquid",
+      "techTitle": "Tech | Hyperliquid",
+      "appsTitle": "Apps | Hyperliquid",
+      "newsTitle": "Nieuws | Hyperliquid",
+      "docsTitle": "Docs | Hyperliquid",
+      "notFoundTitle": "Pagina niet gevonden | Hyperliquid"
+    },
+    "common": {
+      "customerService": "Klantenservice",
+      "back": "Terug",
+      "tradeNow": "Nu handelen"
+    },
+    "nav": {
+      "home": "Home",
+      "tech": "Tech",
+      "about": "Over",
+      "apps": "Apps",
+      "news": "Nieuws",
+      "build": "Build",
+      "trade": "Trade",
+      "language": "Taal selecteren",
+      "toggleMenu": "Menu openen/sluiten"
+    },
+    "footer": {
+      "learn": "Meer weten"
+    },
+    "hero": {
+      "title": "Infrastructuur voor alle financiën",
+      "lede": "Crypto-, grondstoffen-, index- en FX-markten. 24/7 onchain beschikbaar, zonder tussenpersonen.",
+      "partners": "Partners"
+    },
+    "metrics": {
+      "volume24h": "24u volume",
+      "openInterest": "Open interest",
+      "users": "GEBRUIKERS",
+      "tps": "TPS / MAX TPS"
+    },
+    "promo": {
+      "eyebrow": "BLIJF BAAS OVER JE EIGEN FINANCIËN",
+      "title": "BTC, S&P 500, olie, FX en andere assets - beschikbaar <br>24/7."
+    },
+    "ticker": {
+      "aria": "Top perpetual-markten op 24-uursvolume",
+      "tradeAt": "Handel {name} tegen ${price}"
+    },
+    "homeApps": {
+      "label": "ANDERE APPS",
+      "allApps": "Alle apps",
+      "viewAll": "Bekijk alle apps"
+    },
+    "builder": {
+      "eyebrow": "Builder codes",
+      "title": "Integreer Hyperliquid",
+      "body": "Met Builder codes tappen builders in de liquiditeit van Hyperliquid en rekenen ze fees per order zonder zelf een backend te bouwen. Vergelijkbaar met AWS voor cloud: builders bezitten hun gebruikers, Hyperliquid levert liquiditeit en uitvoering.",
+      "cta": "Begin met bouwen",
+      "particlesAlt": "Builder codes-deeltjes"
+    },
+    "principlesLogoAlt": "Hyperliquid particle-logo",
+    "principles": [
+      "De visie van Hyperliquid is alle financiën onder te brengen in één open, transparant en geloofwaardig neutraal systeem.",
+      "Het traditionele financiële systeem is opgebouwd rond tussenpersonen die custody houden, toegang controleren en de waarde die gebruikers creëren afroomt. Zoals internet de mondiale communicatie revolutioneerde, is Hyperliquid de infrastructuur die mondiale financiën zal democratiseren en aandrijven.",
+      "Hyperliquid is gebouwd zonder private investeerders, zonder betaalde market makers en zonder insiders. Kernpijlers van het netwerk worden gebouwd door teams die in eerlijke concurrentie naar de top stijgen. Protocolinkomsten stromen via het Assistance Fund terug naar het netwerk.",
+      "Het financiële netwerk van de wereld hoort toe aan wie het bouwt en gebruikt."
+    ],
+    "securityKicker": "Beveiliging",
+    "planetAlt": "Hyperliquid planeetdeeltjes",
+    "securityTitle": "Hyperliquid wordt beveiligd door {BFT}, een delegated proof-of-stake-consensusmechanisme dat specifiek is geoptimaliseerd voor latency en throughput.",
+    "securityP1": "HyperBFT ondersteunt ~200.000 transacties per seconde met een bloktijd van 0,07 seconde.",
+    "securityP2": "Tokenhouders delegeren HYPE aan validators, en een actieve set van 27 validators wordt gekozen op basis van stake. Een quorum van meer dan 2/3 van de totale stake is vereist om elk blok vast te leggen. Een unstaking-wachtrij van 7 dagen ontmoedigt grootschalige consensusaanvallen.",
+    "securityP3": "De volledige execution state, inclusief HyperCore en HyperEVM, wordt beveiligd door HyperBFT. Elke order, cancel, trade en liquidatie gebeurt onchain, transparant, met one-block finality. Bovendien is Hyperliquid non-custodial: anders dan gecentraliseerde beurzen bewaart het geen gebruikersfondsen. Wie een gekwalificeerde custodian wil, kan kiezen uit Anchorage, BitGo, FalconX, Fireblocks en Komainu.",
+    "homeNews": {
+      "kicker": "Nieuws",
+      "readAll": "Alles lezen"
+    },
+    "faqKicker": "FAQ",
+    "faq": [
+      {
+        "q": "Wat is Hyperliquid?",
+        "a": [
+          "Hyperliquid is een layer one (L1)-blockchain, bekend om perpetual futures en spot trading. Naast het vlaggenschip-DEX ondersteunt het ecosysteem lenen, real world assets (RWA’s) en een volledige Ethereum Virtual Machine (EVM), en is het een leidende kracht in gedecentraliseerde financiën (DeFi).",
+          "Zoals elektronisch handelen markten in de jaren 2000 sterk verbeterde, biedt Hyperliquid een grote technische upgrade van het bestaande financiële systeem via een transparante, efficiënte en veerkrachtige blockchain."
+        ]
+      },
+      {
+        "q": "Waarvoor wordt Hyperliquid gebruikt?",
+        "a": [
+          "Hyperliquid is bekend om perpetual futures en spot trading van crypto, aandelen, grondstoffen, FX en meer. Gebruikers kunnen ook lenen, uitlenen, uitgeven en assets versturen. Een volledige EVM stelt developers in staat apps op dezelfde chain te bouwen met smart contracts."
+        ]
+      },
+      {
+        "q": "Wat maakt Hyperliquid uniek?",
+        "a": [
+          "De blockchain-state van Hyperliquid bestaat uit twee componenten, HyperCore en HyperEVM, beide beveiligd door hetzelfde consensusmechanisme HyperBFT. Algoritme en blockchain zijn vanaf de grond geoptimaliseerd voor de eisen van een L1. Elke order, cancel, trade en liquidatie gebeurt transparant en is onchain verifieerbaar. Het netwerk ondersteunt momenteel 200.000 orders per seconde."
+        ]
+      },
+      {
+        "q": "Wat is de HYPE-token?",
+        "a": [
+          "HYPE is de native token van de Hyperliquid-blockchain, met een maximale supply van 1 miljard. Hij wordt gebruikt voor staking, governance, gas, handelsfee-kortingen en asset-deployment-fees.",
+          "99% van de protocolinkomsten gaat naar het Assistance Fund, dat HYPE volledig automatisch koopt als onderdeel van de blockchain-uitvoering. HYPE in het Assistance Fund wordt verbrand en permanent uit de supply verwijderd."
+        ]
+      }
+    ],
+    "aboutKicker": "Over",
+    "aboutTitle": "De wereldwijde community achter Hyperliquid.",
+    "aboutHeroAlt": "Hyperliquid-kunstwerk voor grote ramen en groen",
+    "localTitle": "Lokale communities",
+    "localP1": "De grassroots-community van Hyperliquid organiseert wereldwijd events, vooral geleid door {HC} en {HL}. Lokale meetups, conferenties en developer-bijeenkomsten vonden plaats in 20+ landen.",
+    "marks": {
+      "community": "Community",
+      "labs": "Hyperliquid Labs",
+      "foundation": "Hyper Foundation",
+      "policy": "Hyperliquid Policy Center",
+      "builders": "Builders"
+    },
+    "labs": {
+      "title": "Hyperliquid Labs",
+      "p1": "Hyperliquid Labs leidt de core-ontwikkeling van de Hyperliquid-blockchain.",
+      "p2": "Opgericht door Harvard-klasgenoten Jeff Yan en iliensinc is Hyperliquid Labs volledig zelfgefinancierd en heeft geen extern kapitaal aangenomen. Die onafhankelijkheid laat het team focussen op technische en productexcellente.",
+      "newsLabel": "Laatste nieuws",
+      "newsTitle": "Beyond the Sky – Interview met Jeffrey Yan"
+    },
+    "foundation": {
+      "title": "Hyper Foundation",
+      "p1": "Hyper Foundation ondersteunt de langetermijngroei en decentralisatie van het Hyperliquid-ecosysteem en de blockchain. Het runt een bug bounty voor netwerkbeveiliging, een staking-delegatieprogramma voor een diverse validatorset, en ecosystem grants.",
+      "pill": "Hyper Foundation"
+    },
+    "policy": {
+      "title": "Hyperliquid Policy Center",
+      "p1": "Het Hyperliquid Policy Center bepleit een duidelijk regelgevend pad zodat Amerikanen toegang hebben tot gedecentraliseerde markten en ondernemers die die markten bouwen dat in de Verenigde Staten kunnen doen.",
+      "pill": "Hyperliquid Policy Center"
+    },
+    "builders": {
+      "titleLine1": "Builders en",
+      "titleLine2": "open-source community",
+      "p1": "Veel van de belangrijkste financiële primitives en applicaties op Hyperliquid worden gebouwd door onafhankelijke teams. Communityleden hebben ook een open-source archive-node-implementatie voor HyperEVM bijgedragen die door veel app-developers wordt gebruikt, open-source methodologie voor marktbeoordeling, en SDK’s in verschillende talen.",
+      "ossLabel": "Open-source bijdragen"
+    },
+    "techKicker": "Tech",
+    "techHero": "Hyperliquid is een layer one-blockchain die specifiek voor financiën is gebouwd. Het netwerk ondersteunt 200.000 transacties per seconde.",
+    "readDocs": "Documentatie lezen",
+    "architecture": "Architectuur",
+    "layers": {
+      "hyperbft": {
+        "title": "HyperBFT",
+        "body": "De blockchain-state van Hyperliquid bestaat uit twee componenten, HyperCore en HyperEVM, beide beveiligd door hetzelfde consensusmechanisme HyperBFT."
+      },
+      "hypercore": {
+        "title": "HyperCore",
+        "body": "Financiële primitives die hoge performance vereisen en native zijn gebouwd, zoals volledig onchain perpetual- en spot-orderboeken, prediction markets en staking."
+      },
+      "hyperevm": {
+        "title": "HyperEVM",
+        "body": "Een general-purpose programmeerbare laag waarmee gebruikers en builders rechtstreeks toegang krijgen tot HyperCore-liquiditeit en apps bouwen met smart contracts."
+      }
+    },
+    "techSecurityLead": "27 onafhankelijke validators beveiligen het netwerk door transacties uit te voeren en deel te nemen aan HyperBFT-consensus. De actieve validatorset wordt bepaald door de totale HYPE-stake. Gebruikers delegeren HYPE aan validators zonder custody over te dragen.",
+    "learnMore": "Meer informatie",
+    "explorers": "Explorers",
+    "tokenTitle": "HYPE is de native token van de Hyperliquid-blockchain.",
+    "tokenItems": [
+      {
+        "label": "Staking",
+        "body": "Gebruikers delegeren HYPE aan validators die het netwerk beveiligen"
+      },
+      {
+        "label": "Handelskortingen",
+        "body": "Gebruikers krijgen feekortingen op HyperCore door HYPE te staken"
+      },
+      {
+        "label": "Asset-deployment",
+        "body": "Uitgevers van quote assets en HIP-3-deployers staken HYPE om markten op HyperCore te deployen"
+      },
+      {
+        "label": "Gas",
+        "body": "Gebruikers betalen HYPE voor transacties op de HyperEVM, en HIP-1- en HIP-3-deployers betalen HYPE voor permissionless market deployment op HyperCore"
+      },
+      {
+        "label": "Governance",
+        "body": "Validators stemmen over protocolbesluiten, gewogen naar door gebruikers gedelegeerde stake"
+      }
+    ],
+    "appsKicker": "Apps",
+    "appsTitle": "Verken markten voor crypto, grondstoffen, indices, FX en meer. Leen, leen uit, verdien rendement en bridge. Bouw met directe toegang tot HyperCore-liquiditeit. Alles in één ecosysteem.",
+    "categoriesAria": "Categorieën",
+    "categories": {
+      "All": "Alles",
+      "Exchanges": "Beurzen",
+      "Mobile apps": "Mobiele apps",
+      "Borrow and Lend": "Lenen",
+      "Earn": "Rendement",
+      "NFTs": "NFT’s",
+      "Bridges": "Bridges",
+      "Builder tools": "Builder-tools"
+    },
+    "news": {
+      "kicker": "Nieuws",
+      "title": "Berichten van het netwerk.",
+      "press": "Recente pers",
+      "articles": "Artikelen",
+      "loadMore": "Meer laden",
+      "back": "Nieuws",
+      "onThisPage": "Op deze pagina",
+      "noHeadings": "Geen koppen op deze pagina",
+      "notFound": "Artikel niet gevonden"
+    },
+    "notFound": {
+      "title": "Pagina niet gevonden",
+      "body": "De pagina die je zoekt bestaat niet of is verplaatst.",
+      "backHome": "Terug naar home"
+    }
+  },
+  "tr": {
+    "meta": {
+      "homeTitle": "Hyperliquid – Tüm finansı barındıran altyapı",
+      "aboutTitle": "Hakkında | Hyperliquid",
+      "techTitle": "Teknoloji | Hyperliquid",
+      "appsTitle": "Uygulamalar | Hyperliquid",
+      "newsTitle": "Haberler | Hyperliquid",
+      "docsTitle": "Docs | Hyperliquid",
+      "notFoundTitle": "Sayfa bulunamadı | Hyperliquid"
+    },
+    "common": {
+      "customerService": "Müşteri hizmetleri",
+      "back": "Geri",
+      "tradeNow": "Şimdi işlem yap"
+    },
+    "nav": {
+      "home": "Ana sayfa",
+      "tech": "Teknoloji",
+      "about": "Hakkında",
+      "apps": "Uygulamalar",
+      "news": "Haberler",
+      "build": "Build",
+      "trade": "Trade",
+      "language": "Dil seçin",
+      "toggleMenu": "Menüyü aç/kapat"
+    },
+    "footer": {
+      "learn": "Öğren"
+    },
+    "hero": {
+      "title": "Tüm finansı barındıran altyapı",
+      "lede": "Kripto, emtia, endeks ve FX piyasaları. Aracısız, zincir üzerinde 7/24 erişilebilir.",
+      "partners": "Partnerler"
+    },
+    "metrics": {
+      "volume24h": "24s hacim",
+      "openInterest": "Open interest",
+      "users": "KULLANICILAR",
+      "tps": "TPS / MAKS TPS"
+    },
+    "promo": {
+      "eyebrow": "KENDİ FİNANSINIZIN KONTROLÜNÜ ELİNİZDE TUTUN",
+      "title": "BTC, S&P 500, petrol, FX ve diğer varlıklar - <br>7/24 erişilebilir."
+    },
+    "ticker": {
+      "aria": "24 saatlik hacme göre önde gelen perpetual piyasalar",
+      "tradeAt": "{name} için ${price} üzerinden işlem yap"
+    },
+    "homeApps": {
+      "label": "DİĞER UYGULAMALAR",
+      "allApps": "Tüm uygulamalar",
+      "viewAll": "Tüm uygulamaları gör"
+    },
+    "builder": {
+      "eyebrow": "Builder codes",
+      "title": "Hyperliquid’i entegre edin",
+      "body": "Builder codes, geliştiricilerin backend kurmadan Hyperliquid likiditesine erişmesini ve sipariş başına ücret almasını sağlar. Buluttaki AWS gibi: builder’lar kullanıcılarına sahip olur, Hyperliquid likidite ve yürütme sağlar.",
+      "cta": "İnşa etmeye başla",
+      "particlesAlt": "Builder codes parçacıkları"
+    },
+    "principlesLogoAlt": "Hyperliquid parçacık logosu",
+    "principles": [
+      "Hyperliquid’in vizyonu, tüm finansı açık, şeffaf ve güvenilir biçimde tarafsız tek bir sistemde barındırmaktır.",
+      "Geleneksel finans sistemi, saklama tutan, erişimi kısıtlayan ve kullanıcıların yarattığı değeri çeken aracılar etrafında kuruldu. İnternet küresel iletişimi nasıl dönüştürdüyse, Hyperliquid de küresel finansı demokratikleştirip güçlendirecek altyapıdır.",
+      "Hyperliquid özel yatırımcı, ücretli market maker ve insider olmadan inşa edildi. Ağın temel sütunları adil rekabette zirveye çıkan ekipler tarafından kurulur. Protokol geliri Assistance Fund aracılığıyla ağa geri döner.",
+      "Dünyanın finans ağı, onu inşa eden ve kullananlara ait olmalıdır."
+    ],
+    "securityKicker": "Güvenlik",
+    "planetAlt": "Hyperliquid gezegen parçacıkları",
+    "securityTitle": "Hyperliquid, gecikme ve verim için özel olarak optimize edilmiş yetkilendirilmiş hisse ispatı konsensüs mekanizması {BFT} ile güvence altındadır.",
+    "securityP1": "HyperBFT, 0,07 saniyelik blok süresiyle saniyede yaklaşık 200.000 işlemi destekler.",
+    "securityP2": "Token sahipleri HYPE’ı doğrulayıcılara vekâlet eder; hisseye göre 27 aktif doğrulayıcı seçilir. Her bloğu onaylamak için toplam hissenin 2/3’ünden fazla çoğunluk gerekir. 7 günlük unstaking kuyruğu büyük ölçekli konsensüs saldırılarını caydırır.",
+    "securityP3": "HyperCore ve HyperEVM dahil tüm yürütme durumu HyperBFT ile güvence altındadır. Her emir, iptal, işlem ve tasfiye zincir üzerinde, şeffaf biçimde ve tek blok kesinliğiyle gerçekleşir. Ayrıca Hyperliquid saklamasızdır: merkezi borsalardan farklı olarak kullanıcı fonlarını saklamaz. Nitelikli saklama kurumu tercih edenler Anchorage, BitGo, FalconX, Fireblocks ve Komainu arasından seçebilir.",
+    "homeNews": {
+      "kicker": "Haberler",
+      "readAll": "Tümünü oku"
+    },
+    "faqKicker": "SSS",
+    "faq": [
+      {
+        "q": "Hyperliquid nedir?",
+        "a": [
+          "Hyperliquid, perpetual vadeli işlemler ve spot ticaret ile bilinen bir katman bir (L1) blokzincirdir. Bayrak gemisi DEX’in ötesinde ekosistem borç alma/verme, gerçek dünya varlıkları (RWA) ve tam bir Ethereum Sanal Makinesi (EVM) destekler; merkeziyetsiz finansta (DeFi) önde gelen güçlerden biridir.",
+          "Elektronik ticaret 2000’lerde piyasaları nasıl geliştirdiyse, Hyperliquid de şeffaf, verimli ve dayanıklı bir blokzincir üzerinden mevcut finans sistemine büyük bir teknik yükseltme sunar."
+        ]
+      },
+      {
+        "q": "Hyperliquid ne için kullanılır?",
+        "a": [
+          "Hyperliquid kripto, hisse, emtia, FX ve daha fazlasında perpetual ve spot ticaret ile bilinir. Kullanıcılar ayrıca borç alabilir, borç verebilir, varlık çıkarabilir ve gönderebilir. Tam EVM, geliştiricilerin akıllı sözleşmelerle aynı zincirde uygulama kurmasına olanak tanır."
+        ]
+      },
+      {
+        "q": "Hyperliquid’i benzersiz kılan nedir?",
+        "a": [
+          "Hyperliquid blokzincir durumu HyperCore ve HyperEVM olmak üzere iki bileşenden oluşur; ikisi de aynı konsensüs mekanizması HyperBFT ile güvence altındadır. Algoritma ve zincir, L1 gereksinimleri için sıfırdan optimize edilmiştir. Her emir, iptal, işlem ve tasfiye şeffaf gerçekleşir ve zincir üzerinde doğrulanabilir. Ağ şu anda saniyede 200.000 emri destekler."
+        ]
+      },
+      {
+        "q": "HYPE token nedir?",
+        "a": [
+          "HYPE, Hyperliquid blokzincirinin yerel tokenidir; maksimum arzı 1 milyardır. Staking, yönetişim, gas, işlem ücreti indirimleri ve varlık dağıtım ücretleri için kullanılır.",
+          "Protokol gelirinin %99’u Assistance Fund’a yönlendirilir; Fund, zincir yürütmesinin parçası olarak HYPE’ı tamamen otomatik satın alır. Assistance Fund’daki HYPE yakılarak arzdan kalıcı olarak çıkarılır."
+        ]
+      }
+    ],
+    "aboutKicker": "Hakkında",
+    "aboutTitle": "Hyperliquid’in arkasındaki küresel topluluk.",
+    "aboutHeroAlt": "Büyük pencereler ve yeşillik önünde Hyperliquid sanat eseri",
+    "localTitle": "Yerel topluluklar",
+    "localP1": "Hyperliquid’in taban topluluğu, başta {HC} ve {HL} öncülüğünde dünya çapında etkinlikler düzenler. Yerel buluşmalar, konferanslar ve geliştirici toplantıları 20’den fazla ülkede gerçekleşmiştir.",
+    "marks": {
+      "community": "Topluluk",
+      "labs": "Hyperliquid Labs",
+      "foundation": "Hyper Foundation",
+      "policy": "Hyperliquid Policy Center",
+      "builders": "Builder’lar"
+    },
+    "labs": {
+      "title": "Hyperliquid Labs",
+      "p1": "Hyperliquid Labs, Hyperliquid blokzincirinin çekirdek geliştirmesini yönetir.",
+      "p2": "Harvard sınıf arkadaşları Jeff Yan ve iliensinc tarafından kurulan Hyperliquid Labs tamamen öz sermayelidir ve dış sermaye almamıştır. Bu bağımsızlık ekibin teknik ve ürün mükemmelliğine odaklanmasını sağlar.",
+      "newsLabel": "Son haberler",
+      "newsTitle": "Beyond the Sky – Jeffrey Yan röportajı"
+    },
+    "foundation": {
+      "title": "Hyper Foundation",
+      "p1": "Hyper Foundation, Hyperliquid ekosisteminin ve blokzincirinin uzun vadeli büyümesini ve merkeziyetsizleşmesini destekler. Ağ güvenliği için bug bounty, çeşitli doğrulayıcı kümesi için staking vekâlet programı ve ekosistem hibeleri yürütür.",
+      "pill": "Hyper Foundation"
+    },
+    "policy": {
+      "title": "Hyperliquid Policy Center",
+      "p1": "Hyperliquid Policy Center, Amerikalıların merkeziyetsiz piyasalara erişmesi ve bu piyasaları ABD’de inşa eden girişimcilerin bunu yapabilmesi için net bir düzenleyici yol savunur.",
+      "pill": "Hyperliquid Policy Center"
+    },
+    "builders": {
+      "titleLine1": "Builder’lar ve",
+      "titleLine2": "açık kaynak topluluğu",
+      "p1": "Hyperliquid üzerindeki en önemli finansal primitiflerin ve uygulamaların çoğu bağımsız ekipler tarafından inşa edilir. Topluluk üyeleri ayrıca birçok uygulama geliştiricisinin kullandığı HyperEVM için açık kaynak arşiv düğümü uygulamasına, piyasa değerlendirme metodolojisine ve çeşitli dillerde SDK’lara katkıda bulunmuştur.",
+      "ossLabel": "Açık kaynak katkılar"
+    },
+    "techKicker": "Teknoloji",
+    "techHero": "Hyperliquid, finans için tasarlanmış bir katman bir blokzincirdir. Ağ saniyede 200.000 işlemi destekler.",
+    "readDocs": "Dokümanları oku",
+    "architecture": "Mimari",
+    "layers": {
+      "hyperbft": {
+        "title": "HyperBFT",
+        "body": "Hyperliquid blokzincir durumu HyperCore ve HyperEVM olmak üzere iki bileşenden oluşur; ikisi de aynı konsensüs mekanizması HyperBFT ile güvence altındadır."
+      },
+      "hypercore": {
+        "title": "HyperCore",
+        "body": "Tamamen zincir üstü perpetual ve spot emir defterleri, tahmin piyasaları ve staking gibi yüksek performans gerektiren, yerli olarak inşa edilmiş finansal primitifler."
+      },
+      "hyperevm": {
+        "title": "HyperEVM",
+        "body": "Kullanıcıların ve builder’ların HyperCore likiditesine doğrudan erişmesini ve akıllı sözleşmelerle uygulama kurmasını sağlayan genel amaçlı programlanabilir katman."
+      }
+    },
+    "techSecurityLead": "27 bağımsız doğrulayıcı, işlemleri yürüterek ve HyperBFT konsensüsüne katılarak ağı güvence altına alır. Aktif doğrulayıcı kümesi toplam HYPE hissesine göre belirlenir. Kullanıcılar saklamayı aktarmadan HYPE’ı doğrulayıcılara vekâlet edebilir.",
+    "learnMore": "Daha fazla bilgi",
+    "explorers": "Explorer’lar",
+    "tokenTitle": "HYPE, Hyperliquid blokzincirinin yerel tokenidir.",
+    "tokenItems": [
+      {
+        "label": "Staking",
+        "body": "Kullanıcılar ağı güvence altına alan doğrulayıcılara HYPE vekâlet eder"
+      },
+      {
+        "label": "İşlem indirimleri",
+        "body": "Kullanıcılar HYPE stake ederek HyperCore’da ücret indirimi kazanır"
+      },
+      {
+        "label": "Varlık dağıtımı",
+        "body": "Kotasyon varlık ihraççıları ve HIP-3 dağıtıcıları HyperCore’da piyasa açmak için HYPE stake eder"
+      },
+      {
+        "label": "Gas",
+        "body": "Kullanıcılar HyperEVM işlemleri için HYPE öder; HIP-1 ve HIP-3 dağıtıcıları HyperCore’da izinsiz piyasa dağıtımı için HYPE öder"
+      },
+      {
+        "label": "Yönetişim",
+        "body": "Doğrulayıcılar, kullanıcı vekâlet hissesine göre ağırlıklı olarak protokol kararlarında oy kullanır"
+      }
+    ],
+    "appsKicker": "Uygulamalar",
+    "appsTitle": "Kripto, emtia, endeks, FX ve daha fazlası için piyasaları keşfedin. Borç alın, borç verin, getiri elde edin ve köprüleyin. HyperCore likiditesine doğrudan erişimle inşa edin. Hepsi tek bir ekosistemde.",
+    "categoriesAria": "Kategoriler",
+    "categories": {
+      "All": "Tümü",
+      "Exchanges": "Borsalar",
+      "Mobile apps": "Mobil uygulamalar",
+      "Borrow and Lend": "Borçlanma",
+      "Earn": "Getiri",
+      "NFTs": "NFT",
+      "Bridges": "Köprüler",
+      "Builder tools": "Builder araçları"
+    },
+    "news": {
+      "kicker": "Haberler",
+      "title": "Ağdan haberler.",
+      "press": "Son basın",
+      "articles": "Makaleler",
+      "loadMore": "Daha fazla",
+      "back": "Haberler",
+      "onThisPage": "Bu sayfada",
+      "noHeadings": "Sayfada başlık yok",
+      "notFound": "Makale bulunamadı"
+    },
+    "notFound": {
+      "title": "Sayfa bulunamadı",
+      "body": "Aradığınız sayfa yok veya taşınmış.",
+      "backHome": "Ana sayfaya dön"
+    }
+  },
+  "fi": {
+    "meta": {
+      "homeTitle": "Hyperliquid – Infrastruktuuri koko rahoitukselle",
+      "aboutTitle": "Tietoa | Hyperliquid",
+      "techTitle": "Tech | Hyperliquid",
+      "appsTitle": "Sovellukset | Hyperliquid",
+      "newsTitle": "Uutiset | Hyperliquid",
+      "docsTitle": "Docs | Hyperliquid",
+      "notFoundTitle": "Sivua ei löytynyt | Hyperliquid"
+    },
+    "common": {
+      "customerService": "Asiakaspalvelu",
+      "back": "Takaisin",
+      "tradeNow": "Kauppaa nyt"
+    },
+    "nav": {
+      "home": "Koti",
+      "tech": "Tech",
+      "about": "Tietoa",
+      "apps": "Sovellukset",
+      "news": "Uutiset",
+      "build": "Build",
+      "trade": "Trade",
+      "language": "Valitse kieli",
+      "toggleMenu": "Avaa/sulje valikko"
+    },
+    "footer": {
+      "learn": "Opi"
+    },
+    "hero": {
+      "title": "Infrastruktuuri koko rahoitukselle",
+      "lede": "Krypto-, hyödyke-, indeksi- ja FX-markkinat. Saatavilla 24/7 onchain, ilman välikäsiä.",
+      "partners": "Kumppanit"
+    },
+    "metrics": {
+      "volume24h": "24h volyymi",
+      "openInterest": "Open interest",
+      "users": "KÄYTTÄJÄT",
+      "tps": "TPS / MAX TPS"
+    },
+    "promo": {
+      "eyebrow": "PIDÄ OMAT RAHOITUKSESI HALLINNASSA",
+      "title": "BTC, S&P 500, öljy, FX ja muut varat - saatavilla <br>24/7."
+    },
+    "ticker": {
+      "aria": "Perpetual-markkinat 24h volyymin mukaan",
+      "tradeAt": "Kauppaa {name} hintaan ${price}"
+    },
+    "homeApps": {
+      "label": "MUUT SOVELLUKSET",
+      "allApps": "Kaikki sovellukset",
+      "viewAll": "Näytä kaikki sovellukset"
+    },
+    "builder": {
+      "eyebrow": "Builder codes",
+      "title": "Integroi Hyperliquid",
+      "body": "Builder codes -koodeilla builderit voivat käyttää Hyperliquidin likviditeettiä ja periä palkkioita tilauskohtaisesti ilman omaa backendia. Kuten AWS pilvessä: builderit omistavat käyttäjänsä, Hyperliquid tarjoaa likviditeetin ja suorituksen.",
+      "cta": "Aloita rakentaminen",
+      "particlesAlt": "Builder codes -partikkelit"
+    },
+    "principlesLogoAlt": "Hyperliquid-partikkelilogo",
+    "principles": [
+      "Hyperliquidin visio on koota koko rahoitus yhteen avoimeen, läpinäkyvään ja uskottavasti neutraaliin järjestelmään.",
+      "Perinteinen rahoitusjärjestelmä rakennettiin välikäsien ympärille, jotka pitävät säilytystä, rajoittavat pääsyä ja ottavat käyttäjien luoman arvon. Kuten internet mullisti maailmanlaajuisen viestinnän, Hyperliquid on infrastruktuuri, joka demokratisoi ja voimistaa globaalia rahoitusta.",
+      "Hyperliquid rakennettiin ilman yksityissijoittajia, ilman maksettuja market makereita ja ilman sisäpiiriläisiä. Verkon ydinosat rakentavat tiimit, jotka nousevat huipulle reilussa kilpailussa. Protokollan tulot palaavat verkkoon Assistance Fundin kautta.",
+      "Maailman rahoitusverkon tulisi kuulua niille, jotka rakentavat ja käyttävät sitä."
+    ],
+    "securityKicker": "Turvallisuus",
+    "planetAlt": "Hyperliquid-planeettapartikkelit",
+    "securityTitle": "Hyperliquidia turvaa {BFT}, delegoitu proof-of-stake -konsensusmekanismi, joka on optimoitu erityisesti viiveelle ja läpäisykyvylle.",
+    "securityP1": "HyperBFT tukee noin 200 000 tapahtumaa sekunnissa 0,07 sekunnin lohkoajalla.",
+    "securityP2": "Tokenin haltijat delegoivat HYPE:n validaattoreille, ja 27 aktiivisen validaattorin joukko valitaan staken perusteella. Jokaisen lohkon vahvistamiseen tarvitaan yli 2/3 kokonaisstaken enemmistö. 7 päivän unstaking-jono ehkäisee laajamittaisia konsensushyökkäyksiä.",
+    "securityP3": "Koko suoritus tila, mukaan lukien HyperCore ja HyperEVM, on HyperBFT:n turvaama. Jokainen tilaus, peruutus, kauppa ja likvidointi tapahtuu onchain, läpinäkyvästi, yhden lohkon lopullisuudella. Lisäksi Hyperliquid on non-custodial: toisin kuin keskitetyt pörssit, se ei säilytä käyttäjävaroja. Laadukasta säilyttäjää kaipaavat voivat valita Anchorage, BitGo, FalconX, Fireblocks ja Komainu.",
+    "homeNews": {
+      "kicker": "Uutiset",
+      "readAll": "Lue kaikki"
+    },
+    "faqKicker": "UKK",
+    "faq": [
+      {
+        "q": "Mikä on Hyperliquid?",
+        "a": [
+          "Hyperliquid on layer one (L1) -lohkoketju, joka tunnetaan perpetual-futuureista ja spot-kaupankäynnistä. Lippulaiva-DEX:n lisäksi ekosysteemi tukee lainaamista, real world assetseja (RWA) ja täyttä Ethereum Virtual Machinea (EVM), ja se on johtava voima hajautetussa rahoituksessa (DeFi).",
+          "Kuten sähköinen kaupankäynti paransi markkinoita 2000-luvulla, Hyperliquid tarjoaa mahdollisuuden massiiviseen tekniseen päivitykseen nykyiseen rahoitusjärjestelmään läpinäkyvän, tehokkaan ja kestävän lohkoketjun avulla."
+        ]
+      },
+      {
+        "q": "Mihin Hyperliquidia käytetään?",
+        "a": [
+          "Hyperliquid tunnetaan kryptojen, osakkeiden, hyödykkeiden, FX:n ym. perpetual- ja spot-kaupankäynnistä. Käyttäjät voivat myös lainata, lainata ulos, laskea liikkeeseen ja lähettää varoja. Täysi EVM mahdollistaa sovellusten rakentamisen samalle ketjulle älysopimuksilla."
+        ]
+      },
+      {
+        "q": "Mikä tekee Hyperliquidista ainutlaatuisen?",
+        "a": [
+          "Hyperliquid-lohkoketjun tila koostuu kahdesta osasta, HyperCoresta ja HyperEVM:stä. Molemmat turvaa sama konsensusmekanismi HyperBFT. Algoritmi ja ketju on optimoitu alusta alkaen L1:n vaatimuksiin. Jokainen tilaus, peruutus, kauppa ja likvidointi tapahtuu läpinäkyvästi ja on todennettavissa onchain. Verkko tukee tällä hetkellä 200 000 tilausta sekunnissa."
+        ]
+      },
+      {
+        "q": "Mikä on HYPE-token?",
+        "a": [
+          "HYPE on Hyperliquid-lohkoketjun native-token, jonka enimmäistarjonta on miljardi. Sitä käytetään stakingiin, hallintoon, gasiin, kaupankäyntipalkkioiden alennuksiin ja varojen käyttöönottomaksuihin.",
+          "99 % protokollan tuloista ohjataan Assistance Fundiin, joka ostaa HYPE:a täysin automaattisesti osana lohkoketjun suoritusta. Assistance Fundin HYPE poltetaan ja poistetaan pysyvästi tarjonnasta."
+        ]
+      }
+    ],
+    "aboutKicker": "Tietoa",
+    "aboutTitle": "Globaali yhteisö Hyperliquidin takana.",
+    "aboutHeroAlt": "Hyperliquid-teos suurten ikkunoiden ja vihreän edessä",
+    "localTitle": "Paikalliset yhteisöt",
+    "localP1": "Hyperliquidin ruohonjuuritason yhteisö järjestää tapahtumia ympäri maailmaa, pääosin {HC}:n ja {HL}:n johdolla. Paikallisia meetupeja, konferensseja ja kehittäjätapaamisia on pidetty yli 20 maassa.",
+    "marks": {
+      "community": "Yhteisö",
+      "labs": "Hyperliquid Labs",
+      "foundation": "Hyper Foundation",
+      "policy": "Hyperliquid Policy Center",
+      "builders": "Builders"
+    },
+    "labs": {
+      "title": "Hyperliquid Labs",
+      "p1": "Hyperliquid Labs johtaa Hyperliquid-lohkoketjun ydinkehitystä.",
+      "p2": "Harvard-luokkatoverit Jeff Yan ja iliensinc perustivat Hyperliquid Labsin; se on täysin omavarainen eikä ole ottanut ulkoista pääomaa. Riippumattomuus antaa tiimin keskittyä tekniseen ja tuoteosaamiseen.",
+      "newsLabel": "Uusimmat uutiset",
+      "newsTitle": "Beyond the Sky – Haastattelu Jeffrey Yanin kanssa"
+    },
+    "foundation": {
+      "title": "Hyper Foundation",
+      "p1": "Hyper Foundation tukee Hyperliquid-ekosysteemin ja -lohkoketjun pitkän aikavälin kasvua ja hajautusta. Se ylläpitää bug bounty -ohjelmaa verkon turvallisuuteen, staking-delegaatio-ohjelmaa monimuotoiselle validaattorijoukolle sekä ekosysteemirahoitusta.",
+      "pill": "Hyper Foundation"
+    },
+    "policy": {
+      "title": "Hyperliquid Policy Center",
+      "p1": "Hyperliquid Policy Center ajaa selkeää sääntelypolkua, jotta amerikkalaiset voivat käyttää hajautettuja markkinoita ja jotta niitä rakentavat yrittäjät voivat toimia Yhdysvalloissa.",
+      "pill": "Hyperliquid Policy Center"
+    },
+    "builders": {
+      "titleLine1": "Builders ja",
+      "titleLine2": "avoin lähdekoodi -yhteisö",
+      "p1": "Monet Hyperliquidin tärkeimmistä rahoitusprimitiiveistä ja sovelluksista rakentavat itsenäiset tiimit. Yhteisön jäsenet ovat myös tuottaneet open source -arkistosolmun HyperEVM:lle, jota monet sovelluskehittäjät käyttävät, open source -menetelmiä markkina-arviointiin sekä SDK:ita eri kielillä.",
+      "ossLabel": "Avoimen lähdekoodin panokset"
+    },
+    "techKicker": "Tech",
+    "techHero": "Hyperliquid on rahoitusta varten rakennettu layer one -lohkoketju. Verkko tukee 200 000 tapahtumaa sekunnissa.",
+    "readDocs": "Lue dokumentaatio",
+    "architecture": "Arkkitehtuuri",
+    "layers": {
+      "hyperbft": {
+        "title": "HyperBFT",
+        "body": "Hyperliquid-lohkoketjun tila koostuu kahdesta osasta, HyperCoresta ja HyperEVM:stä; molemmat turvaa sama konsensusmekanismi HyperBFT."
+      },
+      "hypercore": {
+        "title": "HyperCore",
+        "body": "Korkeaa suorituskykyä vaativat, natiivisti rakennetut rahoitusprimitiivit, kuten täysin onchain perpetual- ja spot-tilauskirjat, ennustemarkkinat ja staking."
+      },
+      "hyperevm": {
+        "title": "HyperEVM",
+        "body": "Yleiskäyttöinen ohjelmoitava kerros, jonka avulla käyttäjät ja builderit pääsevät suoraan HyperCoren likviditeettiin ja rakentavat sovelluksia älysopimuksilla."
+      }
+    },
+    "techSecurityLead": "27 itsenäistä validaattoria turvaa verkon suorittamalla tapahtumia ja osallistumalla HyperBFT-konsensukseen. Aktiivinen validaattorijoukko määräytyy HYPE-kokonaisstaken mukaan. Käyttäjät delegoivat HYPE:n validaattoreille siirtämättä säilytystä.",
+    "learnMore": "Lue lisää",
+    "explorers": "Explorers",
+    "tokenTitle": "HYPE on Hyperliquid-lohkoketjun native-token.",
+    "tokenItems": [
+      {
+        "label": "Staking",
+        "body": "Käyttäjät delegoivat HYPE:n validaattoreille, jotka turvaavat verkon"
+      },
+      {
+        "label": "Kaupankäyntialennukset",
+        "body": "Käyttäjät saavat palkkioalennuksia HyperCoressa stakeamalla HYPE:a"
+      },
+      {
+        "label": "Varojen käyttöönotto",
+        "body": "Noteerausvarojen liikkeeseenlaskijat ja HIP-3-deployerit stakeavat HYPE:a markkinoiden käyttöönottoon HyperCoressa"
+      },
+      {
+        "label": "Gas",
+        "body": "Käyttäjät maksavat HYPE:lla HyperEVM-tapahtumista, ja HIP-1- sekä HIP-3-deployerit maksavat HYPE:lla permissionless-markkinoiden käyttöönotosta HyperCoressa"
+      },
+      {
+        "label": "Hallinto",
+        "body": "Validaattorit äänestävät protokollapäätöksistä käyttäjien delegoiman staken painotuksella"
+      }
+    ],
+    "appsKicker": "Sovellukset",
+    "appsTitle": "Tutki krypto-, hyödyke-, indeksi- ja FX-markkinoita. Lainaa, lainaa ulos, ansaitse tuottoa ja bridgeä. Rakenna suoralla pääsyllä HyperCoren likviditeettiin. Kaikki yhdessä ekosysteemissä.",
+    "categoriesAria": "Kategoriat",
+    "categories": {
+      "All": "Kaikki",
+      "Exchanges": "Pörssit",
+      "Mobile apps": "Mobiilisovellukset",
+      "Borrow and Lend": "Lainaus",
+      "Earn": "Tuotto",
+      "NFTs": "NFT:t",
+      "Bridges": "Bridges",
+      "Builder tools": "Builder-työkalut"
+    },
+    "news": {
+      "kicker": "Uutiset",
+      "title": "Viestejä verkosta.",
+      "press": "Viimeisin lehdistö",
+      "articles": "Artikkelit",
+      "loadMore": "Lataa lisää",
+      "back": "Uutiset",
+      "onThisPage": "Tällä sivulla",
+      "noHeadings": "Ei otsikoita sivulla",
+      "notFound": "Artikkelia ei löytynyt"
+    },
+    "notFound": {
+      "title": "Sivua ei löytynyt",
+      "body": "Etsimääsi sivua ei ole tai se on siirretty.",
+      "backHome": "Takaisin etusivulle"
+    }
+  },
+  "hu": {
+    "meta": {
+      "homeTitle": "Hyperliquid – Infrastruktúra az összes pénzügyhez",
+      "aboutTitle": "Rólunk | Hyperliquid",
+      "techTitle": "Tech | Hyperliquid",
+      "appsTitle": "Appok | Hyperliquid",
+      "newsTitle": "Hírek | Hyperliquid",
+      "docsTitle": "Docs | Hyperliquid",
+      "notFoundTitle": "Az oldal nem található | Hyperliquid"
+    },
+    "common": {
+      "customerService": "Ügyfélszolgálat",
+      "back": "Vissza",
+      "tradeNow": "Kereskedés most"
+    },
+    "nav": {
+      "home": "Kezdőlap",
+      "tech": "Tech",
+      "about": "Rólunk",
+      "apps": "Appok",
+      "news": "Hírek",
+      "build": "Build",
+      "trade": "Trade",
+      "language": "Nyelv választása",
+      "toggleMenu": "Menü megnyitása/bezárása"
+    },
+    "footer": {
+      "learn": "Tudnivalók"
+    },
+    "hero": {
+      "title": "Infrastruktúra az összes pénzügyhez",
+      "lede": "Kripto-, árucikk-, index- és FX-piacok. 24/7 elérhető onchain, közvetítők nélkül.",
+      "partners": "Partnerek"
+    },
+    "metrics": {
+      "volume24h": "24 órás forgalom",
+      "openInterest": "Open interest",
+      "users": "FELHASZNÁLÓK",
+      "tps": "TPS / MAX TPS"
+    },
+    "promo": {
+      "eyebrow": "TARTSD KEZEDBEN A SAJÁT PÉNZÜGYEIDET",
+      "title": "BTC, S&P 500, olaj, FX és más eszközök - elérhető <br>24/7."
+    },
+    "ticker": {
+      "aria": "Top perpetual piacok 24 órás forgalom szerint",
+      "tradeAt": "Kereskedj {name} áron ${price}"
+    },
+    "homeApps": {
+      "label": "EGYÉB APPOK",
+      "allApps": "Összes app",
+      "viewAll": "Összes app megtekintése"
+    },
+    "builder": {
+      "eyebrow": "Builder codes",
+      "title": "Hyperliquid integrálása",
+      "body": "A Builder codes lehetővé teszi, hogy a builderek a Hyperliquid likviditásához csatlakozzanak, és rendelésenkénti díjat számítsanak fel saját backend nélkül. Az AWS-hez hasonlóan a felhőben: a builderek birtokolják a felhasználóikat, a Hyperliquid biztosítja a likviditást és a végrehajtást.",
+      "cta": "Kezdj építeni",
+      "particlesAlt": "Builder codes részecskék"
+    },
+    "principlesLogoAlt": "Hyperliquid részecske logó",
+    "principles": [
+      "A Hyperliquid víziója, hogy az összes pénzügyet egy nyílt, átlátható és hitelesen semleges rendszerben helyezze el.",
+      "A hagyományos pénzügyi rendszer közvetítők köré épült, akik letétet tartanak, kapuznak és elvonják a felhasználók által teremtett értéket. Ahogy az internet forradalmasította a globális kommunikációt, a Hyperliquid a globális pénzügyeket demokratizáló és működtető infrastruktúra.",
+      "A Hyperliquid magánbefektetők, fizetett market makerek és bennfentesek nélkül épült. A hálózat alaposzlopait a tisztességes versenyben a csúcsra jutó csapatok építik. A protokollbevételek az Assistance Fundon keresztül térnek vissza a hálózatba.",
+      "A világ pénzügyi hálózata azoké kell legyen, akik építik és használják."
+    ],
+    "securityKicker": "Biztonság",
+    "planetAlt": "Hyperliquid bolygó részecskék",
+    "securityTitle": "A Hyperliquidet a {BFT} biztosítja – egy késleltetésre és áteresztőképességre optimalizált delegated proof-of-stake konszenzusmechanizmus.",
+    "securityP1": "A HyperBFT körülbelül 200 000 tranzakciót támogat másodpercenként, 0,07 másodperces blokkidővel.",
+    "securityP2": "A tokentulajdonosok HYPE-ot delegálnak a validátoroknak, és a stake alapján 27 aktív validátor kerül kiválasztásra. Minden blokk véglegesítéséhez a teljes stake több mint 2/3-ának kvóruma szükséges. A 7 napos unstaking sor visszariasztja a nagyszabású konszenzustámadásokat.",
+    "securityP3": "A teljes végrehajtási állapot – beleértve a HyperCore-t és a HyperEVM-et – a HyperBFT által védett. Minden megbízás, törlés, trade és likvidálás onchain történik, átláthatóan, egyblokkos véglegességgel. Emellett a Hyperliquid non-custodial: a központosított tőzsdéktől eltérően nem őrzi a felhasználói pénzeket. Aki minősített letétkezelőt szeretne, választhat az Anchorage, BitGo, FalconX, Fireblocks és Komainu közül.",
+    "homeNews": {
+      "kicker": "Hírek",
+      "readAll": "Összes"
+    },
+    "faqKicker": "GYIK",
+    "faq": [
+      {
+        "q": "Mi a Hyperliquid?",
+        "a": [
+          "A Hyperliquid egy layer one (L1) blokklánc, amely perpetual futures-ről és spot kereskedésről ismert. A zászlóshajó DEX mellett az ökoszisztéma támogatja a hitelfelvételt és -nyújtást, a real world asseteket (RWA), valamint egy teljes Ethereum Virtual Machine-t (EVM), és vezető erő a decentralizált pénzügyekben (DeFi).",
+          "Ahogy az elektronikus kereskedés a 2000-es években jelentősen javította a piacokat, a Hyperliquid hatalmas technikai frissítést kínál a meglévő pénzügyi rendszerhez egy átlátható, hatékony és ellenálló blokkláncon keresztül."
+        ]
+      },
+      {
+        "q": "Mire használható a Hyperliquid?",
+        "a": [
+          "A Hyperliquid kripto, részvény, árucikk, FX és más eszközök perpetual és spot kereskedéséről ismert. A felhasználók kölcsönözhetnek, kölcsönadhatnak, kibocsáthatnak és küldhetnek eszközöket. A teljes EVM lehetővé teszi, hogy a fejlesztők smart contractokkal ugyanazon a láncon építsenek appokat."
+        ]
+      },
+      {
+        "q": "Mi teszi egyedivé a Hyperliquidet?",
+        "a": [
+          "A Hyperliquid blokklánc-állapota két komponensből áll: HyperCore és HyperEVM. Mindkettőt ugyanaz a konszenzusmechanizmus, a HyperBFT biztosítja. Az algoritmus és a lánc az L1 igényeire van alapból optimalizálva. Minden megbízás, törlés, trade és likvidálás átláthatóan zajlik, és onchain ellenőrizhető. A hálózat jelenleg másodpercenként 200 000 megbízást támogat."
+        ]
+      },
+      {
+        "q": "Mi a HYPE token?",
+        "a": [
+          "A HYPE a Hyperliquid blokklánc natív tokenje, maximális kínálata 1 milliárd. Stakingre, kormányzásra, gasra, kereskedési díjkedvezményekre és eszközdeploy díjakra használják.",
+          "A protokollbevétel 99%-a az Assistance Fundba kerül, amely a blokklánc-végrehajtás részeként teljesen automatikusan vásárol HYPE-ot. Az Assistance Fund HYPE-ja elégetésre kerül, végleg kikerül a kínálatból."
+        ]
+      }
+    ],
+    "aboutKicker": "Rólunk",
+    "aboutTitle": "A Hyperliquid mögötti globális közösség.",
+    "aboutHeroAlt": "Hyperliquid műalkotás nagy ablakok és zöld előtt",
+    "localTitle": "Helyi közösségek",
+    "localP1": "A Hyperliquid alulról szerveződő közössége világszerte rendezvényeket szervez, elsősorban a {HC} és a {HL} vezetésével. Helyi meetupok, konferenciák és fejlesztői találkozók 20+ országban zajlottak.",
+    "marks": {
+      "community": "Közösség",
+      "labs": "Hyperliquid Labs",
+      "foundation": "Hyper Foundation",
+      "policy": "Hyperliquid Policy Center",
+      "builders": "Builderek"
+    },
+    "labs": {
+      "title": "Hyperliquid Labs",
+      "p1": "A Hyperliquid Labs vezeti a Hyperliquid blokklánc core fejlesztését.",
+      "p2": "A Harvard-évfolyamtársak Jeff Yan és iliensinc alapították; a Hyperliquid Labs teljesen önfinanszírozott, és nem fogadott el külső tőkét. Ez a függetlenség lehetővé teszi a technikai és termékkiválóságra fókuszálást.",
+      "newsLabel": "Friss hírek",
+      "newsTitle": "Beyond the Sky – Interjú Jeffrey Yannal"
+    },
+    "foundation": {
+      "title": "Hyper Foundation",
+      "p1": "A Hyper Foundation támogatja a Hyperliquid ökoszisztéma és blokklánc hosszú távú növekedését és decentralizációját. Bug bounty programot futtat a hálózatbiztonságért, staking-delegációs programot a sokszínű validátorkészlethez, valamint ökoszisztéma-grantokat.",
+      "pill": "Hyper Foundation"
+    },
+    "policy": {
+      "title": "Hyperliquid Policy Center",
+      "p1": "A Hyperliquid Policy Center egyértelmű szabályozási utat szorgalmaz, hogy az amerikaiak hozzáférjenek a decentralizált piacokhoz, és hogy az ezeket építő vállalkozók az Egyesült Államokban tehessék ezt.",
+      "pill": "Hyperliquid Policy Center"
+    },
+    "builders": {
+      "titleLine1": "Builderek és",
+      "titleLine2": "nyílt forráskódú közösség",
+      "p1": "A Hyperliquid legfontosabb pénzügyi primitíveinek és alkalmazásainak nagy részét független csapatok építik. A közösség tagjai emellett hozzájárultak a HyperEVM sok appfejlesztő által használt nyílt forráskódú archive node implementációjához, piacértékelési módszertanhoz és több nyelvű SDK-khoz.",
+      "ossLabel": "Nyílt forráskódú hozzájárulások"
+    },
+    "techKicker": "Tech",
+    "techHero": "A Hyperliquid a pénzügyekre tervezett layer one blokklánc. A hálózat másodpercenként 200 000 tranzakciót támogat.",
+    "readDocs": "Dokumentáció",
+    "architecture": "Architektúra",
+    "layers": {
+      "hyperbft": {
+        "title": "HyperBFT",
+        "body": "A Hyperliquid blokklánc-állapota két komponensből áll, HyperCore és HyperEVM; mindkettőt ugyanaz a konszenzusmechanizmus, a HyperBFT biztosítja."
+      },
+      "hypercore": {
+        "title": "HyperCore",
+        "body": "Nagy teljesítményt igénylő, natívan épített pénzügyi primitívek, például teljesen onchain perpetual és spot order bookok, predikciós piacok és staking."
+      },
+      "hyperevm": {
+        "title": "HyperEVM",
+        "body": "Általános célú programozható réteg, amellyel a felhasználók és builderek közvetlenül érhetik el a HyperCore likviditását, és smart contractokkal építhetnek appokat."
+      }
+    },
+    "techSecurityLead": "27 független validátor biztosítja a hálózatot tranzakciók végrehajtásával és a HyperBFT konszenzusban való részvétellel. Az aktív validátorkészletet a teljes HYPE stake határozza meg. A felhasználók a letét átadása nélkül delegálhatnak HYPE-ot a validátoroknak.",
+    "learnMore": "Tudjon meg többet",
+    "explorers": "Explorerek",
+    "tokenTitle": "A HYPE a Hyperliquid blokklánc natív tokenje.",
+    "tokenItems": [
+      {
+        "label": "Staking",
+        "body": "A felhasználók a hálózatot védő validátoroknak delegálnak HYPE-ot"
+      },
+      {
+        "label": "Kereskedési kedvezmények",
+        "body": "A felhasználók HYPE stakinggel díjkedvezményt kapnak a HyperCore-on"
+      },
+      {
+        "label": "Eszközdeploy",
+        "body": "A quote asset kibocsátók és a HIP-3 deployerek HYPE-ot stake-elnek piacok deployolásához a HyperCore-on"
+      },
+      {
+        "label": "Gas",
+        "body": "A felhasználók HYPE-ot fizetnek a HyperEVM tranzakciókért, a HIP-1 és HIP-3 deployerek pedig HYPE-ot a permissionless piacdeployért a HyperCore-on"
+      },
+      {
+        "label": "Kormányzás",
+        "body": "A validátorok a felhasználók által delegált stake szerint súlyozva szavaznak a protokoll döntéseiről"
+      }
+    ],
+    "appsKicker": "Appok",
+    "appsTitle": "Fedezze fel a kripto-, árucikk-, index- és FX-piacokat. Vegyen fel hitelt, adjon kölcsön, termeljen hozamot és bridge-eljen. Építsen közvetlen HyperCore-likviditással. Mindez egy ökoszisztémában.",
+    "categoriesAria": "Kategóriák",
+    "categories": {
+      "All": "Összes",
+      "Exchanges": "Tőzsdék",
+      "Mobile apps": "Mobil appok",
+      "Borrow and Lend": "Kölcsönzés",
+      "Earn": "Hozam",
+      "NFTs": "NFT-k",
+      "Bridges": "Bridges",
+      "Builder tools": "Builder eszközök"
+    },
+    "news": {
+      "kicker": "Hírek",
+      "title": "Jelentések a hálózatról.",
+      "press": "Friss sajtó",
+      "articles": "Cikkek",
+      "loadMore": "Több betöltése",
+      "back": "Hírek",
+      "onThisPage": "Ezen az oldalon",
+      "noHeadings": "Nincs cím az oldalon",
+      "notFound": "Cikk nem található"
+    },
+    "notFound": {
+      "title": "Az oldal nem található",
+      "body": "A keresett oldal nem létezik vagy áthelyezték.",
+      "backHome": "Vissza a kezdőlapra"
+    }
+  },
+  "sk": {
+    "meta": {
+      "homeTitle": "Hyperliquid – Infraštruktúra pre všetky financie",
+      "aboutTitle": "O nás | Hyperliquid",
+      "techTitle": "Tech | Hyperliquid",
+      "appsTitle": "Aplikácie | Hyperliquid",
+      "newsTitle": "Správy | Hyperliquid",
+      "docsTitle": "Docs | Hyperliquid",
+      "notFoundTitle": "Stránka sa nenašla | Hyperliquid"
+    },
+    "common": {
+      "customerService": "Zákaznícky servis",
+      "back": "Späť",
+      "tradeNow": "Obchodovať teraz"
+    },
+    "nav": {
+      "home": "Domov",
+      "tech": "Tech",
+      "about": "O nás",
+      "apps": "Aplikácie",
+      "news": "Správy",
+      "build": "Build",
+      "trade": "Trade",
+      "language": "Vybrať jazyk",
+      "toggleMenu": "Otvoriť/zatvoriť menu"
+    },
+    "footer": {
+      "learn": "Zistiť viac"
+    },
+    "hero": {
+      "title": "Infraštruktúra pre všetky financie",
+      "lede": "Trhy s kryptom, komoditami, indexmi a FX. Dostupné 24/7 onchain, bez sprostredkovateľov.",
+      "partners": "Partneri"
+    },
+    "metrics": {
+      "volume24h": "24h objem",
+      "openInterest": "Open interest",
+      "users": "POUŽÍVATELIA",
+      "tps": "TPS / MAX TPS"
+    },
+    "promo": {
+      "eyebrow": "MAJTE SVOJE FINANCIE POD KONTROLOU",
+      "title": "BTC, S&P 500, ropa, FX a ďalšie aktíva - dostupné <br>24/7."
+    },
+    "ticker": {
+      "aria": "Top perpetual trhy podľa 24h objemu",
+      "tradeAt": "Obchodujte {name} za ${price}"
+    },
+    "homeApps": {
+      "label": "ĎALŠIE APLIKÁCIE",
+      "allApps": "Všetky aplikácie",
+      "viewAll": "Zobraziť všetky aplikácie"
+    },
+    "builder": {
+      "eyebrow": "Builder codes",
+      "title": "Integrujte Hyperliquid",
+      "body": "Builder codes umožňujú builderom napojiť sa na likviditu Hyperliquid a účtovať poplatky za každý order bez vlastného backendu. Podobne ako AWS pre cloud: builderi vlastnia svojich používateľov, Hyperliquid poskytuje likviditu a vykonávanie.",
+      "cta": "Začať stavať",
+      "particlesAlt": "Builder codes častice"
+    },
+    "principlesLogoAlt": "Hyperliquid particle logo",
+    "principles": [
+      "Víziou Hyperliquid je umiestniť všetky financie do jedného otvoreného, transparentného a dôveryhodne neutrálneho systému.",
+      "Tradičný finančný systém bol postavený okolo sprostredkovateľov, ktorí držia úschovu, kontrolujú prístup a berú hodnotu vytvorenú používateľmi. Rovnako ako internet zrevolucionizoval globálnu komunikáciu, Hyperliquid je infraštruktúra, ktorá demokratizuje a poháňa globálne financie.",
+      "Hyperliquid bolo postavené bez súkromných investorov, bez platených market makerov a bez insiderov. Základné piliere siete stavajú tímy, ktoré sa dostanú na vrchol férovou konkurenciou. Príjmy protokolu sa vracia do siete cez Assistance Fund.",
+      "Svetová finančná sieť by mala patriť tým, ktorí ju stavajú a používajú."
+    ],
+    "securityKicker": "Bezpečnosť",
+    "planetAlt": "Hyperliquid planet particles",
+    "securityTitle": "Hyperliquid zabezpečuje {BFT}, mechanizmus konsenzu delegated proof-of-stake optimalizovaný špeciálne na latenciu a priepustnosť.",
+    "securityP1": "HyperBFT podporuje ~200 000 transakcií za sekundu s časom bloku 0,07 sekundy.",
+    "securityP2": "Držitelia tokenov delegujú HYPE validátorom a aktívna sada 27 validátorov sa vyberá podľa stake. Na potvrdenie každého bloku je potrebný kvórum viac ako 2/3 celkového stake. 7-dňový unstaking rad odrádza rozsiahle útoky na konsenzus.",
+    "securityP3": "Celý execution state vrátane HyperCore a HyperEVM zabezpečuje HyperBFT. Každý order, cancel, trade a likvidácia prebieha onchain, transparentne, s finalitou jedného bloku. Hyperliquid je navyše non-custodial: na rozdiel od centralizovaných búrz neuchováva prostriedky používateľov. Kto preferuje kvalifikovaného custodian, môže si vybrať Anchorage, BitGo, FalconX, Fireblocks a Komainu.",
+    "homeNews": {
+      "kicker": "Správy",
+      "readAll": "Čítať všetko"
+    },
+    "faqKicker": "FAQ",
+    "faq": [
+      {
+        "q": "Čo je Hyperliquid?",
+        "a": [
+          "Hyperliquid je blockchain layer one (L1) známy perpetual futures a spot tradingom. Okrem vlajkovej DEX ekosystém podporuje požičiavanie, real world assets (RWA) a plnohodnotný Ethereum Virtual Machine (EVM), a je poprednou silou v decentralizovaných financiách (DeFi).",
+          "Rovnako ako elektronické obchodovanie výrazne zlepšilo trhy v 2000-tych rokoch, Hyperliquid ponúka masívny technický upgrade existujúceho finančného systému cez transparentný, efektívny a odolný blockchain."
+        ]
+      },
+      {
+        "q": "Na čo sa Hyperliquid používa?",
+        "a": [
+          "Hyperliquid je známy perpetual futures a spot tradingom krypta, akcií, komodít, FX a ďalších. Používatelia môžu aj požičiavať, vydávať a posielať aktíva. Plný EVM umožňuje vývojárom stavať appky na tom istom chaini pomocou smart kontraktov."
+        ]
+      },
+      {
+        "q": "Čo robí Hyperliquid jedinečným?",
+        "a": [
+          "Stav blockchainu Hyperliquid tvoria dva komponenty, HyperCore a HyperEVM. Oba zabezpečuje ten istý konsenzus HyperBFT. Algoritmus aj blockchain sú od základu optimalizované na požiadavky L1. Každý order, cancel, trade a likvidácia prebieha transparentne a je overiteľný onchain. Sieť momentálne podporuje 200 000 orderov za sekundu."
+        ]
+      },
+      {
+        "q": "Čo je token HYPE?",
+        "a": [
+          "HYPE je natívny token blockchainu Hyperliquid s maximálnou zásobou 1 miliardy. Používa sa na staking, governance, gas, zľavy z obchodných poplatkov a poplatky za deploy aktív.",
+          "99 % príjmov protokolu ide do Assistance Fund, ktorý plne automaticky nakupuje HYPE ako súčasť vykonávania blockchainu. HYPE v Assistance Fund sa spáli a natrvalo odstráni zo zásoby."
+        ]
+      }
+    ],
+    "aboutKicker": "O nás",
+    "aboutTitle": "Globálna komunita za Hyperliquid.",
+    "aboutHeroAlt": "Umelecké dielo Hyperliquid pred veľkými oknami a zeleňou",
+    "localTitle": "Lokálne komunity",
+    "localP1": "Komunita Hyperliquid organizuje podujatia po celom svete, predovšetkým pod vedením {HC} a {HL}. Lokálne meetup-y, konferencie a stretnutia vývojárov sa konali v 20+ krajinách.",
+    "marks": {
+      "community": "Komunita",
+      "labs": "Hyperliquid Labs",
+      "foundation": "Hyper Foundation",
+      "policy": "Hyperliquid Policy Center",
+      "builders": "Builderi"
+    },
+    "labs": {
+      "title": "Hyperliquid Labs",
+      "p1": "Hyperliquid Labs vedie core vývoj blockchainu Hyperliquid.",
+      "p2": "Založili ho harvardskí spolužiaci Jeff Yan a iliensinc; Hyperliquid Labs je úplne samofinancované a neprijalo žiadny externý kapitál. Táto nezávislosť umožňuje sústrediť sa na technickú a produktovú excelentnosť.",
+      "newsLabel": "Najnovšie správy",
+      "newsTitle": "Beyond the Sky – Rozhovor s Jeffrey Yanom"
+    },
+    "foundation": {
+      "title": "Hyper Foundation",
+      "p1": "Hyper Foundation podporuje dlhodobý rast a decentralizáciu ekosystému a blockchainu Hyperliquid. Prevádzkuje bug bounty na bezpečnosť siete, program delegovania stakingu pre rozmanitú sadu validátorov a granty ekosystému.",
+      "pill": "Hyper Foundation"
+    },
+    "policy": {
+      "title": "Hyperliquid Policy Center",
+      "p1": "Hyperliquid Policy Center obhajuje jasnú regulačnú cestu, aby Američania mohli pristupovať k decentralizovaným trhom a aby podnikatelia, ktorí ich budujú, mohli pôsobiť v Spojených štátoch.",
+      "pill": "Hyperliquid Policy Center"
+    },
+    "builders": {
+      "titleLine1": "Builderi a",
+      "titleLine2": "open-source komunita",
+      "p1": "Mnohé z najdôležitejších finančných primitív a aplikácií na Hyperliquid stavajú nezávislé tímy. Členovia komunity tiež prispeli open-source implementáciou archive node pre HyperEVM, ktorú používajú mnohí vývojári appiek, open-source metodikou hodnotenia trhov a SDK v rôznych jazykoch.",
+      "ossLabel": "Open-source príspevky"
+    },
+    "techKicker": "Tech",
+    "techHero": "Hyperliquid je blockchain layer one postavený pre financie. Sieť podporuje 200 000 transakcií za sekundu.",
+    "readDocs": "Čítať dokumentáciu",
+    "architecture": "Architektúra",
+    "layers": {
+      "hyperbft": {
+        "title": "HyperBFT",
+        "body": "Stav blockchainu Hyperliquid tvoria dva komponenty, HyperCore a HyperEVM; oba zabezpečuje ten istý konsenzus HyperBFT."
+      },
+      "hypercore": {
+        "title": "HyperCore",
+        "body": "Finančné primitívá vyžadujúce vysoký výkon a postavené natívne, napríklad plne onchain perpetual a spot order booky, prediction markets a staking."
+      },
+      "hyperevm": {
+        "title": "HyperEVM",
+        "body": "Všeobecne programovateľná vrstva, ktorá umožňuje používateľom a builderom priamo pristupovať k likvidite HyperCore a stavať appky pomocou smart kontraktov."
+      }
+    },
+    "techSecurityLead": "27 nezávislých validátorov zabezpečuje sieť vykonávaním transakcií a účasťou na konsenze HyperBFT. Aktívna sada validátorov je určená celkovým stake HYPE. Používatelia delegujú HYPE validátorom bez prenosu úschovy.",
+    "learnMore": "Zistiť viac",
+    "explorers": "Explorery",
+    "tokenTitle": "HYPE je natívny token blockchainu Hyperliquid.",
+    "tokenItems": [
+      {
+        "label": "Staking",
+        "body": "Používatelia delegujú HYPE validátorom, ktorí zabezpečujú sieť"
+      },
+      {
+        "label": "Obchodné zľavy",
+        "body": "Používatelia získajú zľavy z poplatkov na HyperCore stakingom HYPE"
+      },
+      {
+        "label": "Deploy aktív",
+        "body": "Emitenti quote assetov a deployeri HIP-3 stakeujú HYPE na deploy trhov na HyperCore"
+      },
+      {
+        "label": "Gas",
+        "body": "Používatelia platia HYPE za transakcie na HyperEVM a deployeri HIP-1 a HIP-3 platia HYPE za permissionless deploy trhov na HyperCore"
+      },
+      {
+        "label": "Governance",
+        "body": "Validátori hlasujú o rozhodnutiach protokolu vážených stakeom delegovaným používateľmi"
+      }
+    ],
+    "appsKicker": "Aplikácie",
+    "appsTitle": "Preskúmajte trhy s kryptom, komoditami, indexmi, FX a ďalšími. Požičiavajte, zarábajte výnos a bridgeujte. Stavajte s priamym prístupom k likvidite HyperCore. Všetko v jednom ekosystéme.",
+    "categoriesAria": "Kategórie",
+    "categories": {
+      "All": "Všetko",
+      "Exchanges": "Burzy",
+      "Mobile apps": "Mobilné appky",
+      "Borrow and Lend": "Požičiavanie",
+      "Earn": "Výnos",
+      "NFTs": "NFT",
+      "Bridges": "Bridges",
+      "Builder tools": "Builder nástroje"
+    },
+    "news": {
+      "kicker": "Správy",
+      "title": "Správy zo siete.",
+      "press": "Nedávna tlač",
+      "articles": "Články",
+      "loadMore": "Načítať viac",
+      "back": "Správy",
+      "onThisPage": "Na tejto stránke",
+      "noHeadings": "Na stránke nie sú nadpisy",
+      "notFound": "Článok sa nenašiel"
+    },
+    "notFound": {
+      "title": "Stránka sa nenašla",
+      "body": "Stránka, ktorú hľadáte, neexistuje alebo bola presunutá.",
+      "backHome": "Späť na domov"
+    }
+  },
+  "sv": {
+    "meta": {
+      "homeTitle": "Hyperliquid – Infrastruktur för all finans",
+      "aboutTitle": "Om | Hyperliquid",
+      "techTitle": "Tech | Hyperliquid",
+      "appsTitle": "Appar | Hyperliquid",
+      "newsTitle": "Nyheter | Hyperliquid",
+      "docsTitle": "Docs | Hyperliquid",
+      "notFoundTitle": "Sidan hittades inte | Hyperliquid"
+    },
+    "common": {
+      "customerService": "Kundtjänst",
+      "back": "Tillbaka",
+      "tradeNow": "Handla nu"
+    },
+    "nav": {
+      "home": "Hem",
+      "tech": "Tech",
+      "about": "Om",
+      "apps": "Appar",
+      "news": "Nyheter",
+      "build": "Build",
+      "trade": "Trade",
+      "language": "Välj språk",
+      "toggleMenu": "Öppna/stäng meny"
+    },
+    "footer": {
+      "learn": "Lär dig mer"
+    },
+    "hero": {
+      "title": "Infrastruktur för all finans",
+      "lede": "Krypto-, råvaru-, index- och FX-marknader. Tillgängliga 24/7 onchain, utan mellanhänder.",
+      "partners": "Partners"
+    },
+    "metrics": {
+      "volume24h": "24h volym",
+      "openInterest": "Open interest",
+      "users": "ANVÄNDARE",
+      "tps": "TPS / MAX TPS"
+    },
+    "promo": {
+      "eyebrow": "BEHÅLL KONTROLLEN ÖVER DINA EGNA FINANSER",
+      "title": "BTC, S&P 500, olja, FX och andra tillgångar - tillgängliga <br>24/7."
+    },
+    "ticker": {
+      "aria": "Topp perpetual-marknader efter 24-timmarsvolym",
+      "tradeAt": "Handla {name} till ${price}"
+    },
+    "homeApps": {
+      "label": "ANDRA APPAR",
+      "allApps": "Alla appar",
+      "viewAll": "Visa alla appar"
+    },
+    "builder": {
+      "eyebrow": "Builder codes",
+      "title": "Integrera Hyperliquid",
+      "body": "Med Builder codes kan builders använda Hyperliquids likviditet och ta ut avgifter per order utan att bygga egen backend. Liksom AWS för molnet: builders äger sina användare, medan Hyperliquid levererar likviditet och exekvering.",
+      "cta": "Börja bygga",
+      "particlesAlt": "Builder codes-partiklar"
+    },
+    "principlesLogoAlt": "Hyperliquid partikellogo",
+    "principles": [
+      "Hyperliquids vision är att samla all finans i ett öppet, transparent och trovärdigt neutralt system.",
+      "Det traditionella finansiella systemet byggdes kring mellanhänder som håller custody, styr tillgång och tar värdet som användare skapar. Precis som internet revolutionerade global kommunikation är Hyperliquid infrastrukturen som demokratiserar och driver global finans.",
+      "Hyperliquid byggdes utan privata investerare, utan betalda market makers och utan insiders. Nätverkets kärnpelare byggs av team som når toppen i rättvis konkurrens. Protokollintäkter flödar tillbaka till nätverket via Assistance Fund.",
+      "Världens finansiella nätverk bör ägas av dem som bygger och använder det."
+    ],
+    "securityKicker": "Säkerhet",
+    "planetAlt": "Hyperliquid planetpartiklar",
+    "securityTitle": "Hyperliquid säkras av {BFT}, en delegated proof-of-stake-konsensusmekanism som är särskilt optimerad för latens och genomströmning.",
+    "securityP1": "HyperBFT stöder ~200 000 transaktioner per sekund med en blocktid på 0,07 sekunder.",
+    "securityP2": "Tokeninnehavare delegerar HYPE till validatorer, och en aktiv uppsättning på 27 validatorer väljs utifrån stake. Ett kvorum på mer än 2/3 av total stake krävs för att bekräfta varje block. En 7-dagars unstaking-kö avskräcker storskaliga konsensusattacker.",
+    "securityP3": "Hela exekveringsstatusen, inklusive HyperCore och HyperEVM, säkras av HyperBFT. Varje order, cancel, trade och likvidation sker onchain, transparent, med one-block-finalitet. Dessutom är Hyperliquid non-custodial: till skillnad från centraliserade börser tar det inte custody över användarmedel. Den som föredrar en kvalificerad custodian kan välja bland Anchorage, BitGo, FalconX, Fireblocks och Komainu.",
+    "homeNews": {
+      "kicker": "Nyheter",
+      "readAll": "Läs alla"
+    },
+    "faqKicker": "FAQ",
+    "faq": [
+      {
+        "q": "Vad är Hyperliquid?",
+        "a": [
+          "Hyperliquid är en layer one-(L1)-blockchain känd för perpetual futures och spot trading. Utöver flaggskepps-DEX:en stödjer ekosystemet lån, real world assets (RWA) och en fullständig Ethereum Virtual Machine (EVM), och är en ledande kraft inom decentraliserad finans (DeFi).",
+          "Precis som elektronisk handel kraftigt förbättrade marknaderna på 2000-talet erbjuder Hyperliquid en massiv teknisk uppgradering av det befintliga finansiella systemet via en transparent, effektiv och resilient blockchain."
+        ]
+      },
+      {
+        "q": "Vad används Hyperliquid till?",
+        "a": [
+          "Hyperliquid är känt för perpetual futures och spot trading av krypto, aktier, råvaror, FX med mera. Användare kan också låna, låna ut, emittera och skicka tillgångar. En fullständig EVM gör det möjligt för utvecklare att bygga appar på samma kedja med smart contracts."
+        ]
+      },
+      {
+        "q": "Vad gör Hyperliquid unikt?",
+        "a": [
+          "Hyperliquids blockchain-status består av två komponenter, HyperCore och HyperEVM. Båda säkras av samma konsensusmekanism, HyperBFT. Algoritmen och kedjan är optimerade från grunden för L1:s krav. Varje order, cancel, trade och likvidation sker transparent och är verifierbar onchain. Nätverket stöder för närvarande 200 000 ordrar per sekund."
+        ]
+      },
+      {
+        "q": "Vad är HYPE-tokenen?",
+        "a": [
+          "HYPE är den native tokenen för Hyperliquid-blockkedjan, med ett maxutbud på 1 miljard. Den används för staking, governance, gas, handelsavgiftsrabatter och avgifter för asset deployment.",
+          "99 % av protokollintäkterna går till Assistance Fund, som köper HYPE helt automatiskt som en del av blockchain-exekveringen. HYPE i Assistance Fund bränns och tas permanent bort från utbudet."
+        ]
+      }
+    ],
+    "aboutKicker": "Om",
+    "aboutTitle": "Den globala communityn bakom Hyperliquid.",
+    "aboutHeroAlt": "Hyperliquid-konstverk framför stora fönster och grönska",
+    "localTitle": "Lokala communities",
+    "localP1": "Hyperliquids grassroots-community organiserar evenemang över hela världen, främst ledd av {HC} och {HL}. Lokala meetups, konferenser och utvecklarträffar har ägt rum i 20+ länder.",
+    "marks": {
+      "community": "Community",
+      "labs": "Hyperliquid Labs",
+      "foundation": "Hyper Foundation",
+      "policy": "Hyperliquid Policy Center",
+      "builders": "Builders"
+    },
+    "labs": {
+      "title": "Hyperliquid Labs",
+      "p1": "Hyperliquid Labs leder kärnutvecklingen av Hyperliquid-blockkedjan.",
+      "p2": "Grundat av Harvard-klasskamraterna Jeff Yan och iliensinc är Hyperliquid Labs helt självfinansierat och har inte tagit in externt kapital. Det oberoendet låter teamet fokusera på teknisk och produktmässig excellens.",
+      "newsLabel": "Senaste nyheterna",
+      "newsTitle": "Beyond the Sky – Intervju med Jeffrey Yan"
+    },
+    "foundation": {
+      "title": "Hyper Foundation",
+      "p1": "Hyper Foundation stödjer långsiktig tillväxt och decentralisering av Hyperliquids ekosystem och blockchain. Det driver ett bug bounty-program för nätverkssäkerhet, ett staking-delegationsprogram för en diversifierad validatorset och ekosystemgrant.",
+      "pill": "Hyper Foundation"
+    },
+    "policy": {
+      "title": "Hyperliquid Policy Center",
+      "p1": "Hyperliquid Policy Center förespråkar en tydlig regleringsväg så att amerikaner kan få tillgång till decentraliserade marknader och så att entreprenörer som bygger dem kan göra det i USA.",
+      "pill": "Hyperliquid Policy Center"
+    },
+    "builders": {
+      "titleLine1": "Builders och",
+      "titleLine2": "öppen källkodscommunity",
+      "p1": "Många av de viktigaste finansiella primitiverna och applikationerna på Hyperliquid byggs av oberoende team. Communitymedlemmar har också bidragit med en open source-implementering av archive node för HyperEVM som används av många apputvecklare, open source-metodik för marknadsbedömning och SDK:er på olika språk.",
+      "ossLabel": "Bidrag med öppen källkod"
+    },
+    "techKicker": "Tech",
+    "techHero": "Hyperliquid är en layer one-blockchain byggd för finans. Nätverket stöder 200 000 transaktioner per sekund.",
+    "readDocs": "Läs dokumentationen",
+    "architecture": "Arkitektur",
+    "layers": {
+      "hyperbft": {
+        "title": "HyperBFT",
+        "body": "Hyperliquids blockchain-status består av två komponenter, HyperCore och HyperEVM; båda säkras av samma konsensusmekanism HyperBFT."
+      },
+      "hypercore": {
+        "title": "HyperCore",
+        "body": "Finansiella primitiver som kräver hög prestanda och byggs nativt, till exempel helt onchain perpetual- och spot-orderböcker, prediction markets och staking."
+      },
+      "hyperevm": {
+        "title": "HyperEVM",
+        "body": "Ett generellt programmerbart lager som gör det möjligt för användare och builders att få direkt tillgång till HyperCores likviditet och bygga appar med smart contracts."
+      }
+    },
+    "techSecurityLead": "27 oberoende validatorer säkrar nätverket genom att exekvera transaktioner och delta i HyperBFT-konsensus. Den aktiva validatorseten bestäms av total HYPE-stake. Användare delegerar HYPE till validatorer utan att överföra custody.",
+    "learnMore": "Läs mer",
+    "explorers": "Explorers",
+    "tokenTitle": "HYPE är den native tokenen för Hyperliquid-blockkedjan.",
+    "tokenItems": [
+      {
+        "label": "Staking",
+        "body": "Användare delegerar HYPE till validatorer som säkrar nätverket"
+      },
+      {
+        "label": "Handelsrabatter",
+        "body": "Användare får avgiftsrabatter på HyperCore genom att staka HYPE"
+      },
+      {
+        "label": "Asset deployment",
+        "body": "Emittenter av quote assets och HIP-3-deployers stakar HYPE för att deploya marknader på HyperCore"
+      },
+      {
+        "label": "Gas",
+        "body": "Användare betalar HYPE för transaktioner på HyperEVM, och HIP-1- och HIP-3-deployers betalar HYPE för permissionless market deployment på HyperCore"
+      },
+      {
+        "label": "Governance",
+        "body": "Validatorer röstar om protokollbeslut, viktat efter användardelegerad stake"
+      }
+    ],
+    "appsKicker": "Appar",
+    "appsTitle": "Utforska marknader för krypto, råvaror, index, FX med mera. Låna, låna ut, tjäna avkastning och bridgea. Bygg med direkt tillgång till HyperCores likviditet. Allt i ett ekosystem.",
+    "categoriesAria": "Kategorier",
+    "categories": {
+      "All": "Alla",
+      "Exchanges": "Börser",
+      "Mobile apps": "Mobilappar",
+      "Borrow and Lend": "Låna",
+      "Earn": "Avkastning",
+      "NFTs": "NFT:er",
+      "Bridges": "Bridges",
+      "Builder tools": "Builder-verktyg"
+    },
+    "news": {
+      "kicker": "Nyheter",
+      "title": "Depescher från nätverket.",
+      "press": "Senaste press",
+      "articles": "Artiklar",
+      "loadMore": "Ladda mer",
+      "back": "Nyheter",
+      "onThisPage": "På den här sidan",
+      "noHeadings": "Inga rubriker på sidan",
+      "notFound": "Artikeln hittades inte"
+    },
+    "notFound": {
+      "title": "Sidan hittades inte",
+      "body": "Sidan du letar efter finns inte eller har flyttats.",
+      "backHome": "Tillbaka till startsidan"
+    }
+  }
+}

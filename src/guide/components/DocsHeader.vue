@@ -1,11 +1,11 @@
 <script setup>
 import { LANGUAGES } from '../config.js'
 import { guidePath } from '../navigation.js'
-import { useDocsI18n } from '../i18n.js'
+import { useGuideI18n } from '../useGuideI18n.js'
 
 defineProps({ activeTab: String, menuOpen: Boolean })
 const emit = defineEmits(['toggle-menu', 'search', 'language'])
-const { t, locale } = useDocsI18n()
+const { t, locale } = useGuideI18n()
 const tabs = [
   { id: 'intro', page: 'about' },
   { id: 'guide', page: 'getting-started' },

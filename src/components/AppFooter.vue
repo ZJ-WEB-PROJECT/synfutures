@@ -43,11 +43,11 @@
         </RouterLink>
         <div class="groups">
           <div>
-            <p>Learn</p>
-            <RouterLink to="/tech">Tech</RouterLink>
-            <RouterLink to="/about-us">About</RouterLink>
-            <RouterLink to="/apps">Apps</RouterLink>
-            <RouterLink to="/news">News</RouterLink>
+            <p>{{ $t('footer.learn') }}</p>
+            <RouterLink to="/tech">{{ $t('nav.tech') }}</RouterLink>
+            <RouterLink to="/about-us">{{ $t('nav.about') }}</RouterLink>
+            <RouterLink to="/apps">{{ $t('nav.apps') }}</RouterLink>
+            <RouterLink to="/news">{{ $t('nav.news') }}</RouterLink>
           </div>
           <!-- <div>
             <p>Socials</p>

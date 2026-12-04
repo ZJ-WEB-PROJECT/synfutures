@@ -1,7 +1,7 @@
 <template>
   <section id="how-it-works" class="how">
     <div class="column">
-      <img class="mark" :src="srcFor('KMNiL2IHjZu9oNuqVMiMlPsQ4.gif')" alt="Hyperliquid particle logo" />
+      <img class="mark" :src="srcFor('KMNiL2IHjZu9oNuqVMiMlPsQ4.gif')" :alt="$t('home.principles.logoAlt')" />
       <ol>
         <li v-for="(item, index) in principles" :key="item.n" :ref="(el) => setRow(el, index)"
           :class="{ active: index <= active }">
@@ -14,7 +14,8 @@
 </template>
 
 <script setup>
-import { onBeforeUnmount, onMounted, ref } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
+import { useLocaleList } from '@/i18n'
 
 const images = import.meta.glob('../../assets/images/*.{png,webp,svg,gif,jpg,jpeg}', { eager: true, import: 'default' })
 
@@ -23,24 +24,13 @@ function srcFor(file) {
   return hit?.[1]
 }
 
-const principles = [
-  {
-    n: '01',
-    text: 'Hyperliquid’s vision is to house all of finance on one open, transparent, credibly neutral system.',
-  },
-  {
-    n: '02',
-    text: 'The legacy financial system was built around intermediaries that hold custody, gatekeep access, and extract the value users create. Just as the internet revolutionized global communication, Hyperliquid is the infrastructure that will democratize and power global finance.',
-  },
-  {
-    n: '03',
-    text: 'Hyperliquid was built with no private investors, no paid market makers, and no insiders. Core pillars of the network are built by teams who rise to the top in fair competition. Protocol revenue flows back to the network through the Assistance Fund.',
-  },
-  {
-    n: '04',
-    text: 'The world’s financial network should be owned by those who build and use it.',
-  },
-]
+const principleTexts = useLocaleList('home.principles.items')
+const principles = computed(() =>
+  principleTexts.value.map((text, index) => ({
+    n: String(index + 1).padStart(2, '0'),
+    text,
+  })),
+)
 
 const active = ref(-1)
 const rows = []

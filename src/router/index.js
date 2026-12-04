@@ -1,15 +1,11 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '@/views/HomeView.vue'
 import i18n from '@/i18n'
-import { DEFAULT_LOCALE, LOCALE_STORAGE_KEY } from '@/guide/config.js'
+import { DEFAULT_LOCALE, readStoredLocale } from '@/i18n'
 import { guidePath, isLocale } from '@/guide/navigation.js'
 
 function savedGuideLocale() {
-  try {
-    const saved = localStorage.getItem(LOCALE_STORAGE_KEY)
-    if (isLocale(saved)) return saved
-  } catch { /* private storage */ }
-  return DEFAULT_LOCALE
+  return readStoredLocale(DEFAULT_LOCALE)
 }
 
 const router = createRouter({
@@ -97,7 +93,9 @@ const router = createRouter({
 })
 
 router.afterEach((to) => {
-  // document.title = i18n.global.t(to.meta.titleKey || 'meta.homeTitle')
+  if (to.meta.titleKey) {
+    document.title = i18n.global.t(to.meta.titleKey)
+  }
   document.documentElement.lang = i18n.global.locale.value
 })
 

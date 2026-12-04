@@ -2,11 +2,11 @@
 import { ref, computed, nextTick, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import { buildSearchIndex, searchDocuments, guidePath } from '../navigation.js'
-import { useDocsI18n } from '../i18n.js'
+import { useGuideI18n } from '../useGuideI18n.js'
 
 const props = defineProps({ pages: Array })
 const router = useRouter()
-const { t, locale } = useDocsI18n()
+const { t, locale } = useGuideI18n()
 const dialog = ref(null)
 const input = ref(null)
 const resultsContainer = ref(null)

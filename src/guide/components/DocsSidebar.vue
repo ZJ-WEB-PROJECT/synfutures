@@ -1,10 +1,10 @@
 <script setup>
 import { ref, nextTick, watch, onMounted, onBeforeUnmount } from 'vue'
 import { guidePath } from '../navigation.js'
-import { useDocsI18n } from '../i18n.js'
+import { useGuideI18n } from '../useGuideI18n.js'
 
 const props = defineProps({ groups: Array, currentId: String, currentGroup: String, menuOpen: Boolean })
-const { t, locale } = useDocsI18n()
+const { t, locale } = useGuideI18n()
 const openGroups = ref(new Set([props.currentGroup]))
 const sidebar = ref(null)
 const narrow = ref(false)

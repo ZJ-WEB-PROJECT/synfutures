@@ -1,10 +1,10 @@
 <script setup>
 import { computed, nextTick, onMounted, onBeforeUnmount, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { documents } from '@/guide/content/index.js'
-import { DEFAULT_LOCALE, LOCALE_STORAGE_KEY } from '@/guide/config.js'
+import { DEFAULT_LOCALE } from '@/guide/config.js'
 import { guidePath, isLocale, resolveLocale } from '@/guide/navigation.js'
-import { useDocsI18n } from '@/guide/i18n.js'
+import { useGuideI18n } from '@/guide/useGuideI18n.js'
+import { getGuideDocuments, readStoredLocale, writeStoredLocale } from '@/i18n'
 import DocsHeader from '@/guide/components/DocsHeader.vue'
 import DocsSidebar from '@/guide/components/DocsSidebar.vue'
 import DocArticle from '@/guide/components/DocArticle.vue'
@@ -14,7 +14,7 @@ import '@/guide/styles.css'
 
 const route = useRoute()
 const router = useRouter()
-const { t, locale } = useDocsI18n()
+const { t, locale } = useGuideI18n()
 const menuOpen = ref(false)
 const search = ref(null)
 const main = ref(null)
@@ -22,8 +22,8 @@ const shell = ref(null)
 const activeSection = ref(0)
 
 function readRoute() {
-  const language = resolveLocale(route.query.lang)
-  const pages = documents[language] || documents[DEFAULT_LOCALE]
+  const language = resolveLocale(route.query.lang, readStoredLocale(DEFAULT_LOCALE))
+  const pages = getGuideDocuments(language)
   let id = String(route.params.id || 'about')
   let section = /^\d+$/.test(route.params.section || '') ? Number(route.params.section) : null
   const found = pages.find((item) => item.id === id)
@@ -37,7 +37,7 @@ function readRoute() {
 }
 
 const current = computed(readRoute)
-const pages = computed(() => documents[current.value.locale])
+const pages = computed(() => getGuideDocuments(current.value.locale))
 const index = computed(() => Math.max(0, pages.value.findIndex((page) => page.id === current.value.id)))
 const page = computed(() => pages.value[index.value])
 const groups = computed(() => [...new Set(pages.value.map((item) => item.group))].map((id) => ({
@@ -98,7 +98,8 @@ watch(current, async (value) => {
     return
   }
   locale.value = value.locale
-  try { localStorage.setItem(LOCALE_STORAGE_KEY, value.locale) } catch { /* private storage */ }
+  writeStoredLocale(value.locale)
+  document.documentElement.lang = value.locale
   menuOpen.value = false
   document.title = `${page.value.title} | ${t('brand')}`
   await nextTick()
