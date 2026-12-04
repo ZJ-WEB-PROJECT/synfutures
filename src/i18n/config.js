@@ -19,7 +19,7 @@ export const LANGUAGES = [
   { code: 'nl', label: 'Nederlands' },
 ]
 
-export const DEFAULT_LOCALE = 'zh-CN'
+export const DEFAULT_LOCALE = 'ja'
 export const FALLBACK_LOCALE = 'en'
 export const LOCALE_STORAGE_KEY = 'app:locale'
 
