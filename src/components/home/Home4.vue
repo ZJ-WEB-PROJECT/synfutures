@@ -85,13 +85,13 @@ function srcFor(file) {
 const { t } = useI18n()
 
 const articleMeta = [
-  {
-    id: 'cxmt',
-    source: 'Bloomberg',
-    date: 'Jul 15, 2026',
-    datetime: '2026-07-15',
-    href: 'https://www.bloomberg.com/news/articles/2026-07-15/crypto-market-offers-pre-ipo-bets-on-chinese-chipmaker-cxmt',
-  },
+  // {
+  //   id: 'cxmt',
+  //   source: 'Bloomberg',
+  //   date: 'Jul 15, 2026',
+  //   datetime: '2026-07-15',
+  //   href: 'https://www.bloomberg.com/news/articles/2026-07-15/crypto-market-offers-pre-ipo-bets-on-chinese-chipmaker-cxmt',
+  // },
   {
     id: 'wsjConvenience',
     source: 'Wall Street Journal',
