@@ -161,7 +161,7 @@
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRoute } from 'vue-router'
-import { SITE_LANGUAGES, isSiteLocale, writeStoredLocale } from '@/i18n'
+import { SITE_LANGUAGES, applySiteLocale } from '@/i18n'
 import { guidePath } from '@/guide/navigation.js'
 import { getTradeLinkAttrs } from '@/utils/tradeUrl'
 
@@ -185,10 +185,7 @@ const currentLanguageLabel = computed(
 )
 
 function changeLanguage(code) {
-  if (!isSiteLocale(code)) return
-  locale.value = code
-  writeStoredLocale(code)
-  document.documentElement.lang = code
+  if (!applySiteLocale(code)) return
   if (route.meta.titleKey) {
     document.title = t(route.meta.titleKey)
   }

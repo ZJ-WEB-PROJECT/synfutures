@@ -1,11 +1,13 @@
-import { LANGUAGES, DEFAULT_LOCALE } from './config.js'
+import { LANGUAGES, DEFAULT_LOCALE, canonicalLocale } from './config.js'
 
 export function isLocale(value) {
-  return LANGUAGES.some((item) => item.code === value)
+  const code = canonicalLocale(value)
+  return LANGUAGES.some((item) => item.code === code)
 }
 
 export function resolveLocale(value, fallback = DEFAULT_LOCALE) {
-  return isLocale(value) ? value : fallback
+  const code = canonicalLocale(value)
+  return isLocale(code) ? code : fallback
 }
 
 export function guidePath(locale, id = 'about', section = null) {

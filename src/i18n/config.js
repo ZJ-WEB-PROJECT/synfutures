@@ -1,7 +1,7 @@
 /** Shared language list for the marketing site and /guide. */
 export const LANGUAGES = [
-  { code: 'zh-CN', label: '简体中文' },
-  { code: 'zh-TW', label: '繁體中文' },
+  { code: 'zh', label: '简体中文' },
+  { code: 'tw', label: '繁體中文' },
   { code: 'en', label: 'English' },
   { code: 'id', label: 'Bahasa Indonesia' },
   { code: 'ja', label: '日本語' },
@@ -13,11 +13,22 @@ export const LANGUAGES = [
   { code: 'fi', label: 'Suomi' },
   { code: 'hu', label: 'Magyar' },
   { code: 'sk', label: 'Slovenčina' },
-  { code: 'sv', label: 'Svenska' },
+  { code: 'se', label: 'Svenska' },
   { code: 'it', label: 'Italiano' },
   { code: 'tr', label: 'Türkçe' },
   { code: 'nl', label: 'Nederlands' },
 ]
+
+/** Old codes still accepted from stored locale and legacy links. */
+export const LOCALE_ALIASES = {
+  'zh-CN': 'zh',
+  'zh-TW': 'tw',
+  sv: 'se',
+}
+
+export function canonicalLocale(code) {
+  return LOCALE_ALIASES[code] || code
+}
 
 export const DEFAULT_LOCALE = 'ja'
 export const FALLBACK_LOCALE = 'en'

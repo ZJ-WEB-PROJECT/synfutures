@@ -1,8 +1,8 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '@/views/HomeView.vue'
 import i18n from '@/i18n'
-import { DEFAULT_LOCALE, readStoredLocale } from '@/i18n'
-import { guidePath, isLocale } from '@/guide/navigation.js'
+import { DEFAULT_LOCALE, applySiteLocale, readStoredLocale } from '@/i18n'
+import { guidePath, isLocale, resolveLocale } from '@/guide/navigation.js'
 
 function savedGuideLocale() {
   return readStoredLocale(DEFAULT_LOCALE)
@@ -60,7 +60,7 @@ const router = createRouter({
       redirect: () => guidePath(savedGuideLocale(), 'about'),
     },
     {
-      // Legacy: /guide/zh-CN/about/2 → /guide/about/2?lang=zh-CN
+      // Legacy: /guide/zh/about/2 → /guide/about/2?lang=zh
       path: '/guide/:locale/:id/:section',
       redirect: (to) => {
         if (isLocale(to.params.locale)) {
@@ -79,7 +79,7 @@ const router = createRouter({
       component: () => import('@/views/GuideView.vue'),
       beforeEnter(to) {
         if (!isLocale(to.params.id)) return true
-        // Legacy: /guide/zh-CN/about → /guide/about?lang=zh-CN
+        // Legacy: /guide/zh/about → /guide/about?lang=zh
         return guidePath(to.params.id, to.params.section || 'about')
       },
     },
@@ -90,6 +90,12 @@ const router = createRouter({
       meta: { titleKey: 'meta.notFoundTitle' },
     },
   ],
+})
+
+router.beforeEach((to) => {
+  if (to.query.lang) {
+    applySiteLocale(resolveLocale(to.query.lang, i18n.global.locale.value))
+  }
 })
 
 router.afterEach((to) => {

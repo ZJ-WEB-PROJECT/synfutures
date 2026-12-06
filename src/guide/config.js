@@ -4,4 +4,5 @@ export {
   FALLBACK_LOCALE,
   LANGUAGES,
   LOCALE_STORAGE_KEY,
+  canonicalLocale,
 } from '@/i18n/config.js'

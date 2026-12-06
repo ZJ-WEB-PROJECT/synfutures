@@ -1,10 +1,9 @@
 <script setup>
 import { computed, nextTick, onMounted, onBeforeUnmount, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { DEFAULT_LOCALE } from '@/guide/config.js'
-import { guidePath, isLocale, resolveLocale } from '@/guide/navigation.js'
+import { guidePath, isLocale } from '@/guide/navigation.js'
 import { useGuideI18n } from '@/guide/useGuideI18n.js'
-import { getGuideDocuments, readStoredLocale, writeStoredLocale } from '@/i18n'
+import { applySiteLocale, getGuideDocuments } from '@/i18n'
 import DocsHeader from '@/guide/components/DocsHeader.vue'
 import DocsSidebar from '@/guide/components/DocsSidebar.vue'
 import DocArticle from '@/guide/components/DocArticle.vue'
@@ -22,7 +21,7 @@ const shell = ref(null)
 const activeSection = ref(0)
 
 function readRoute() {
-  const language = resolveLocale(route.query.lang, readStoredLocale(DEFAULT_LOCALE))
+  const language = locale.value
   const pages = getGuideDocuments(language)
   let id = String(route.params.id || 'about')
   let section = /^\d+$/.test(route.params.section || '') ? Number(route.params.section) : null
@@ -97,9 +96,7 @@ watch(current, async (value) => {
     router.replace(canonical)
     return
   }
-  locale.value = value.locale
-  writeStoredLocale(value.locale)
-  document.documentElement.lang = value.locale
+  applySiteLocale(value.locale)
   menuOpen.value = false
   document.title = `${page.value.title} | ${t('brand')}`
   await nextTick()

@@ -6,10 +6,11 @@ import {
   LANGUAGES,
   LEGACY_LOCALE_KEYS,
   LOCALE_STORAGE_KEY,
+  canonicalLocale,
 } from './config.js'
 import en from './locales/en'
-import zhCN from './locales/zh-CN'
-import zhTW from './locales/zh-TW'
+import zh from './locales/zh'
+import tw from './locales/tw'
 import id from './locales/id'
 import ja from './locales/ja'
 import ko from './locales/ko'
@@ -20,7 +21,7 @@ import fr from './locales/fr'
 import fi from './locales/fi'
 import hu from './locales/hu'
 import sk from './locales/sk'
-import sv from './locales/sv'
+import se from './locales/se'
 import it from './locales/it'
 import tr from './locales/tr'
 import nl from './locales/nl'
@@ -38,8 +39,8 @@ export const SITE_LANGUAGES = LANGUAGES
 export const SITE_LOCALE_KEY = LOCALE_STORAGE_KEY
 
 const localeModules = {
-  'zh-CN': zhCN,
-  'zh-TW': zhTW,
+  zh,
+  tw,
   en,
   id,
   ja,
@@ -51,7 +52,7 @@ const localeModules = {
   fi,
   hu,
   sk,
-  sv,
+  se,
   it,
   tr,
   nl,
@@ -64,7 +65,7 @@ export function isSiteLocale(code) {
 export function readStoredLocale(fallback = DEFAULT_LOCALE) {
   try {
     for (const key of [LOCALE_STORAGE_KEY, ...LEGACY_LOCALE_KEYS]) {
-      const saved = localStorage.getItem(key)
+      const saved = canonicalLocale(localStorage.getItem(key))
       if (isSiteLocale(saved)) return saved
     }
   } catch { /* private storage */ }
@@ -89,6 +90,18 @@ const i18n = createI18n({
   warnHtmlMessage: false,
   messages,
 })
+
+/** Apply a locale to the shared i18n instance, storage, and document language. */
+export function applySiteLocale(code) {
+  const locale = canonicalLocale(code)
+  if (!isSiteLocale(locale)) return ''
+  i18n.global.locale.value = locale
+  writeStoredLocale(locale)
+  if (typeof document !== 'undefined') {
+    document.documentElement.lang = locale
+  }
+  return locale
+}
 
 /** Guide article pages for a locale (from the unified locale module). */
 export function getGuideDocuments(code = i18n.global.locale.value) {
