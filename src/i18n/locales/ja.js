@@ -15,12 +15,12 @@ export default {
   },
   "nav": {
     "home": "ホーム",
-    "tech": "Tech",
-    "about": "About",
-    "apps": "Apps",
-    "news": "News",
-    "build": "Build",
-    "trade": "Trade",
+    "tech": "技術",
+    "about": "概要",
+    "apps": "アプリ",
+    "news": "ニュース",
+    "build": "構築",
+    "trade": "取引",
     "language": "言語を選択",
     "toggleMenu": "メニューを開閉"
   },

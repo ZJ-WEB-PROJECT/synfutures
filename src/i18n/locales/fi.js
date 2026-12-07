@@ -15,12 +15,12 @@ export default {
   },
   "nav": {
     "home": "Koti",
-    "tech": "Tech",
+    "tech": "Tekniikka",
     "about": "Tietoa",
     "apps": "Sovellukset",
     "news": "Uutiset",
-    "build": "Build",
-    "trade": "Trade",
+    "build": "Rakenna",
+    "trade": "Kauppa",
     "language": "Valitse kieli",
     "toggleMenu": "Avaa/sulje valikko"
   },

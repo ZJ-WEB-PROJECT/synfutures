@@ -19,8 +19,8 @@ export default {
     "about": "Hakkında",
     "apps": "Uygulamalar",
     "news": "Haberler",
-    "build": "Build",
-    "trade": "Trade",
+    "build": "Geliştir",
+    "trade": "İşlem",
     "language": "Dil seçin",
     "toggleMenu": "Menüyü aç/kapat"
   },

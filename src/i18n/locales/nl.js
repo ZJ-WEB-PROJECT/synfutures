@@ -15,12 +15,12 @@ export default {
   },
   "nav": {
     "home": "Home",
-    "tech": "Tech",
+    "tech": "Technologie",
     "about": "Over",
-    "apps": "Apps",
+    "apps": "Applicaties",
     "news": "Nieuws",
-    "build": "Build",
-    "trade": "Trade",
+    "build": "Bouwen",
+    "trade": "Handelen",
     "language": "Taal selecteren",
     "toggleMenu": "Menu openen/sluiten"
   },
