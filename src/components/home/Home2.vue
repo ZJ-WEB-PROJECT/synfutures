@@ -56,7 +56,7 @@
       <p class="apps-label">{{ $t('home.apps.label') }}</p>
       <ul class="apps">
         <li v-for="app in apps" :key="app.name">
-          <a :href="app.href" target="_blank" rel="noopener noreferrer">
+          <a target="_blank" rel="noopener noreferrer">
             <img class="app-icon" :src="srcFor(app.icon)" alt="" />
             <span class="app-name">{{ app.name }}</span>
             <span class="app-host">{{ app.host }}</span>
@@ -144,7 +144,7 @@ const markets = [
 }))
 
 const apps = [
-  { name: 'HyperLend', host: 'app.hyperlend.finance', href: 'https://app.hyperlend.finance', icon: '4I0JvETju4gPYnoiYLOasfEbwo.png' },
+  { name: 'ELUNAVIX', host: 'app.hyperlend.finance', href: 'https://app.hyperlend.finance', icon: 'logo.png' },
   { name: 'Kinetiq', host: 'kinetiq.xyz', href: 'https://kinetiq.xyz', icon: 'AzfuAQEUH5Ghov0i3zvA1ZXip2s.webp' },
   { name: 'Morpho', host: 'app.morpho.org', href: 'https://app.morpho.org', icon: 'pECAEg3xNjNM9wBfzgcfmn83h0.svg' },
   { name: 'Rysk', host: 'app.rysk.finance', href: 'https://app.rysk.finance', icon: 'rzZlOAIxYxnsHKzDYcvSEXzX11w.png' },

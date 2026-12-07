@@ -12,7 +12,7 @@
         </a>
       </nav>
 
-      <img class="hero-photo" :src="srcFor('xdW8Syt1r9PdLdfm8vcz1Vfw1wo.webp')"
+      <img class="hero-photo" :src="srcFor('xdW8Syt1r9PdLdfm8vcz1Vfw1wo.png')"
         :alt="$t('about.heroAlt')" />
 
       <article id="local-communities" class="block-1">

@@ -29,7 +29,7 @@
           </div>
         </div>
         <div class="diagram" aria-hidden="true">
-          <img v-for="file in diagram" :key="file" :src="srcFor(file)" alt="" />
+          <img src="@/assets/images/core-img.png" alt="">
         </div>
       </div>
 
@@ -50,7 +50,7 @@
 
       <div class="explorers column">
         <p class="kicker">{{ $t('tech.explorers') }}</p>
-        <a v-for="item in explorers" :key="item.name" :href="item.href" target="_blank" rel="noopener noreferrer">
+        <a v-for="item in explorers" :key="item.name" target="_blank" rel="noopener noreferrer">
           <img :src="srcFor(item.icon)" alt="" />
           <span class="name">{{ item.name }}</span>
           <span class="host">{{ item.host }}</span>
