@@ -126,9 +126,9 @@ function srcFor(file) {
 
 const marks = computed(() => [
   { name: t('about.marks.community'), href: '#local-communities', icon: 'yd9V4EzfiVH7hG8k4TzUsOSuQ.png' },
-  { name: t('about.marks.labs'), href: '#hyperliquid-labs', icon: '17qzEfB1neWTeQjES9eik5BNUs.png' },
-  { name: t('about.marks.foundation'), href: '#hyperfoundation', icon: 'iwuYHrwTStvZ8WStodkHKe6Y.png' },
-  { name: t('about.marks.policy'), href: '#hyperliquid-policy-center', icon: 'sNeulQwrtQHMeIZENIfHj3jJB4.png' },
+  { name: t('about.marks.labs'), href: '#hyperliquid-labs', icon: 'qztu01.png' },
+  { name: t('about.marks.foundation'), href: '#hyperfoundation', icon: 'qztu02.png' },
+  { name: t('about.marks.policy'), href: '#hyperliquid-policy-center', icon: 'qztu03.png' },
   { name: t('about.marks.builders'), href: '#builders', icon: 'uh1oe3e0tVGcscKX9vKsYiJ8ho.png' },
 ])
 
