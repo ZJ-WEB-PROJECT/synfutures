@@ -3,6 +3,7 @@ import vue from '@vitejs/plugin-vue'
 import { copyFileSync, mkdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath, URL } from 'node:url'
+import { platformNamePlugin } from './scripts/platformNamePlugin.mjs'
 
 /** Copy index.html into known history routes so bare paths like /guide work before nginx try_files is set. */
 function spaFallbackHtml(routes = ['guide', 'docs', 'about-us', 'tech', 'apps', 'news']) {
@@ -21,7 +22,7 @@ function spaFallbackHtml(routes = ['guide', 'docs', 'about-us', 'tech', 'apps', 
 }
 
 export default defineConfig({
-  plugins: [vue(), spaFallbackHtml()],
+  plugins: [platformNamePlugin(), vue(), spaFallbackHtml()],
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
