@@ -33,7 +33,7 @@
             </svg>
           </button>
           <div v-if="langOpen" class="language-menu" role="listbox" :aria-label="$t('nav.language')">
-            <button v-for="language in SITE_LANGUAGES" :key="language.code" type="button" class="language-option"
+            <button v-for="language in visibleLanguages" :key="language.code" type="button" class="language-option"
               role="option" :lang="language.code" :aria-selected="locale === language.code"
               :class="{ active: locale === language.code }" @click="pickLanguage(language.code)">
               {{ language.label }}
@@ -83,7 +83,7 @@
           {{ $t('nav.language') }}
         </p>
         <div class="drawer-language-grid" role="listbox" :aria-label="$t('nav.language')">
-          <button v-for="language in SITE_LANGUAGES" :key="`drawer-${language.code}`" type="button"
+          <button v-for="language in visibleLanguages" :key="`drawer-${language.code}`" type="button"
             class="drawer-language-option" role="option" :lang="language.code" :aria-selected="locale === language.code"
             :class="{ active: locale === language.code }" @click="pickLanguage(language.code)">
             {{ language.label }}
@@ -116,6 +116,7 @@ const open = ref(false)
 const langOpen = ref(false)
 const langMenuEl = ref(null)
 const { locale, t } = useI18n()
+const visibleLanguages = SITE_LANGUAGES.filter(({ code }) => code !== 'zh')
 const docsHref = computed(() => guidePath(locale.value, 'about'))
 
 const links = [
