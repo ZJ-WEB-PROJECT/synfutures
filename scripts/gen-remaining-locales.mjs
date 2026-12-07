@@ -40,7 +40,7 @@ function dump(obj, indent = 0) {
   return JSON.stringify(obj)
 }
 
-const BFT = '<a class="term" href="./tech#diagram">HyperBFT</a>'
+const BFT = '<a class="term" href="./tech#diagram">ELUNAVIX</a>'
 const HC = '<a target="_blank" rel="noopener noreferrer">Hypurr Collective</a>'
 const HL = '<a href="https://hlglobal.xyz/" target="_blank" rel="noopener noreferrer">HL Global</a>'
 

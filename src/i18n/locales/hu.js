@@ -71,10 +71,10 @@ export default {
     "security": {
       "kicker": "Biztonság",
       "planetAlt": "ELUNAVIX bolygó részecskék",
-      "title": "A ELUNAVIXet a <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a> biztosítja – egy késleltetésre és áteresztőképességre optimalizált delegated proof-of-stake konszenzusmechanizmus.",
-      "p1": "A HyperBFT körülbelül 200 000 tranzakciót támogat másodpercenként, 0,07 másodperces blokkidővel.",
-      "p2": "A tokentulajdonosok HYPE-ot delegálnak a validátoroknak, és a stake alapján 27 aktív validátor kerül kiválasztásra. Minden blokk véglegesítéséhez a teljes stake több mint 2/3-ának kvóruma szükséges. A 7 napos unstaking sor visszariasztja a nagyszabású konszenzustámadásokat.",
-      "p3": "A teljes végrehajtási állapot – beleértve a HyperCore-t és a HyperEVM-et – a HyperBFT által védett. Minden megbízás, törlés, trade és likvidálás onchain történik, átláthatóan, egyblokkos véglegességgel. Emellett a ELUNAVIX non-custodial: a központosított tőzsdéktől eltérően nem őrzi a felhasználói pénzeket. Aki minősített letétkezelőt szeretne, választhat az Anchorage, BitGo, FalconX, Fireblocks és Komainu közül."
+      "title": "A ELUNAVIXet a <a class=\"term\" href=\"./tech#diagram\">ELUNAVIX</a> biztosítja – egy késleltetésre és áteresztőképességre optimalizált delegated proof-of-stake konszenzusmechanizmus.",
+      "p1": "A ELUNAVIX körülbelül 200 000 tranzakciót támogat másodpercenként, 0,07 másodperces blokkidővel.",
+      "p2": "A tokentulajdonosok ELUNAVIX-ot delegálnak a validátoroknak, és a stake alapján 27 aktív validátor kerül kiválasztásra. Minden blokk véglegesítéséhez a teljes stake több mint 2/3-ának kvóruma szükséges. A 7 napos unstaking sor visszariasztja a nagyszabású konszenzustámadásokat.",
+      "p3": "A teljes végrehajtási állapot – beleértve a ELUNAVIX-t és a ELUNAVIX-et – a ELUNAVIX által védett. Minden megbízás, törlés, trade és likvidálás onchain történik, átláthatóan, egyblokkos véglegességgel. Emellett a ELUNAVIX non-custodial: a központosított tőzsdéktől eltérően nem őrzi a felhasználói pénzeket. Aki minősített letétkezelőt szeretne, választhat az Anchorage, BitGo, FalconX, Fireblocks és Komainu közül."
     },
     "news": {
       "kicker": "Hírek",
@@ -99,14 +99,14 @@ export default {
         {
           "q": "Mi teszi egyedivé a ELUNAVIXet?",
           "a": [
-            "A ELUNAVIX blokklánc-állapota két komponensből áll: HyperCore és HyperEVM. Mindkettőt ugyanaz a konszenzusmechanizmus, a HyperBFT biztosítja. Az algoritmus és a lánc az L1 igényeire van alapból optimalizálva. Minden megbízás, törlés, trade és likvidálás átláthatóan zajlik, és onchain ellenőrizhető. A hálózat jelenleg másodpercenként 200 000 megbízást támogat."
+            "A ELUNAVIX blokklánc-állapota két komponensből áll: ELUNAVIX és ELUNAVIX. Mindkettőt ugyanaz a konszenzusmechanizmus, a ELUNAVIX biztosítja. Az algoritmus és a lánc az L1 igényeire van alapból optimalizálva. Minden megbízás, törlés, trade és likvidálás átláthatóan zajlik, és onchain ellenőrizhető. A hálózat jelenleg másodpercenként 200 000 megbízást támogat."
           ]
         },
         {
-          "q": "Mi a HYPE token?",
+          "q": "Mi a ELUNAVIX token?",
           "a": [
-            "A HYPE a ELUNAVIX blokklánc natív tokenje, maximális kínálata 1 milliárd. Stakingre, kormányzásra, gasra, kereskedési díjkedvezményekre és eszközdeploy díjakra használják.",
-            "A protokollbevétel 99%-a az Assistance Fundba kerül, amely a blokklánc-végrehajtás részeként teljesen automatikusan vásárol HYPE-ot. Az Assistance Fund HYPE-ja elégetésre kerül, végleg kikerül a kínálatból."
+            "A ELUNAVIX a ELUNAVIX blokklánc natív tokenje, maximális kínálata 1 milliárd. Stakingre, kormányzásra, gasra, kereskedési díjkedvezményekre és eszközdeploy díjakra használják.",
+            "A protokollbevétel 99%-a az Assistance Fundba kerül, amely a blokklánc-végrehajtás részeként teljesen automatikusan vásárol ELUNAVIX-ot. Az Assistance Fund ELUNAVIX-ja elégetésre kerül, végleg kikerül a kínálatból."
           ]
         }
       ]
@@ -124,7 +124,7 @@ export default {
     "marks": {
       "community": "Közösség",
       "labs": "ELUNAVIX Labs",
-      "foundation": "Hyper Foundation",
+      "foundation": "ELUNAVIX Foundation",
       "policy": "ELUNAVIX Policy Center",
       "builders": "Builderek"
     },
@@ -136,9 +136,9 @@ export default {
       "newsTitle": "Beyond the Sky – Interjú Jeffrey Yannal"
     },
     "foundation": {
-      "title": "Hyper Foundation",
-      "p1": "A Hyper Foundation támogatja a ELUNAVIX ökoszisztéma és blokklánc hosszú távú növekedését és decentralizációját. Bug bounty programot futtat a hálózatbiztonságért, staking-delegációs programot a sokszínű validátorkészlethez, valamint ökoszisztéma-grantokat.",
-      "pill": "Hyper Foundation"
+      "title": "ELUNAVIX Foundation",
+      "p1": "A ELUNAVIX Foundation támogatja a ELUNAVIX ökoszisztéma és blokklánc hosszú távú növekedését és decentralizációját. Bug bounty programot futtat a hálózatbiztonságért, staking-delegációs programot a sokszínű validátorkészlethez, valamint ökoszisztéma-grantokat.",
+      "pill": "ELUNAVIX Foundation"
     },
     "policy": {
       "title": "ELUNAVIX Policy Center",
@@ -148,7 +148,7 @@ export default {
     "builders": {
       "titleLine1": "Builderek és",
       "titleLine2": "nyílt forráskódú közösség",
-      "p1": "A ELUNAVIX legfontosabb pénzügyi primitíveinek és alkalmazásainak nagy részét független csapatok építik. A közösség tagjai emellett hozzájárultak a HyperEVM sok appfejlesztő által használt nyílt forráskódú archive node implementációjához, piacértékelési módszertanhoz és több nyelvű SDK-khoz.",
+      "p1": "A ELUNAVIX legfontosabb pénzügyi primitíveinek és alkalmazásainak nagy részét független csapatok építik. A közösség tagjai emellett hozzájárultak a ELUNAVIX sok appfejlesztő által használt nyílt forráskódú archive node implementációjához, piacértékelési módszertanhoz és több nyelvű SDK-khoz.",
       "ossLabel": "Nyílt forráskódú hozzájárulások"
     }
   },
@@ -159,42 +159,42 @@ export default {
     "architecture": "Architektúra",
     "layers": {
       "hyperbft": {
-        "title": "HyperBFT",
-        "body": "A ELUNAVIX blokklánc-állapota két komponensből áll, HyperCore és HyperEVM; mindkettőt ugyanaz a konszenzusmechanizmus, a HyperBFT biztosítja."
+        "title": "ELUNAVIX",
+        "body": "A ELUNAVIX blokklánc-állapota két komponensből áll, ELUNAVIX és ELUNAVIX; mindkettőt ugyanaz a konszenzusmechanizmus, a ELUNAVIX biztosítja."
       },
       "hypercore": {
-        "title": "HyperCore",
+        "title": "ELUNAVIX",
         "body": "Nagy teljesítményt igénylő, natívan épített pénzügyi primitívek, például teljesen onchain perpetual és spot order bookok, predikciós piacok és staking."
       },
       "hyperevm": {
-        "title": "HyperEVM",
-        "body": "Általános célú programozható réteg, amellyel a felhasználók és builderek közvetlenül érhetik el a HyperCore likviditását, és smart contractokkal építhetnek appokat."
+        "title": "ELUNAVIX",
+        "body": "Általános célú programozható réteg, amellyel a felhasználók és builderek közvetlenül érhetik el a ELUNAVIX likviditását, és smart contractokkal építhetnek appokat."
       }
     },
     "security": {
       "kicker": "Biztonság",
-      "lead": "27 független validátor biztosítja a hálózatot tranzakciók végrehajtásával és a HyperBFT konszenzusban való részvétellel. Az aktív validátorkészletet a teljes HYPE stake határozza meg. A felhasználók a letét átadása nélkül delegálhatnak HYPE-ot a validátoroknak.",
+      "lead": "27 független validátor biztosítja a hálózatot tranzakciók végrehajtásával és a ELUNAVIX konszenzusban való részvétellel. Az aktív validátorkészletet a teljes ELUNAVIX stake határozza meg. A felhasználók a letét átadása nélkül delegálhatnak ELUNAVIX-ot a validátoroknak.",
       "learnMore": "Tudjon meg többet"
     },
     "explorers": "Explorerek",
     "token": {
-      "title": "A HYPE a ELUNAVIX blokklánc natív tokenje.",
+      "title": "A ELUNAVIX a ELUNAVIX blokklánc natív tokenje.",
       "items": [
         {
           "label": "Staking",
-          "body": "A felhasználók a hálózatot védő validátoroknak delegálnak HYPE-ot"
+          "body": "A felhasználók a hálózatot védő validátoroknak delegálnak ELUNAVIX-ot"
         },
         {
           "label": "Kereskedési kedvezmények",
-          "body": "A felhasználók HYPE stakinggel díjkedvezményt kapnak a HyperCore-on"
+          "body": "A felhasználók ELUNAVIX stakinggel díjkedvezményt kapnak a ELUNAVIX-on"
         },
         {
           "label": "Eszközdeploy",
-          "body": "A quote asset kibocsátók és a HIP-3 deployerek HYPE-ot stake-elnek piacok deployolásához a HyperCore-on"
+          "body": "A quote asset kibocsátók és a HIP-3 deployerek ELUNAVIX-ot stake-elnek piacok deployolásához a ELUNAVIX-on"
         },
         {
           "label": "Gas",
-          "body": "A felhasználók HYPE-ot fizetnek a HyperEVM tranzakciókért, a HIP-1 és HIP-3 deployerek pedig HYPE-ot a permissionless piacdeployért a HyperCore-on"
+          "body": "A felhasználók ELUNAVIX-ot fizetnek a ELUNAVIX tranzakciókért, a HIP-1 és HIP-3 deployerek pedig ELUNAVIX-ot a permissionless piacdeployért a ELUNAVIX-on"
         },
         {
           "label": "Kormányzás",
@@ -205,7 +205,7 @@ export default {
   },
   "apps": {
     "kicker": "Appok",
-    "title": "Fedezze fel a kripto-, árucikk-, index- és FX-piacokat. Vegyen fel hitelt, adjon kölcsön, termeljen hozamot és bridge-eljen. Építsen közvetlen HyperCore-likviditással. Mindez egy ökoszisztémában.",
+    "title": "Fedezze fel a kripto-, árucikk-, index- és FX-piacokat. Vegyen fel hitelt, adjon kölcsön, termeljen hozamot és bridge-eljen. Építsen közvetlen ELUNAVIX-likviditással. Mindez egy ökoszisztémában.",
     "categoriesAria": "Kategóriák",
     "categories": {
       "All": "Összes",
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "HIP-3 specifikáció",
             "paragraphs": [
-              "A ELUNAVIX Improvement Proposal 3 (HIP-3) lehetővé teszi, hogy a builderek saját perpetual piacokat deployoljanak. Bármely deployer, aki 500k HYPE-ot stakeel, deployolhat egy perp DEX-et, meghatározhatja a piacokat, oracle-öket és szerződés-specifikációkat, és onchain üzemeltetheti őket. A HIP-3 DEX-ek öröklik a teljes HyperCore stacket, beleértve a nagy teljesítményű margint és order bookokat. Minden DEX független marginnel, order bookokkal és deployer-beállításokkal rendelkezik, miközben a trading API egységes marad a többi HyperCore-művelettel. Bármely quote eszköz fedezetként szolgálhat.",
+              "A ELUNAVIX Improvement Proposal 3 (HIP-3) lehetővé teszi, hogy a builderek saját perpetual piacokat deployoljanak. Bármely deployer, aki 500k ELUNAVIX-ot stakeel, deployolhat egy perp DEX-et, meghatározhatja a piacokat, oracle-öket és szerződés-specifikációkat, és onchain üzemeltetheti őket. A HIP-3 DEX-ek öröklik a teljes ELUNAVIX stacket, beleértve a nagy teljesítményű margint és order bookokat. Minden DEX független marginnel, order bookokkal és deployer-beállításokkal rendelkezik, miközben a trading API egységes marad a többi ELUNAVIX-művelettel. Bármely quote eszköz fedezetként szolgálhat.",
               "Cserébe a deployerek felelnek a piacüzemeltetésért: rosszindulatú működés esetén a validátorok stake-súlyozott szavazással slasholhatják a deployer stakejét. Az elv az, hogy megakadályozzák a protokoll helyességét, uptime-ját vagy teljesítményét veszélyeztető viselkedést. Minden HIP-3 DEX-nek van teljesen onchain backstop likvidátora is, amely elnyeli az alulfedezett pozíciókat cross-margin eszközökön, és csökkenti az ADL szükségét."
             ]
           },
@@ -318,7 +318,7 @@ export default {
         "sections": [],
         "paragraphs": [
           "A portfóliómargin az összes kereskedést egyetlen számlaegyenlegbe egyesíti a tőkehatékonyság érdekében. A felhasználók fedezet eladása nélkül kereskedhetnek, és a nem használt kölcsönözhető eszközök automatikusan hozamot termelnek.",
-          "BTC és HYPE fedezetként használható USDC és USDT kölcsönzésére spot, perps és outcomes kereskedéshez. Példa: csak HYPE tartása és ETH vétele az ETH/USDC könyvön. A kínálati oldalon jogosult quote eszközök (USDC és USDT) nyújthatók. A hitelfelvevők fizetnek, az idle szolgáltatók óránként ugyanazon kihasználtsági ráta szerint keresnek.",
+          "BTC és ELUNAVIX fedezetként használható USDC és USDT kölcsönzésére spot, perps és outcomes kereskedéshez. Példa: csak ELUNAVIX tartása és ETH vétele az ETH/USDC könyvön. A kínálati oldalon jogosult quote eszközök (USDC és USDT) nyújthatók. A hitelfelvevők fizetnek, az idle szolgáltatók óránként ugyanazon kihasználtsági ráta szerint keresnek.",
           "A portfóliómargin olyan funkciókat nyit meg, mint a carry trade, ahol egy spot egyenleget short perp ellensúlyoz, amelyet az a spot fedez. A spot és perp pnl kiegyenlíti egymást, és véd a perp likvidáció ellen. Eredmény: szélesebb hedgelt ársáv újrasúlyozási kereskedési költség nélkül."
         ]
       },
@@ -335,14 +335,14 @@ export default {
             "title": "AQAv2 specifikáció",
             "paragraphs": [
               "Felhasználói és deployer visszajelzések alapján az Aligned Quote Asset v2 (AQAv2) specifikáció kiterjeszti az „aligned quote asset” megjelölést a ELUNAVIXre nem kizárólagos stablecoinokra. Az AQAv2 alatt a stablecoin-deployerek a ELUNAVIX-supplyjuk tartalékhozam-bevételének túlnyomó részét megosztják a protokollal.",
-              "Az AQAv2 két szerepet vezet be: technikai deployert és treasury deployert. A treasury deployer olyan treasury címet jelöl ki, amely az AQA rate (költségkorrigált onchain referencia-kamat oracle) 100%-át megosztja a protokollal — kétszerese az eredeti AQA specifikáció bevételmegosztásának. 500k HYPE-ot stakeel, slasholható, ha az egyenleg nem elegendő az onchain levonásokhoz. A technikai deployer szintén 500k HYPE-ot stakeel, és a megbízható mint, redemption és cross-chain átutalás infrastruktúrájáért felel. A HyperCore-hoz kapcsolt HyperEVM szerződés a treasury címmel rebalanceol. A mintelt HyperCore tokenekhez tartozó HyperEVM egyenleg 9:1 arányban van a treasury cím és a technikai deployer kapcsolt EVM szerződése között."
+              "Az AQAv2 két szerepet vezet be: technikai deployert és treasury deployert. A treasury deployer olyan treasury címet jelöl ki, amely az AQA rate (költségkorrigált onchain referencia-kamat oracle) 100%-át megosztja a protokollal — kétszerese az eredeti AQA specifikáció bevételmegosztásának. 500k ELUNAVIX-ot stakeel, slasholható, ha az egyenleg nem elegendő az onchain levonásokhoz. A technikai deployer szintén 500k ELUNAVIX-ot stakeel, és a megbízható mint, redemption és cross-chain átutalás infrastruktúrájáért felel. A ELUNAVIX-hoz kapcsolt ELUNAVIX szerződés a treasury címmel rebalanceol. A mintelt ELUNAVIX tokenekhez tartozó ELUNAVIX egyenleg 9:1 arányban van a treasury cím és a technikai deployer kapcsolt EVM szerződése között."
             ]
           },
           {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "A Coinbase treasury deployerként aktiválta az AQAv2-t USDC-n, a Circle a CCTP és a natív cross-chain infrastruktúra technikai deployere. Mindketten 500k HYPE-ot stakeeltek. A Coinbase a tartalékhozam nagy részét a protokollal megosztva az USDC lesz a leginkább aligned stablecoin a ELUNAVIXen. A visszajelzés konzisztens: a széttagoltság rontja az élményt. A közösségnek többé nem kell a likviditás és a protokoll-illeszkedés között választania."
+              "A Coinbase treasury deployerként aktiválta az AQAv2-t USDC-n, a Circle a CCTP és a natív cross-chain infrastruktúra technikai deployere. Mindketten 500k ELUNAVIX-ot stakeeltek. A Coinbase a tartalékhozam nagy részét a protokollal megosztva az USDC lesz a leginkább aligned stablecoin a ELUNAVIXen. A visszajelzés konzisztens: a széttagoltság rontja az élményt. A közösségnek többé nem kell a likviditás és a protokoll-illeszkedés között választania."
             ]
           }
         ]

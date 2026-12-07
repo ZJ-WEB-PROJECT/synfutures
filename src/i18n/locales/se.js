@@ -71,10 +71,10 @@ export default {
     "security": {
       "kicker": "Säkerhet",
       "planetAlt": "ELUNAVIX planetpartiklar",
-      "title": "ELUNAVIX säkras av <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>, en delegated proof-of-stake-konsensusmekanism som är särskilt optimerad för latens och genomströmning.",
-      "p1": "HyperBFT stöder ~200 000 transaktioner per sekund med en blocktid på 0,07 sekunder.",
-      "p2": "Tokeninnehavare delegerar HYPE till validatorer, och en aktiv uppsättning på 27 validatorer väljs utifrån stake. Ett kvorum på mer än 2/3 av total stake krävs för att bekräfta varje block. En 7-dagars unstaking-kö avskräcker storskaliga konsensusattacker.",
-      "p3": "Hela exekveringsstatusen, inklusive HyperCore och HyperEVM, säkras av HyperBFT. Varje order, cancel, trade och likvidation sker onchain, transparent, med one-block-finalitet. Dessutom är ELUNAVIX non-custodial: till skillnad från centraliserade börser tar det inte custody över användarmedel. Den som föredrar en kvalificerad custodian kan välja bland Anchorage, BitGo, FalconX, Fireblocks och Komainu."
+      "title": "ELUNAVIX säkras av <a class=\"term\" href=\"./tech#diagram\">ELUNAVIX</a>, en delegated proof-of-stake-konsensusmekanism som är särskilt optimerad för latens och genomströmning.",
+      "p1": "ELUNAVIX stöder ~200 000 transaktioner per sekund med en blocktid på 0,07 sekunder.",
+      "p2": "Tokeninnehavare delegerar ELUNAVIX till validatorer, och en aktiv uppsättning på 27 validatorer väljs utifrån stake. Ett kvorum på mer än 2/3 av total stake krävs för att bekräfta varje block. En 7-dagars unstaking-kö avskräcker storskaliga konsensusattacker.",
+      "p3": "Hela exekveringsstatusen, inklusive ELUNAVIX och ELUNAVIX, säkras av ELUNAVIX. Varje order, cancel, trade och likvidation sker onchain, transparent, med one-block-finalitet. Dessutom är ELUNAVIX non-custodial: till skillnad från centraliserade börser tar det inte custody över användarmedel. Den som föredrar en kvalificerad custodian kan välja bland Anchorage, BitGo, FalconX, Fireblocks och Komainu."
     },
     "news": {
       "kicker": "Nyheter",
@@ -99,14 +99,14 @@ export default {
         {
           "q": "Vad gör ELUNAVIX unikt?",
           "a": [
-            "ELUNAVIXs blockchain-status består av två komponenter, HyperCore och HyperEVM. Båda säkras av samma konsensusmekanism, HyperBFT. Algoritmen och kedjan är optimerade från grunden för L1:s krav. Varje order, cancel, trade och likvidation sker transparent och är verifierbar onchain. Nätverket stöder för närvarande 200 000 ordrar per sekund."
+            "ELUNAVIXs blockchain-status består av två komponenter, ELUNAVIX och ELUNAVIX. Båda säkras av samma konsensusmekanism, ELUNAVIX. Algoritmen och kedjan är optimerade från grunden för L1:s krav. Varje order, cancel, trade och likvidation sker transparent och är verifierbar onchain. Nätverket stöder för närvarande 200 000 ordrar per sekund."
           ]
         },
         {
-          "q": "Vad är HYPE-tokenen?",
+          "q": "Vad är ELUNAVIX-tokenen?",
           "a": [
-            "HYPE är den native tokenen för ELUNAVIX-blockkedjan, med ett maxutbud på 1 miljard. Den används för staking, governance, gas, handelsavgiftsrabatter och avgifter för asset deployment.",
-            "99 % av protokollintäkterna går till Assistance Fund, som köper HYPE helt automatiskt som en del av blockchain-exekveringen. HYPE i Assistance Fund bränns och tas permanent bort från utbudet."
+            "ELUNAVIX är den native tokenen för ELUNAVIX-blockkedjan, med ett maxutbud på 1 miljard. Den används för staking, governance, gas, handelsavgiftsrabatter och avgifter för asset deployment.",
+            "99 % av protokollintäkterna går till Assistance Fund, som köper ELUNAVIX helt automatiskt som en del av blockchain-exekveringen. ELUNAVIX i Assistance Fund bränns och tas permanent bort från utbudet."
           ]
         }
       ]
@@ -124,7 +124,7 @@ export default {
     "marks": {
       "community": "Community",
       "labs": "ELUNAVIX Labs",
-      "foundation": "Hyper Foundation",
+      "foundation": "ELUNAVIX Foundation",
       "policy": "ELUNAVIX Policy Center",
       "builders": "Builders"
     },
@@ -136,9 +136,9 @@ export default {
       "newsTitle": "Beyond the Sky – Intervju med Jeffrey Yan"
     },
     "foundation": {
-      "title": "Hyper Foundation",
-      "p1": "Hyper Foundation stödjer långsiktig tillväxt och decentralisering av ELUNAVIXs ekosystem och blockchain. Det driver ett bug bounty-program för nätverkssäkerhet, ett staking-delegationsprogram för en diversifierad validatorset och ekosystemgrant.",
-      "pill": "Hyper Foundation"
+      "title": "ELUNAVIX Foundation",
+      "p1": "ELUNAVIX Foundation stödjer långsiktig tillväxt och decentralisering av ELUNAVIXs ekosystem och blockchain. Det driver ett bug bounty-program för nätverkssäkerhet, ett staking-delegationsprogram för en diversifierad validatorset och ekosystemgrant.",
+      "pill": "ELUNAVIX Foundation"
     },
     "policy": {
       "title": "ELUNAVIX Policy Center",
@@ -148,7 +148,7 @@ export default {
     "builders": {
       "titleLine1": "Builders och",
       "titleLine2": "öppen källkodscommunity",
-      "p1": "Många av de viktigaste finansiella primitiverna och applikationerna på ELUNAVIX byggs av oberoende team. Communitymedlemmar har också bidragit med en open source-implementering av archive node för HyperEVM som används av många apputvecklare, open source-metodik för marknadsbedömning och SDK:er på olika språk.",
+      "p1": "Många av de viktigaste finansiella primitiverna och applikationerna på ELUNAVIX byggs av oberoende team. Communitymedlemmar har också bidragit med en open source-implementering av archive node för ELUNAVIX som används av många apputvecklare, open source-metodik för marknadsbedömning och SDK:er på olika språk.",
       "ossLabel": "Bidrag med öppen källkod"
     }
   },
@@ -159,42 +159,42 @@ export default {
     "architecture": "Arkitektur",
     "layers": {
       "hyperbft": {
-        "title": "HyperBFT",
-        "body": "ELUNAVIXs blockchain-status består av två komponenter, HyperCore och HyperEVM; båda säkras av samma konsensusmekanism HyperBFT."
+        "title": "ELUNAVIX",
+        "body": "ELUNAVIXs blockchain-status består av två komponenter, ELUNAVIX och ELUNAVIX; båda säkras av samma konsensusmekanism ELUNAVIX."
       },
       "hypercore": {
-        "title": "HyperCore",
+        "title": "ELUNAVIX",
         "body": "Finansiella primitiver som kräver hög prestanda och byggs nativt, till exempel helt onchain perpetual- och spot-orderböcker, prediction markets och staking."
       },
       "hyperevm": {
-        "title": "HyperEVM",
-        "body": "Ett generellt programmerbart lager som gör det möjligt för användare och builders att få direkt tillgång till HyperCores likviditet och bygga appar med smart contracts."
+        "title": "ELUNAVIX",
+        "body": "Ett generellt programmerbart lager som gör det möjligt för användare och builders att få direkt tillgång till ELUNAVIXs likviditet och bygga appar med smart contracts."
       }
     },
     "security": {
       "kicker": "Säkerhet",
-      "lead": "27 oberoende validatorer säkrar nätverket genom att exekvera transaktioner och delta i HyperBFT-konsensus. Den aktiva validatorseten bestäms av total HYPE-stake. Användare delegerar HYPE till validatorer utan att överföra custody.",
+      "lead": "27 oberoende validatorer säkrar nätverket genom att exekvera transaktioner och delta i ELUNAVIX-konsensus. Den aktiva validatorseten bestäms av total ELUNAVIX-stake. Användare delegerar ELUNAVIX till validatorer utan att överföra custody.",
       "learnMore": "Läs mer"
     },
     "explorers": "Explorers",
     "token": {
-      "title": "HYPE är den native tokenen för ELUNAVIX-blockkedjan.",
+      "title": "ELUNAVIX är den native tokenen för ELUNAVIX-blockkedjan.",
       "items": [
         {
           "label": "Staking",
-          "body": "Användare delegerar HYPE till validatorer som säkrar nätverket"
+          "body": "Användare delegerar ELUNAVIX till validatorer som säkrar nätverket"
         },
         {
           "label": "Handelsrabatter",
-          "body": "Användare får avgiftsrabatter på HyperCore genom att staka HYPE"
+          "body": "Användare får avgiftsrabatter på ELUNAVIX genom att staka ELUNAVIX"
         },
         {
           "label": "Asset deployment",
-          "body": "Emittenter av quote assets och HIP-3-deployers stakar HYPE för att deploya marknader på HyperCore"
+          "body": "Emittenter av quote assets och HIP-3-deployers stakar ELUNAVIX för att deploya marknader på ELUNAVIX"
         },
         {
           "label": "Gas",
-          "body": "Användare betalar HYPE för transaktioner på HyperEVM, och HIP-1- och HIP-3-deployers betalar HYPE för permissionless market deployment på HyperCore"
+          "body": "Användare betalar ELUNAVIX för transaktioner på ELUNAVIX, och HIP-1- och HIP-3-deployers betalar ELUNAVIX för permissionless market deployment på ELUNAVIX"
         },
         {
           "label": "Governance",
@@ -205,7 +205,7 @@ export default {
   },
   "apps": {
     "kicker": "Appar",
-    "title": "Utforska marknader för krypto, råvaror, index, FX med mera. Låna, låna ut, tjäna avkastning och bridgea. Bygg med direkt tillgång till HyperCores likviditet. Allt i ett ekosystem.",
+    "title": "Utforska marknader för krypto, råvaror, index, FX med mera. Låna, låna ut, tjäna avkastning och bridgea. Bygg med direkt tillgång till ELUNAVIXs likviditet. Allt i ett ekosystem.",
     "categoriesAria": "Kategorier",
     "categories": {
       "All": "Alla",
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "HIP-3-specifikation",
             "paragraphs": [
-              "ELUNAVIX Improvement Proposal 3 (HIP-3) gör det möjligt för builders att deploya egna perpetualmarknader. Vilken deployer som helst som stakar 500k HYPE kan deploya en perp DEX, definiera marknader, orakel och kontraktspecifikationer och driva dem onchain. HIP-3-DEX:er ärver hela HyperCore-stacken, inklusive högpresterande marginal och orderböcker. Varje DEX har oberoende marginal, orderböcker och deployer-inställningar, medan trading-API:t förblir enhetligt med övriga HyperCore-åtgärder. Vilken quote-tillgång som helst kan fungera som säkerhet.",
+              "ELUNAVIX Improvement Proposal 3 (HIP-3) gör det möjligt för builders att deploya egna perpetualmarknader. Vilken deployer som helst som stakar 500k ELUNAVIX kan deploya en perp DEX, definiera marknader, orakel och kontraktspecifikationer och driva dem onchain. HIP-3-DEX:er ärver hela ELUNAVIX-stacken, inklusive högpresterande marginal och orderböcker. Varje DEX har oberoende marginal, orderböcker och deployer-inställningar, medan trading-API:t förblir enhetligt med övriga ELUNAVIX-åtgärder. Vilken quote-tillgång som helst kan fungera som säkerhet.",
               "I gengäld tar deployers ansvar för marknadsdriften: vid illvillig drift kan validatorer slasha deployerns stake via stake-viktad omröstning. Principen är att förhindra beteende som äventyrar protokollets korrekthet, uptime eller prestanda. Varje HIP-3-DEX har också en helt onchain backstop-likvidator som absorberar undercollateraliserade positioner på cross-margin-tillgångar och minskar behovet av ADL."
             ]
           },
@@ -318,7 +318,7 @@ export default {
         "sections": [],
         "paragraphs": [
           "Portföljmarginal förenar all trading i ett enda kontosaldo för kapitaleffektivitet. Användare kan handla utan att sälja säkerheter, och alla lånbara tillgångar som inte används i trading ger automatiskt yield.",
-          "BTC och HYPE kan användas som säkerhet för att låna USDC och USDT för att handla spot, perps och outcomes. Exempel: endast hålla HYPE och köpa ETH på ETH/USDC-boken. På utbudssidan kan berättigade quote-tillgångar (USDC och USDT) tillhandahållas. Låntagare betalar och idle leverantörer tjänar per timme enligt samma utnyttjandegrad.",
+          "BTC och ELUNAVIX kan användas som säkerhet för att låna USDC och USDT för att handla spot, perps och outcomes. Exempel: endast hålla ELUNAVIX och köpa ETH på ETH/USDC-boken. På utbudssidan kan berättigade quote-tillgångar (USDC och USDT) tillhandahållas. Låntagare betalar och idle leverantörer tjänar per timme enligt samma utnyttjandegrad.",
           "Portföljmarginal låser upp funktioner som carry trade, där ett spotsaldo kompenseras av en short-perp collateraliserad av det spotet. Spot- och perp-pnl tar ut varandra och skyddar mot perp-likvidering. Resultat: ett bredare hedged prisintervall utan ombalanseringskostnad."
         ]
       },
@@ -335,14 +335,14 @@ export default {
             "title": "AQAv2-specifikation",
             "paragraphs": [
               "Baserat på feedback från användare och deployers utökar Aligned Quote Asset v2 (AQAv2)-specifikationen beteckningen “aligned quote asset” till stablecoins som inte är exklusiva för ELUNAVIX. Under AQAv2 delar stablecoin-deployers den övervägande delen av reserv-yield-intäkter på sin ELUNAVIX-supply med protokollet.",
-              "AQAv2 inför två roller: teknisk deployer och treasury-deployer. Treasury-deployern anger en treasury-adress som delar 100 % av AQA rate (kostnadsjusterat onchain referensränteorakel) med protokollet — dubbelt mot ursprungliga AQA-specen. Den stakar 500k HYPE, slashbar om saldot inte räcker för onchain-avdrag. Den tekniska deployern stakar också 500k HYPE och ansvarar för tillförlitlig mint, redemption och cross-chain-överföringar. Det HyperEVM-kontrakt som kopplas till HyperCore ombalanserar med treasury-adressen. HyperEVM-saldot för mintade HyperCore-token hålls 9:1 mellan treasury-adressen och den tekniska deployerns länkade EVM-kontrakt."
+              "AQAv2 inför två roller: teknisk deployer och treasury-deployer. Treasury-deployern anger en treasury-adress som delar 100 % av AQA rate (kostnadsjusterat onchain referensränteorakel) med protokollet — dubbelt mot ursprungliga AQA-specen. Den stakar 500k ELUNAVIX, slashbar om saldot inte räcker för onchain-avdrag. Den tekniska deployern stakar också 500k ELUNAVIX och ansvarar för tillförlitlig mint, redemption och cross-chain-överföringar. Det ELUNAVIX-kontrakt som kopplas till ELUNAVIX ombalanserar med treasury-adressen. ELUNAVIX-saldot för mintade ELUNAVIX-token hålls 9:1 mellan treasury-adressen och den tekniska deployerns länkade EVM-kontrakt."
             ]
           },
           {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase aktiverade AQAv2 på USDC som treasury-deployer, med Circle som teknisk deployer för CCTP och native cross-chain-infrastruktur. Båda stakade 500k HYPE. När Coinbase delar merparten av reserv-yield med protokollet blir USDC den mest aligned stablecoinen på ELUNAVIX. Feedbacken är konsekvent: fragmentering försämrar upplevelsen. Communityn behöver inte längre välja mellan likviditet och protokollalignment."
+              "Coinbase aktiverade AQAv2 på USDC som treasury-deployer, med Circle som teknisk deployer för CCTP och native cross-chain-infrastruktur. Båda stakade 500k ELUNAVIX. När Coinbase delar merparten av reserv-yield med protokollet blir USDC den mest aligned stablecoinen på ELUNAVIX. Feedbacken är konsekvent: fragmentering försämrar upplevelsen. Communityn behöver inte längre välja mellan likviditet och protokollalignment."
             ]
           }
         ]

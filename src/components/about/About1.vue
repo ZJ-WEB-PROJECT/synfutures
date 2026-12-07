@@ -53,9 +53,9 @@
                 </div>
               </a></div>
             <div class="framer-1w23rew-container"><a class="framer-UO5VQ framer-wafe1o framer-v-10hgov9 framer-189edwy"
-                data-framer-name="HyperFoundation" href="./about#hyperfoundation"
+                data-framer-name="ELUNAVIX" href="./about#hyperfoundation"
                 style="filter: grayscale(1); height: 100%; opacity: 1;">
-                <div class="framer-1hxor1j" data-framer-name="HyperFoundation" style="opacity: 0.6;">
+                <div class="framer-1hxor1j" data-framer-name="ELUNAVIX" style="opacity: 0.6;">
                   <div data-framer-background-image-wrapper="true"
                     style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;"><img
                       decoding="auto" width="15140" height="2779" sizes="196.2px"
@@ -262,25 +262,23 @@
           </div>
         </div>
       </div>
-      <div class="framer-8iwgt5" data-border="true" data-framer-name="Hyper Foundation principle" id="hyperfoundation">
-        <div class="framer-uwrylm" data-framer-name="Hyper Foundation number"
+      <div class="framer-8iwgt5" data-border="true" data-framer-name="ELUNAVIX principle" id="hyperfoundation">
+        <div class="framer-uwrylm" data-framer-name="ELUNAVIX number"
           data-framer-component-type="RichTextContainer" style="justify-content: center; transform: none;">
           <h6 class="framer-text framer-styles-preset-1cslrw2" data-styles-preset="Dr5mElmdR" dir="auto"
             style="--framer-text-alignment: start;">03</h6>
         </div>
-        <div class="framer-1ng0emp" data-framer-name="Hyper Foundation copy">
+        <div class="framer-1ng0emp" data-framer-name="ELUNAVIX copy">
           <div class="framer-1xliibf" data-framer-name="Title" data-framer-component-type="RichTextContainer"
             style="transform: none;">
             <h4 class="framer-text framer-styles-preset-1e20l34" data-styles-preset="lHFdg7kR8" dir="auto"
-              style="--framer-text-color: var(--token-6f446d9a-1f9c-4efa-9e31-af43d71c9cdd, rgb(3, 33, 28));">Hyper
-              Foundation</h4>
+              style="--framer-text-color: var(--token-6f446d9a-1f9c-4efa-9e31-af43d71c9cdd, rgb(3, 33, 28));">ELUNAVIX Foundation</h4>
           </div>
           <div class="framer-nibkzq" data-framer-name="Right part">
             <div class="framer-hmnf9n" data-framer-name="Wrapper max 680 px width">
               <div class="framer-d2jlvi" data-framer-name="Paragraph" data-framer-component-type="RichTextContainer"
                 style="justify-content: center; transform: none;">
-                <p class="framer-text framer-styles-preset-1ibppjb" data-styles-preset="DlyEirQqd" dir="auto">Hyper
-                  Foundation supports the long-term growth and decentralization of the ELUNAVIX ecosystem and
+                <p class="framer-text framer-styles-preset-1ibppjb" data-styles-preset="DlyEirQqd" dir="auto">ELUNAVIX Foundation supports the long-term growth and decentralization of the ELUNAVIX ecosystem and
                   blockchain. It runs a bug bounty program to enhance network security, staking delegation program to
                   support a diverse validator set, and ecosystem grants program.&nbsp;</p>
               </div>
@@ -295,7 +293,7 @@
                     style="--extracted-1w1cjl5: var(--token-6f446d9a-1f9c-4efa-9e31-af43d71c9cdd, rgb(3, 33, 28)); --framer-paragraph-spacing: 0px; transform: none; opacity: 1;">
                     <h6 class="framer-text framer-styles-preset-1cslrw2" data-styles-preset="Dr5mElmdR" dir="auto"
                       style="--framer-text-color: var(--extracted-1w1cjl5, var(--token-6f446d9a-1f9c-4efa-9e31-af43d71c9cdd, rgb(3, 33, 28)));">
-                      Hyper Foundation</h6>
+                      ELUNAVIX Foundation</h6>
                   </div>
                   <div class="framer-160domr-container" style="opacity: 1;">
                     <div class="framer-QoR6W framer-1x2qh1x framer-v-1x2qh1x" data-framer-name="Up right"
@@ -390,7 +388,7 @@
                 style="justify-content: center; transform: none;">
                 <p class="framer-text framer-styles-preset-1ibppjb" data-styles-preset="DlyEirQqd" dir="auto">Many of
                   the most important financial primitives and applications on ELUNAVIX are built by independent
-                  teams. Community members have also contributed open source archive node implementation for HyperEVM
+                  teams. Community members have also contributed open source archive node implementation for ELUNAVIX
                   used by many application developers, open source methodology for market assessment, and SDKs in
                   various languages.</p>
               </div>

@@ -71,10 +71,10 @@ export default {
     "security": {
       "kicker": "Sicurezza",
       "planetAlt": "Particelle pianeta ELUNAVIX",
-      "title": "ELUNAVIX è protetta da <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>, un meccanismo di consenso delegated proof-of-stake ottimizzato specificamente per latenza e throughput.",
-      "p1": "HyperBFT supporta ~200.000 transazioni al secondo con un tempo di blocco di 0,07 secondi.",
-      "p2": "I detentori di token delegano HYPE ai validator e un set attivo di 27 validator è selezionato in base allo stake. È richiesto un quorum superiore a 2/3 dello stake totale per confermare ogni blocco. Una coda di unstaking di 7 giorni scoraggia attacchi di consenso su larga scala.",
-      "p3": "L’intero stato di esecuzione, inclusi HyperCore e HyperEVM, è protetto da HyperBFT. Ogni ordine, cancel, trade e liquidazione avviene onchain, in modo trasparente, con finalità a un blocco. Inoltre ELUNAVIX è non-custodial: a differenza degli exchange centralizzati, non custodisce i fondi degli utenti. Chi preferisce un custode qualificato può scegliere Anchorage, BitGo, FalconX, Fireblocks e Komainu."
+      "title": "ELUNAVIX è protetta da <a class=\"term\" href=\"./tech#diagram\">ELUNAVIX</a>, un meccanismo di consenso delegated proof-of-stake ottimizzato specificamente per latenza e throughput.",
+      "p1": "ELUNAVIX supporta ~200.000 transazioni al secondo con un tempo di blocco di 0,07 secondi.",
+      "p2": "I detentori di token delegano ELUNAVIX ai validator e un set attivo di 27 validator è selezionato in base allo stake. È richiesto un quorum superiore a 2/3 dello stake totale per confermare ogni blocco. Una coda di unstaking di 7 giorni scoraggia attacchi di consenso su larga scala.",
+      "p3": "L’intero stato di esecuzione, inclusi ELUNAVIX e ELUNAVIX, è protetto da ELUNAVIX. Ogni ordine, cancel, trade e liquidazione avviene onchain, in modo trasparente, con finalità a un blocco. Inoltre ELUNAVIX è non-custodial: a differenza degli exchange centralizzati, non custodisce i fondi degli utenti. Chi preferisce un custode qualificato può scegliere Anchorage, BitGo, FalconX, Fireblocks e Komainu."
     },
     "news": {
       "kicker": "News",
@@ -99,14 +99,14 @@ export default {
         {
           "q": "Cosa rende unica ELUNAVIX?",
           "a": [
-            "Lo stato della blockchain ELUNAVIX comprende due componenti, HyperCore e HyperEVM, entrambi protetti dallo stesso meccanismo di consenso HyperBFT. Algoritmo e blockchain sono ottimizzati fin dall’inizio per le esigenze di una L1. Ogni ordine, cancel, trade e liquidazione avviene in modo trasparente ed è verificabile onchain. La rete supporta attualmente 200.000 ordini al secondo."
+            "Lo stato della blockchain ELUNAVIX comprende due componenti, ELUNAVIX e ELUNAVIX, entrambi protetti dallo stesso meccanismo di consenso ELUNAVIX. Algoritmo e blockchain sono ottimizzati fin dall’inizio per le esigenze di una L1. Ogni ordine, cancel, trade e liquidazione avviene in modo trasparente ed è verificabile onchain. La rete supporta attualmente 200.000 ordini al secondo."
           ]
         },
         {
-          "q": "Cos’è il token HYPE?",
+          "q": "Cos’è il token ELUNAVIX?",
           "a": [
-            "HYPE è il token nativo della blockchain ELUNAVIX, con supply massima di 1 miliardo. È usato per staking, governance, gas, sconti sulle commissioni di trading e fee di deployment degli asset.",
-            "Il 99% dei ricavi del protocollo va all’Assistance Fund, che acquista HYPE in modo completamente automatico come parte dell’esecuzione della blockchain. L’HYPE nell’Assistance Fund viene bruciato e rimosso permanentemente dalla supply."
+            "ELUNAVIX è il token nativo della blockchain ELUNAVIX, con supply massima di 1 miliardo. È usato per staking, governance, gas, sconti sulle commissioni di trading e fee di deployment degli asset.",
+            "Il 99% dei ricavi del protocollo va all’Assistance Fund, che acquista ELUNAVIX in modo completamente automatico come parte dell’esecuzione della blockchain. L’ELUNAVIX nell’Assistance Fund viene bruciato e rimosso permanentemente dalla supply."
           ]
         }
       ]
@@ -124,7 +124,7 @@ export default {
     "marks": {
       "community": "Community",
       "labs": "ELUNAVIX Labs",
-      "foundation": "Hyper Foundation",
+      "foundation": "ELUNAVIX Foundation",
       "policy": "ELUNAVIX Policy Center",
       "builders": "Builder"
     },
@@ -136,9 +136,9 @@ export default {
       "newsTitle": "Beyond the Sky – Intervista con Jeffrey Yan"
     },
     "foundation": {
-      "title": "Hyper Foundation",
-      "p1": "Hyper Foundation supporta la crescita a lungo termine e la decentralizzazione dell’ecosistema e della blockchain ELUNAVIX. Gestisce un bug bounty per la sicurezza della rete, un programma di delega dello staking per un set diversificato di validator e grant per l’ecosistema.",
-      "pill": "Hyper Foundation"
+      "title": "ELUNAVIX Foundation",
+      "p1": "ELUNAVIX Foundation supporta la crescita a lungo termine e la decentralizzazione dell’ecosistema e della blockchain ELUNAVIX. Gestisce un bug bounty per la sicurezza della rete, un programma di delega dello staking per un set diversificato di validator e grant per l’ecosistema.",
+      "pill": "ELUNAVIX Foundation"
     },
     "policy": {
       "title": "ELUNAVIX Policy Center",
@@ -148,7 +148,7 @@ export default {
     "builders": {
       "titleLine1": "Builder e",
       "titleLine2": "community open-source",
-      "p1": "Molte delle primitive finanziarie e delle applicazioni più importanti su ELUNAVIX sono costruite da team indipendenti. I membri della community hanno anche contribuito un’implementazione open source di archive node per HyperEVM usata da molti sviluppatori di app, una metodologia open source di valutazione dei mercati e SDK in varie lingue.",
+      "p1": "Molte delle primitive finanziarie e delle applicazioni più importanti su ELUNAVIX sono costruite da team indipendenti. I membri della community hanno anche contribuito un’implementazione open source di archive node per ELUNAVIX usata da molti sviluppatori di app, una metodologia open source di valutazione dei mercati e SDK in varie lingue.",
       "ossLabel": "Contributi open-source"
     }
   },
@@ -159,42 +159,42 @@ export default {
     "architecture": "Architettura",
     "layers": {
       "hyperbft": {
-        "title": "HyperBFT",
-        "body": "Lo stato della blockchain ELUNAVIX comprende due componenti, HyperCore e HyperEVM, entrambi protetti dallo stesso meccanismo di consenso HyperBFT."
+        "title": "ELUNAVIX",
+        "body": "Lo stato della blockchain ELUNAVIX comprende due componenti, ELUNAVIX e ELUNAVIX, entrambi protetti dallo stesso meccanismo di consenso ELUNAVIX."
       },
       "hypercore": {
-        "title": "HyperCore",
+        "title": "ELUNAVIX",
         "body": "Primitive finanziarie che richiedono alte prestazioni e sono costruite in modo nativo, come order book perpetual e spot completamente onchain, prediction market e staking."
       },
       "hyperevm": {
-        "title": "HyperEVM",
-        "body": "Uno strato programmabile general-purpose che consente a utenti e builder di accedere direttamente alla liquidità di HyperCore e creare app con smart contract."
+        "title": "ELUNAVIX",
+        "body": "Uno strato programmabile general-purpose che consente a utenti e builder di accedere direttamente alla liquidità di ELUNAVIX e creare app con smart contract."
       }
     },
     "security": {
       "kicker": "Sicurezza",
-      "lead": "27 validator indipendenti proteggono la rete eseguendo transazioni e partecipando al consenso HyperBFT. Il set attivo di validator è determinato dallo stake totale di HYPE. Gli utenti delegano HYPE ai validator senza trasferire la custodia.",
+      "lead": "27 validator indipendenti proteggono la rete eseguendo transazioni e partecipando al consenso ELUNAVIX. Il set attivo di validator è determinato dallo stake totale di ELUNAVIX. Gli utenti delegano ELUNAVIX ai validator senza trasferire la custodia.",
       "learnMore": "Scopri di più"
     },
     "explorers": "Explorer",
     "token": {
-      "title": "HYPE è il token nativo della blockchain ELUNAVIX.",
+      "title": "ELUNAVIX è il token nativo della blockchain ELUNAVIX.",
       "items": [
         {
           "label": "Staking",
-          "body": "Gli utenti delegano HYPE ai validator che proteggono la rete"
+          "body": "Gli utenti delegano ELUNAVIX ai validator che proteggono la rete"
         },
         {
           "label": "Sconti di trading",
-          "body": "Gli utenti ottengono sconti sulle commissioni su HyperCore facendo staking di HYPE"
+          "body": "Gli utenti ottengono sconti sulle commissioni su ELUNAVIX facendo staking di ELUNAVIX"
         },
         {
           "label": "Deployment di asset",
-          "body": "Gli emittenti di quote asset e i deployer HIP-3 fanno staking di HYPE per deployare mercati su HyperCore"
+          "body": "Gli emittenti di quote asset e i deployer HIP-3 fanno staking di ELUNAVIX per deployare mercati su ELUNAVIX"
         },
         {
           "label": "Gas",
-          "body": "Gli utenti pagano HYPE per le transazioni su HyperEVM, e i deployer HIP-1 e HIP-3 pagano HYPE per il deployment permissionless di mercati su HyperCore"
+          "body": "Gli utenti pagano ELUNAVIX per le transazioni su ELUNAVIX, e i deployer HIP-1 e HIP-3 pagano ELUNAVIX per il deployment permissionless di mercati su ELUNAVIX"
         },
         {
           "label": "Governance",
@@ -205,7 +205,7 @@ export default {
   },
   "apps": {
     "kicker": "App",
-    "title": "Esplora mercati per crypto, commodity, indici, FX e altro. Prendi in prestito, presta, genera rendimento e fai bridge. Costruisci con accesso diretto alla liquidità di HyperCore. Tutto in un unico ecosistema.",
+    "title": "Esplora mercati per crypto, commodity, indici, FX e altro. Prendi in prestito, presta, genera rendimento e fai bridge. Costruisci con accesso diretto alla liquidità di ELUNAVIX. Tutto in un unico ecosistema.",
     "categoriesAria": "Categorie",
     "categories": {
       "All": "Tutti",
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "Specifica HIP-3",
             "paragraphs": [
-              "ELUNAVIX Improvement Proposal 3 (HIP-3) consente ai builder di distribuire i propri mercati perpetual. Qualsiasi deployer che mette in stake 500k HYPE può distribuire un perp DEX, definire mercati, oracle e specifiche di contratto e gestirli onchain. I DEX HIP-3 ereditano l’intero stack HyperCore, incluso il margine e i order book ad alte prestazioni. Ogni DEX ha margine, order book e impostazioni deployer indipendenti, mentre l’API di trading resta unificata con le altre azioni HyperCore. Qualsiasi asset di quotazione può fungere da collaterale.",
+              "ELUNAVIX Improvement Proposal 3 (HIP-3) consente ai builder di distribuire i propri mercati perpetual. Qualsiasi deployer che mette in stake 500k ELUNAVIX può distribuire un perp DEX, definire mercati, oracle e specifiche di contratto e gestirli onchain. I DEX HIP-3 ereditano l’intero stack ELUNAVIX, incluso il margine e i order book ad alte prestazioni. Ogni DEX ha margine, order book e impostazioni deployer indipendenti, mentre l’API di trading resta unificata con le altre azioni ELUNAVIX. Qualsiasi asset di quotazione può fungere da collaterale.",
               "In cambio i deployer si assumono la responsabilità operativa: in caso di condotta malevola, i validator possono fare slash dello stake del deployer con voto ponderato per stake. Il principio è impedire comportamenti che mettono a rischio correttezza, uptime o performance del protocollo. Ogni DEX HIP-3 ha anche un liquidatore di backstop totalmente onchain che assorbe posizioni sottocollateralizzate su asset a margine incrociato e riduce il bisogno di ADL."
             ]
           },
@@ -318,7 +318,7 @@ export default {
         "sections": [],
         "paragraphs": [
           "Il margine di portafoglio unifica tutto il trading in un unico saldo per l’efficienza del capitale. Si può operare senza vendere collaterale e gli asset prestabili non usati generano automaticamente yield.",
-          "Si possono usare BTC e HYPE come collaterale per prendere in prestito USDC e USDT e fare trading di spot, perps e outcomes. Esempio: detenere solo HYPE e comprare ETH sul book ETH/USDC. Sul lato offerta si possono fornire quote asset idonei (USDC e USDT). I mutuatari pagano e i fornitori idle guadagnano a ore secondo lo stesso tasso di utilizzo.",
+          "Si possono usare BTC e ELUNAVIX come collaterale per prendere in prestito USDC e USDT e fare trading di spot, perps e outcomes. Esempio: detenere solo ELUNAVIX e comprare ETH sul book ETH/USDC. Sul lato offerta si possono fornire quote asset idonei (USDC e USDT). I mutuatari pagano e i fornitori idle guadagnano a ore secondo lo stesso tasso di utilizzo.",
           "Il margine di portafoglio sblocca funzioni come il carry trade, in cui un saldo spot è bilanciato da uno short perp collateralizzato da quel spot. I pnl di spot e perp si compensano e proteggono dalla liquidazione del perp. Risultato: un intervallo hedged più ampio senza costi di ribilanciamento."
         ]
       },
@@ -335,14 +335,14 @@ export default {
             "title": "Specifica AQAv2",
             "paragraphs": [
               "Sulla base del feedback di utenti e deployer, la specifica Aligned Quote Asset v2 (AQAv2) estende la designazione di “aligned quote asset” agli stablecoin non esclusivi di ELUNAVIX. Sotto AQAv2 i deployer di stablecoin condividono con il protocollo la stragrande maggioranza del yield di riserva sulla loro supply ELUNAVIX.",
-              "AQAv2 introduce due ruoli: deployer tecnico e deployer treasury. Il treasury designa un indirizzo che condivide il 100% dell’AQA rate (oracle onchain del tasso di riferimento rettificato per costo) con il protocollo — il doppio della spec AQA originale. Mette in stake 500k HYPE, slashabile se il saldo non basta per le deduzioni onchain. Il tecnico mette in stake 500k HYPE e gestisce mint, redemption e transfer cross-chain affidabili. Il contratto HyperEVM collegato a HyperCore si ribilancia con il treasury. Il saldo HyperEVM dei token HyperCore mintati è detenuto 9:1 tra treasury e contratto EVM collegato del deployer tecnico."
+              "AQAv2 introduce due ruoli: deployer tecnico e deployer treasury. Il treasury designa un indirizzo che condivide il 100% dell’AQA rate (oracle onchain del tasso di riferimento rettificato per costo) con il protocollo — il doppio della spec AQA originale. Mette in stake 500k ELUNAVIX, slashabile se il saldo non basta per le deduzioni onchain. Il tecnico mette in stake 500k ELUNAVIX e gestisce mint, redemption e transfer cross-chain affidabili. Il contratto ELUNAVIX collegato a ELUNAVIX si ribilancia con il treasury. Il saldo ELUNAVIX dei token ELUNAVIX mintati è detenuto 9:1 tra treasury e contratto EVM collegato del deployer tecnico."
             ]
           },
           {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase ha attivato AQAv2 su USDC come deployer treasury, con Circle come deployer tecnico per CCTP e infrastruttura cross-chain nativa. Entrambi hanno messo in stake 500k HYPE. Condividendo la maggior parte del yield di riserva con il protocollo, USDC diventa lo stablecoin più aligned su ELUNAVIX. Il feedback è coerente: la frammentazione degrada l’esperienza. La community non deve più scegliere tra liquidità e allineamento al protocollo."
+              "Coinbase ha attivato AQAv2 su USDC come deployer treasury, con Circle come deployer tecnico per CCTP e infrastruttura cross-chain nativa. Entrambi hanno messo in stake 500k ELUNAVIX. Condividendo la maggior parte del yield di riserva con il protocollo, USDC diventa lo stablecoin più aligned su ELUNAVIX. Il feedback è coerente: la frammentazione degrada l’esperienza. La community non deve più scegliere tra liquidità e allineamento al protocollo."
             ]
           }
         ]

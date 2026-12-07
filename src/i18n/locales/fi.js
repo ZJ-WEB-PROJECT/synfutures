@@ -71,10 +71,10 @@ export default {
     "security": {
       "kicker": "Turvallisuus",
       "planetAlt": "ELUNAVIX-planeettapartikkelit",
-      "title": "ELUNAVIXia turvaa <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>, delegoitu proof-of-stake -konsensusmekanismi, joka on optimoitu erityisesti viiveelle ja läpäisykyvylle.",
-      "p1": "HyperBFT tukee noin 200 000 tapahtumaa sekunnissa 0,07 sekunnin lohkoajalla.",
-      "p2": "Tokenin haltijat delegoivat HYPE:n validaattoreille, ja 27 aktiivisen validaattorin joukko valitaan staken perusteella. Jokaisen lohkon vahvistamiseen tarvitaan yli 2/3 kokonaisstaken enemmistö. 7 päivän unstaking-jono ehkäisee laajamittaisia konsensushyökkäyksiä.",
-      "p3": "Koko suoritus tila, mukaan lukien HyperCore ja HyperEVM, on HyperBFT:n turvaama. Jokainen tilaus, peruutus, kauppa ja likvidointi tapahtuu onchain, läpinäkyvästi, yhden lohkon lopullisuudella. Lisäksi ELUNAVIX on non-custodial: toisin kuin keskitetyt pörssit, se ei säilytä käyttäjävaroja. Laadukasta säilyttäjää kaipaavat voivat valita Anchorage, BitGo, FalconX, Fireblocks ja Komainu."
+      "title": "ELUNAVIXia turvaa <a class=\"term\" href=\"./tech#diagram\">ELUNAVIX</a>, delegoitu proof-of-stake -konsensusmekanismi, joka on optimoitu erityisesti viiveelle ja läpäisykyvylle.",
+      "p1": "ELUNAVIX tukee noin 200 000 tapahtumaa sekunnissa 0,07 sekunnin lohkoajalla.",
+      "p2": "Tokenin haltijat delegoivat ELUNAVIX:n validaattoreille, ja 27 aktiivisen validaattorin joukko valitaan staken perusteella. Jokaisen lohkon vahvistamiseen tarvitaan yli 2/3 kokonaisstaken enemmistö. 7 päivän unstaking-jono ehkäisee laajamittaisia konsensushyökkäyksiä.",
+      "p3": "Koko suoritus tila, mukaan lukien ELUNAVIX ja ELUNAVIX, on ELUNAVIX:n turvaama. Jokainen tilaus, peruutus, kauppa ja likvidointi tapahtuu onchain, läpinäkyvästi, yhden lohkon lopullisuudella. Lisäksi ELUNAVIX on non-custodial: toisin kuin keskitetyt pörssit, se ei säilytä käyttäjävaroja. Laadukasta säilyttäjää kaipaavat voivat valita Anchorage, BitGo, FalconX, Fireblocks ja Komainu."
     },
     "news": {
       "kicker": "Uutiset",
@@ -99,14 +99,14 @@ export default {
         {
           "q": "Mikä tekee ELUNAVIXista ainutlaatuisen?",
           "a": [
-            "ELUNAVIX-lohkoketjun tila koostuu kahdesta osasta, HyperCoresta ja HyperEVM:stä. Molemmat turvaa sama konsensusmekanismi HyperBFT. Algoritmi ja ketju on optimoitu alusta alkaen L1:n vaatimuksiin. Jokainen tilaus, peruutus, kauppa ja likvidointi tapahtuu läpinäkyvästi ja on todennettavissa onchain. Verkko tukee tällä hetkellä 200 000 tilausta sekunnissa."
+            "ELUNAVIX-lohkoketjun tila koostuu kahdesta osasta, ELUNAVIXsta ja ELUNAVIX:stä. Molemmat turvaa sama konsensusmekanismi ELUNAVIX. Algoritmi ja ketju on optimoitu alusta alkaen L1:n vaatimuksiin. Jokainen tilaus, peruutus, kauppa ja likvidointi tapahtuu läpinäkyvästi ja on todennettavissa onchain. Verkko tukee tällä hetkellä 200 000 tilausta sekunnissa."
           ]
         },
         {
-          "q": "Mikä on HYPE-token?",
+          "q": "Mikä on ELUNAVIX-token?",
           "a": [
-            "HYPE on ELUNAVIX-lohkoketjun native-token, jonka enimmäistarjonta on miljardi. Sitä käytetään stakingiin, hallintoon, gasiin, kaupankäyntipalkkioiden alennuksiin ja varojen käyttöönottomaksuihin.",
-            "99 % protokollan tuloista ohjataan Assistance Fundiin, joka ostaa HYPE:a täysin automaattisesti osana lohkoketjun suoritusta. Assistance Fundin HYPE poltetaan ja poistetaan pysyvästi tarjonnasta."
+            "ELUNAVIX on ELUNAVIX-lohkoketjun native-token, jonka enimmäistarjonta on miljardi. Sitä käytetään stakingiin, hallintoon, gasiin, kaupankäyntipalkkioiden alennuksiin ja varojen käyttöönottomaksuihin.",
+            "99 % protokollan tuloista ohjataan Assistance Fundiin, joka ostaa ELUNAVIX:a täysin automaattisesti osana lohkoketjun suoritusta. Assistance Fundin ELUNAVIX poltetaan ja poistetaan pysyvästi tarjonnasta."
           ]
         }
       ]
@@ -124,7 +124,7 @@ export default {
     "marks": {
       "community": "Yhteisö",
       "labs": "ELUNAVIX Labs",
-      "foundation": "Hyper Foundation",
+      "foundation": "ELUNAVIX Foundation",
       "policy": "ELUNAVIX Policy Center",
       "builders": "Builders"
     },
@@ -136,9 +136,9 @@ export default {
       "newsTitle": "Beyond the Sky – Haastattelu Jeffrey Yanin kanssa"
     },
     "foundation": {
-      "title": "Hyper Foundation",
-      "p1": "Hyper Foundation tukee ELUNAVIX-ekosysteemin ja -lohkoketjun pitkän aikavälin kasvua ja hajautusta. Se ylläpitää bug bounty -ohjelmaa verkon turvallisuuteen, staking-delegaatio-ohjelmaa monimuotoiselle validaattorijoukolle sekä ekosysteemirahoitusta.",
-      "pill": "Hyper Foundation"
+      "title": "ELUNAVIX Foundation",
+      "p1": "ELUNAVIX Foundation tukee ELUNAVIX-ekosysteemin ja -lohkoketjun pitkän aikavälin kasvua ja hajautusta. Se ylläpitää bug bounty -ohjelmaa verkon turvallisuuteen, staking-delegaatio-ohjelmaa monimuotoiselle validaattorijoukolle sekä ekosysteemirahoitusta.",
+      "pill": "ELUNAVIX Foundation"
     },
     "policy": {
       "title": "ELUNAVIX Policy Center",
@@ -148,7 +148,7 @@ export default {
     "builders": {
       "titleLine1": "Builders ja",
       "titleLine2": "avoin lähdekoodi -yhteisö",
-      "p1": "Monet ELUNAVIXin tärkeimmistä rahoitusprimitiiveistä ja sovelluksista rakentavat itsenäiset tiimit. Yhteisön jäsenet ovat myös tuottaneet open source -arkistosolmun HyperEVM:lle, jota monet sovelluskehittäjät käyttävät, open source -menetelmiä markkina-arviointiin sekä SDK:ita eri kielillä.",
+      "p1": "Monet ELUNAVIXin tärkeimmistä rahoitusprimitiiveistä ja sovelluksista rakentavat itsenäiset tiimit. Yhteisön jäsenet ovat myös tuottaneet open source -arkistosolmun ELUNAVIX:lle, jota monet sovelluskehittäjät käyttävät, open source -menetelmiä markkina-arviointiin sekä SDK:ita eri kielillä.",
       "ossLabel": "Avoimen lähdekoodin panokset"
     }
   },
@@ -159,42 +159,42 @@ export default {
     "architecture": "Arkkitehtuuri",
     "layers": {
       "hyperbft": {
-        "title": "HyperBFT",
-        "body": "ELUNAVIX-lohkoketjun tila koostuu kahdesta osasta, HyperCoresta ja HyperEVM:stä; molemmat turvaa sama konsensusmekanismi HyperBFT."
+        "title": "ELUNAVIX",
+        "body": "ELUNAVIX-lohkoketjun tila koostuu kahdesta osasta, ELUNAVIXsta ja ELUNAVIX:stä; molemmat turvaa sama konsensusmekanismi ELUNAVIX."
       },
       "hypercore": {
-        "title": "HyperCore",
+        "title": "ELUNAVIX",
         "body": "Korkeaa suorituskykyä vaativat, natiivisti rakennetut rahoitusprimitiivit, kuten täysin onchain perpetual- ja spot-tilauskirjat, ennustemarkkinat ja staking."
       },
       "hyperevm": {
-        "title": "HyperEVM",
-        "body": "Yleiskäyttöinen ohjelmoitava kerros, jonka avulla käyttäjät ja builderit pääsevät suoraan HyperCoren likviditeettiin ja rakentavat sovelluksia älysopimuksilla."
+        "title": "ELUNAVIX",
+        "body": "Yleiskäyttöinen ohjelmoitava kerros, jonka avulla käyttäjät ja builderit pääsevät suoraan ELUNAVIXn likviditeettiin ja rakentavat sovelluksia älysopimuksilla."
       }
     },
     "security": {
       "kicker": "Turvallisuus",
-      "lead": "27 itsenäistä validaattoria turvaa verkon suorittamalla tapahtumia ja osallistumalla HyperBFT-konsensukseen. Aktiivinen validaattorijoukko määräytyy HYPE-kokonaisstaken mukaan. Käyttäjät delegoivat HYPE:n validaattoreille siirtämättä säilytystä.",
+      "lead": "27 itsenäistä validaattoria turvaa verkon suorittamalla tapahtumia ja osallistumalla ELUNAVIX-konsensukseen. Aktiivinen validaattorijoukko määräytyy ELUNAVIX-kokonaisstaken mukaan. Käyttäjät delegoivat ELUNAVIX:n validaattoreille siirtämättä säilytystä.",
       "learnMore": "Lue lisää"
     },
     "explorers": "Explorers",
     "token": {
-      "title": "HYPE on ELUNAVIX-lohkoketjun native-token.",
+      "title": "ELUNAVIX on ELUNAVIX-lohkoketjun native-token.",
       "items": [
         {
           "label": "Staking",
-          "body": "Käyttäjät delegoivat HYPE:n validaattoreille, jotka turvaavat verkon"
+          "body": "Käyttäjät delegoivat ELUNAVIX:n validaattoreille, jotka turvaavat verkon"
         },
         {
           "label": "Kaupankäyntialennukset",
-          "body": "Käyttäjät saavat palkkioalennuksia HyperCoressa stakeamalla HYPE:a"
+          "body": "Käyttäjät saavat palkkioalennuksia ELUNAVIXssa stakeamalla ELUNAVIX:a"
         },
         {
           "label": "Varojen käyttöönotto",
-          "body": "Noteerausvarojen liikkeeseenlaskijat ja HIP-3-deployerit stakeavat HYPE:a markkinoiden käyttöönottoon HyperCoressa"
+          "body": "Noteerausvarojen liikkeeseenlaskijat ja HIP-3-deployerit stakeavat ELUNAVIX:a markkinoiden käyttöönottoon ELUNAVIXssa"
         },
         {
           "label": "Gas",
-          "body": "Käyttäjät maksavat HYPE:lla HyperEVM-tapahtumista, ja HIP-1- sekä HIP-3-deployerit maksavat HYPE:lla permissionless-markkinoiden käyttöönotosta HyperCoressa"
+          "body": "Käyttäjät maksavat ELUNAVIX:lla ELUNAVIX-tapahtumista, ja HIP-1- sekä HIP-3-deployerit maksavat ELUNAVIX:lla permissionless-markkinoiden käyttöönotosta ELUNAVIXssa"
         },
         {
           "label": "Hallinto",
@@ -205,7 +205,7 @@ export default {
   },
   "apps": {
     "kicker": "Sovellukset",
-    "title": "Tutki krypto-, hyödyke-, indeksi- ja FX-markkinoita. Lainaa, lainaa ulos, ansaitse tuottoa ja bridgeä. Rakenna suoralla pääsyllä HyperCoren likviditeettiin. Kaikki yhdessä ekosysteemissä.",
+    "title": "Tutki krypto-, hyödyke-, indeksi- ja FX-markkinoita. Lainaa, lainaa ulos, ansaitse tuottoa ja bridgeä. Rakenna suoralla pääsyllä ELUNAVIXn likviditeettiin. Kaikki yhdessä ekosysteemissä.",
     "categoriesAria": "Kategoriat",
     "categories": {
       "All": "Kaikki",
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "HIP-3-määritys",
             "paragraphs": [
-              "ELUNAVIX Improvement Proposal 3 (HIP-3) antaa buildereille mahdollisuuden deployata omat perpetual-markkinat. Kuka tahansa deployer, joka stakeaa 500k HYPE:a, voi deployata perp DEX:n, määritellä markkinat, orakkelit ja sopimusmääritykset sekä operoida niitä onchain. HIP-3-DEX:t perivät koko HyperCore-pinon, mukaan lukien korkean suorituskyvyn marginin ja order bookit. Jokaisella DEX:llä on itsenäinen margin, order bookit ja deployer-asetukset, kun trading-API pysyy yhtenäisenä muiden HyperCore-toimintojen kanssa. Mikä tahansa noteerausomaisuus voi toimia vakuutena.",
+              "ELUNAVIX Improvement Proposal 3 (HIP-3) antaa buildereille mahdollisuuden deployata omat perpetual-markkinat. Kuka tahansa deployer, joka stakeaa 500k ELUNAVIX:a, voi deployata perp DEX:n, määritellä markkinat, orakkelit ja sopimusmääritykset sekä operoida niitä onchain. HIP-3-DEX:t perivät koko ELUNAVIX-pinon, mukaan lukien korkean suorituskyvyn marginin ja order bookit. Jokaisella DEX:llä on itsenäinen margin, order bookit ja deployer-asetukset, kun trading-API pysyy yhtenäisenä muiden ELUNAVIX-toimintojen kanssa. Mikä tahansa noteerausomaisuus voi toimia vakuutena.",
               "Vastineeksi deployerit vastaavat markkinoiden operoinnista: pahantahtoisessa toiminnassa validaattorit voivat slashata deployerin staken stake-painotetulla äänestyksellä. Periaate on estää käyttäytyminen, joka vaarantaa protokollan oikeellisuuden, uptimen tai suorituskyvyn. Jokaisella HIP-3-DEX:llä on myös täysin onchain backstop-likvidaattori, joka absorboi alivakuudellisia positioita cross-margin-omaisuuksissa ja vähentää ADL-tarvetta."
             ]
           },
@@ -318,7 +318,7 @@ export default {
         "sections": [],
         "paragraphs": [
           "Salkkumargin yhdistää kaiken kaupankäynnin yhteen tilisaldoon pääomatehokkuuden vuoksi. Käyttäjät voivat käydä kauppaa myymättä vakuutta, ja käyttämättömät lainattavat varat tuottavat automaattisesti yieldiä.",
-          "BTC:tä ja HYPE:a voi käyttää vakuutena lainatakseen USDC:tä ja USDT:tä spot-, perps- ja outcomes-kauppaan. Esimerkki: pitää vain HYPE:a ja ostaa ETH ETH/USDC-kirjasta. Tarjontapuolella kelvollisia quote-varoja (USDC ja USDT) voi tarjota. Lainaajat maksavat ja idle-tarjoajat ansaitsevat tuntikohtaisesti saman käyttöasteen mukaan.",
+          "BTC:tä ja ELUNAVIX:a voi käyttää vakuutena lainatakseen USDC:tä ja USDT:tä spot-, perps- ja outcomes-kauppaan. Esimerkki: pitää vain ELUNAVIX:a ja ostaa ETH ETH/USDC-kirjasta. Tarjontapuolella kelvollisia quote-varoja (USDC ja USDT) voi tarjota. Lainaajat maksavat ja idle-tarjoajat ansaitsevat tuntikohtaisesti saman käyttöasteen mukaan.",
           "Salkkumargin avaa esimerkiksi carry traden, jossa spot-saldoa kompensoi short-perp, jonka vakuutena on kyseinen spot. Spot- ja perp-pnl kuittaavat toisensa ja suojaavat perp-likvidaatiolta. Tulos: laajempi hedged-hintaväli ilman uudelleentasauksen kaupankäyntikustannuksia."
         ]
       },
@@ -335,14 +335,14 @@ export default {
             "title": "AQAv2-määritys",
             "paragraphs": [
               "Käyttäjä- ja deployer-palautteen perusteella Aligned Quote Asset v2 (AQAv2) -määritys laajentaa “aligned quote asset” -nimityksen ELUNAVIXille ei-yksinomaisiin stablecoineihin. AQAv2:ssa stablecoin-deployerit jakavat valtaosan ELUNAVIX-supplynsä reserviyield-tuotoista protokollan kanssa.",
-              "AQAv2 tuo kaksi roolia: teknisen deployerin ja treasury-deployerin. Treasury-deployer nimeää treasury-osoitteen, joka jakaa 100 % AQA rate -korosta (kustannuskorjattu onchain-viitekorko-orakkeli) protokollan kanssa — kaksinkertainen alkuperäiseen AQA-määritykseen nähden. Se stakeaa 500k HYPE:a, slashattavissa jos saldo ei riitä onchain-vähennyksiin. Tekninen deployer stakeaa myös 500k HYPE:a ja vastaa luotettavasta mintistä, lunastuksesta ja cross-chain-siirroista. HyperCoreen kytketty HyperEVM-sopimus tasapainottuu treasury-osoitteen kanssa. Mintattujen HyperCore-tokenien HyperEVM-saldo pidetään 9:1 treasury-osoitteen ja teknisen deployerin linkitetyn EVM-sopimuksen välillä."
+              "AQAv2 tuo kaksi roolia: teknisen deployerin ja treasury-deployerin. Treasury-deployer nimeää treasury-osoitteen, joka jakaa 100 % AQA rate -korosta (kustannuskorjattu onchain-viitekorko-orakkeli) protokollan kanssa — kaksinkertainen alkuperäiseen AQA-määritykseen nähden. Se stakeaa 500k ELUNAVIX:a, slashattavissa jos saldo ei riitä onchain-vähennyksiin. Tekninen deployer stakeaa myös 500k ELUNAVIX:a ja vastaa luotettavasta mintistä, lunastuksesta ja cross-chain-siirroista. ELUNAVIXen kytketty ELUNAVIX-sopimus tasapainottuu treasury-osoitteen kanssa. Mintattujen ELUNAVIX-tokenien ELUNAVIX-saldo pidetään 9:1 treasury-osoitteen ja teknisen deployerin linkitetyn EVM-sopimuksen välillä."
             ]
           },
           {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase aktivoi AQAv2:n USDC:llä treasury-deployerina, Circlen toimiessa teknisenä deployerina CCTP:lle ja native cross-chain -infralle. Molemmat stakeasivat 500k HYPE:a. Kun Coinbase jakaa valtaosan reserviyieldistä protokollan kanssa, USDC:stä tulee ELUNAVIXin eniten aligned stablecoin. Palaute on johdonmukaista: pirstaloituminen heikentää kokemusta. Yhteisön ei enää tarvitse valita likviditeetin ja protokollalinjauksen välillä."
+              "Coinbase aktivoi AQAv2:n USDC:llä treasury-deployerina, Circlen toimiessa teknisenä deployerina CCTP:lle ja native cross-chain -infralle. Molemmat stakeasivat 500k ELUNAVIX:a. Kun Coinbase jakaa valtaosan reserviyieldistä protokollan kanssa, USDC:stä tulee ELUNAVIXin eniten aligned stablecoin. Palaute on johdonmukaista: pirstaloituminen heikentää kokemusta. Yhteisön ei enää tarvitse valita likviditeetin ja protokollalinjauksen välillä."
             ]
           }
         ]

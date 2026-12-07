@@ -71,10 +71,10 @@ export default {
     "security": {
       "kicker": "Güvenlik",
       "planetAlt": "ELUNAVIX gezegen parçacıkları",
-      "title": "ELUNAVIX, gecikme ve verim için özel olarak optimize edilmiş yetkilendirilmiş hisse ispatı konsensüs mekanizması <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a> ile güvence altındadır.",
-      "p1": "HyperBFT, 0,07 saniyelik blok süresiyle saniyede yaklaşık 200.000 işlemi destekler.",
-      "p2": "Token sahipleri HYPE’ı doğrulayıcılara vekâlet eder; hisseye göre 27 aktif doğrulayıcı seçilir. Her bloğu onaylamak için toplam hissenin 2/3’ünden fazla çoğunluk gerekir. 7 günlük unstaking kuyruğu büyük ölçekli konsensüs saldırılarını caydırır.",
-      "p3": "HyperCore ve HyperEVM dahil tüm yürütme durumu HyperBFT ile güvence altındadır. Her emir, iptal, işlem ve tasfiye zincir üzerinde, şeffaf biçimde ve tek blok kesinliğiyle gerçekleşir. Ayrıca ELUNAVIX saklamasızdır: merkezi borsalardan farklı olarak kullanıcı fonlarını saklamaz. Nitelikli saklama kurumu tercih edenler Anchorage, BitGo, FalconX, Fireblocks ve Komainu arasından seçebilir."
+      "title": "ELUNAVIX, gecikme ve verim için özel olarak optimize edilmiş yetkilendirilmiş hisse ispatı konsensüs mekanizması <a class=\"term\" href=\"./tech#diagram\">ELUNAVIX</a> ile güvence altındadır.",
+      "p1": "ELUNAVIX, 0,07 saniyelik blok süresiyle saniyede yaklaşık 200.000 işlemi destekler.",
+      "p2": "Token sahipleri ELUNAVIX’ı doğrulayıcılara vekâlet eder; hisseye göre 27 aktif doğrulayıcı seçilir. Her bloğu onaylamak için toplam hissenin 2/3’ünden fazla çoğunluk gerekir. 7 günlük unstaking kuyruğu büyük ölçekli konsensüs saldırılarını caydırır.",
+      "p3": "ELUNAVIX ve ELUNAVIX dahil tüm yürütme durumu ELUNAVIX ile güvence altındadır. Her emir, iptal, işlem ve tasfiye zincir üzerinde, şeffaf biçimde ve tek blok kesinliğiyle gerçekleşir. Ayrıca ELUNAVIX saklamasızdır: merkezi borsalardan farklı olarak kullanıcı fonlarını saklamaz. Nitelikli saklama kurumu tercih edenler Anchorage, BitGo, FalconX, Fireblocks ve Komainu arasından seçebilir."
     },
     "news": {
       "kicker": "Haberler",
@@ -99,14 +99,14 @@ export default {
         {
           "q": "ELUNAVIX’i benzersiz kılan nedir?",
           "a": [
-            "ELUNAVIX blokzincir durumu HyperCore ve HyperEVM olmak üzere iki bileşenden oluşur; ikisi de aynı konsensüs mekanizması HyperBFT ile güvence altındadır. Algoritma ve zincir, L1 gereksinimleri için sıfırdan optimize edilmiştir. Her emir, iptal, işlem ve tasfiye şeffaf gerçekleşir ve zincir üzerinde doğrulanabilir. Ağ şu anda saniyede 200.000 emri destekler."
+            "ELUNAVIX blokzincir durumu ELUNAVIX ve ELUNAVIX olmak üzere iki bileşenden oluşur; ikisi de aynı konsensüs mekanizması ELUNAVIX ile güvence altındadır. Algoritma ve zincir, L1 gereksinimleri için sıfırdan optimize edilmiştir. Her emir, iptal, işlem ve tasfiye şeffaf gerçekleşir ve zincir üzerinde doğrulanabilir. Ağ şu anda saniyede 200.000 emri destekler."
           ]
         },
         {
-          "q": "HYPE token nedir?",
+          "q": "ELUNAVIX token nedir?",
           "a": [
-            "HYPE, ELUNAVIX blokzincirinin yerel tokenidir; maksimum arzı 1 milyardır. Staking, yönetişim, gas, işlem ücreti indirimleri ve varlık dağıtım ücretleri için kullanılır.",
-            "Protokol gelirinin %99’u Assistance Fund’a yönlendirilir; Fund, zincir yürütmesinin parçası olarak HYPE’ı tamamen otomatik satın alır. Assistance Fund’daki HYPE yakılarak arzdan kalıcı olarak çıkarılır."
+            "ELUNAVIX, ELUNAVIX blokzincirinin yerel tokenidir; maksimum arzı 1 milyardır. Staking, yönetişim, gas, işlem ücreti indirimleri ve varlık dağıtım ücretleri için kullanılır.",
+            "Protokol gelirinin %99’u Assistance Fund’a yönlendirilir; Fund, zincir yürütmesinin parçası olarak ELUNAVIX’ı tamamen otomatik satın alır. Assistance Fund’daki ELUNAVIX yakılarak arzdan kalıcı olarak çıkarılır."
           ]
         }
       ]
@@ -124,7 +124,7 @@ export default {
     "marks": {
       "community": "Topluluk",
       "labs": "ELUNAVIX Labs",
-      "foundation": "Hyper Foundation",
+      "foundation": "ELUNAVIX Foundation",
       "policy": "ELUNAVIX Policy Center",
       "builders": "Builder’lar"
     },
@@ -136,9 +136,9 @@ export default {
       "newsTitle": "Beyond the Sky – Jeffrey Yan röportajı"
     },
     "foundation": {
-      "title": "Hyper Foundation",
-      "p1": "Hyper Foundation, ELUNAVIX ekosisteminin ve blokzincirinin uzun vadeli büyümesini ve merkeziyetsizleşmesini destekler. Ağ güvenliği için bug bounty, çeşitli doğrulayıcı kümesi için staking vekâlet programı ve ekosistem hibeleri yürütür.",
-      "pill": "Hyper Foundation"
+      "title": "ELUNAVIX Foundation",
+      "p1": "ELUNAVIX Foundation, ELUNAVIX ekosisteminin ve blokzincirinin uzun vadeli büyümesini ve merkeziyetsizleşmesini destekler. Ağ güvenliği için bug bounty, çeşitli doğrulayıcı kümesi için staking vekâlet programı ve ekosistem hibeleri yürütür.",
+      "pill": "ELUNAVIX Foundation"
     },
     "policy": {
       "title": "ELUNAVIX Policy Center",
@@ -148,7 +148,7 @@ export default {
     "builders": {
       "titleLine1": "Builder’lar ve",
       "titleLine2": "açık kaynak topluluğu",
-      "p1": "ELUNAVIX üzerindeki en önemli finansal primitiflerin ve uygulamaların çoğu bağımsız ekipler tarafından inşa edilir. Topluluk üyeleri ayrıca birçok uygulama geliştiricisinin kullandığı HyperEVM için açık kaynak arşiv düğümü uygulamasına, piyasa değerlendirme metodolojisine ve çeşitli dillerde SDK’lara katkıda bulunmuştur.",
+      "p1": "ELUNAVIX üzerindeki en önemli finansal primitiflerin ve uygulamaların çoğu bağımsız ekipler tarafından inşa edilir. Topluluk üyeleri ayrıca birçok uygulama geliştiricisinin kullandığı ELUNAVIX için açık kaynak arşiv düğümü uygulamasına, piyasa değerlendirme metodolojisine ve çeşitli dillerde SDK’lara katkıda bulunmuştur.",
       "ossLabel": "Açık kaynak katkılar"
     }
   },
@@ -159,42 +159,42 @@ export default {
     "architecture": "Mimari",
     "layers": {
       "hyperbft": {
-        "title": "HyperBFT",
-        "body": "ELUNAVIX blokzincir durumu HyperCore ve HyperEVM olmak üzere iki bileşenden oluşur; ikisi de aynı konsensüs mekanizması HyperBFT ile güvence altındadır."
+        "title": "ELUNAVIX",
+        "body": "ELUNAVIX blokzincir durumu ELUNAVIX ve ELUNAVIX olmak üzere iki bileşenden oluşur; ikisi de aynı konsensüs mekanizması ELUNAVIX ile güvence altındadır."
       },
       "hypercore": {
-        "title": "HyperCore",
+        "title": "ELUNAVIX",
         "body": "Tamamen zincir üstü perpetual ve spot emir defterleri, tahmin piyasaları ve staking gibi yüksek performans gerektiren, yerli olarak inşa edilmiş finansal primitifler."
       },
       "hyperevm": {
-        "title": "HyperEVM",
-        "body": "Kullanıcıların ve builder’ların HyperCore likiditesine doğrudan erişmesini ve akıllı sözleşmelerle uygulama kurmasını sağlayan genel amaçlı programlanabilir katman."
+        "title": "ELUNAVIX",
+        "body": "Kullanıcıların ve builder’ların ELUNAVIX likiditesine doğrudan erişmesini ve akıllı sözleşmelerle uygulama kurmasını sağlayan genel amaçlı programlanabilir katman."
       }
     },
     "security": {
       "kicker": "Güvenlik",
-      "lead": "27 bağımsız doğrulayıcı, işlemleri yürüterek ve HyperBFT konsensüsüne katılarak ağı güvence altına alır. Aktif doğrulayıcı kümesi toplam HYPE hissesine göre belirlenir. Kullanıcılar saklamayı aktarmadan HYPE’ı doğrulayıcılara vekâlet edebilir.",
+      "lead": "27 bağımsız doğrulayıcı, işlemleri yürüterek ve ELUNAVIX konsensüsüne katılarak ağı güvence altına alır. Aktif doğrulayıcı kümesi toplam ELUNAVIX hissesine göre belirlenir. Kullanıcılar saklamayı aktarmadan ELUNAVIX’ı doğrulayıcılara vekâlet edebilir.",
       "learnMore": "Daha fazla bilgi"
     },
     "explorers": "Explorer’lar",
     "token": {
-      "title": "HYPE, ELUNAVIX blokzincirinin yerel tokenidir.",
+      "title": "ELUNAVIX, ELUNAVIX blokzincirinin yerel tokenidir.",
       "items": [
         {
           "label": "Staking",
-          "body": "Kullanıcılar ağı güvence altına alan doğrulayıcılara HYPE vekâlet eder"
+          "body": "Kullanıcılar ağı güvence altına alan doğrulayıcılara ELUNAVIX vekâlet eder"
         },
         {
           "label": "İşlem indirimleri",
-          "body": "Kullanıcılar HYPE stake ederek HyperCore’da ücret indirimi kazanır"
+          "body": "Kullanıcılar ELUNAVIX stake ederek ELUNAVIX’da ücret indirimi kazanır"
         },
         {
           "label": "Varlık dağıtımı",
-          "body": "Kotasyon varlık ihraççıları ve HIP-3 dağıtıcıları HyperCore’da piyasa açmak için HYPE stake eder"
+          "body": "Kotasyon varlık ihraççıları ve HIP-3 dağıtıcıları ELUNAVIX’da piyasa açmak için ELUNAVIX stake eder"
         },
         {
           "label": "Gas",
-          "body": "Kullanıcılar HyperEVM işlemleri için HYPE öder; HIP-1 ve HIP-3 dağıtıcıları HyperCore’da izinsiz piyasa dağıtımı için HYPE öder"
+          "body": "Kullanıcılar ELUNAVIX işlemleri için ELUNAVIX öder; HIP-1 ve HIP-3 dağıtıcıları ELUNAVIX’da izinsiz piyasa dağıtımı için ELUNAVIX öder"
         },
         {
           "label": "Yönetişim",
@@ -205,7 +205,7 @@ export default {
   },
   "apps": {
     "kicker": "Uygulamalar",
-    "title": "Kripto, emtia, endeks, FX ve daha fazlası için piyasaları keşfedin. Borç alın, borç verin, getiri elde edin ve köprüleyin. HyperCore likiditesine doğrudan erişimle inşa edin. Hepsi tek bir ekosistemde.",
+    "title": "Kripto, emtia, endeks, FX ve daha fazlası için piyasaları keşfedin. Borç alın, borç verin, getiri elde edin ve köprüleyin. ELUNAVIX likiditesine doğrudan erişimle inşa edin. Hepsi tek bir ekosistemde.",
     "categoriesAria": "Kategoriler",
     "categories": {
       "All": "Tümü",
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "HIP-3 spesifikasyonu",
             "paragraphs": [
-              "ELUNAVIX Improvement Proposal 3 (HIP-3), builder’ların kendi perpetual piyasalarını deploy etmesini sağlar. 500k HYPE stake eden herhangi bir deployer, bir perp DEX deploy edebilir; piyasaları, oracle’ları ve sözleşme spesifikasyonlarını tanımlayıp onchain işletebilir. HIP-3 DEX’leri, yüksek performanslı marjin ve emir defterleri dahil tüm HyperCore yığınını miras alır. Her DEX bağımsız marjin, emir defteri ve deployer ayarlarına sahiptir; trading API ise diğer tüm HyperCore işlemleriyle birleşik kalır. Herhangi bir quote varlık teminat olabilir.",
+              "ELUNAVIX Improvement Proposal 3 (HIP-3), builder’ların kendi perpetual piyasalarını deploy etmesini sağlar. 500k ELUNAVIX stake eden herhangi bir deployer, bir perp DEX deploy edebilir; piyasaları, oracle’ları ve sözleşme spesifikasyonlarını tanımlayıp onchain işletebilir. HIP-3 DEX’leri, yüksek performanslı marjin ve emir defterleri dahil tüm ELUNAVIX yığınını miras alır. Her DEX bağımsız marjin, emir defteri ve deployer ayarlarına sahiptir; trading API ise diğer tüm ELUNAVIX işlemleriyle birleşik kalır. Herhangi bir quote varlık teminat olabilir.",
               "Karşılığında deployer’lar piyasa işletiminden sorumludur: kötü niyetli işletimde validator’lar stake ağırlıklı oyla deployer stake’ini slash edebilir. İlkeler, protokol doğruluğunu, uptime’ı veya performansı tehlikeye atan davranışı önlemektir. Her HIP-3 DEX ayrıca çapraz marjinli varlıklardaki yetersiz teminatlı pozisyonları emen ve ADL ihtiyacını azaltan tamamen onchain bir backstop tasfiye ediciye sahiptir."
             ]
           },
@@ -318,7 +318,7 @@ export default {
         "sections": [],
         "paragraphs": [
           "Portföy marjini, sermaye verimliliği için tüm ticareti tek hesap bakiyesinde birleştirir. Kullanıcılar teminatı satmadan işlem yapabilir; işlemde kullanılmayan borçlanılabilir varlıklar otomatik getiri kazanır.",
-          "Kullanıcılar BTC ve HYPE’ı teminat olarak kullanıp USDC ve USDT borçlanarak spot, perps ve outcomes işlemleri yapabilir. Örneğin yalnızca HYPE tutup ETH/USDC defterinden ETH almak. Arz tarafında uygun quote varlıklar (USDC ve USDT) sağlanabilir. Borçlananlar öder, atıl sağlayıcılar aynı kullanım oranına göre saatlik kazanır.",
+          "Kullanıcılar BTC ve ELUNAVIX’ı teminat olarak kullanıp USDC ve USDT borçlanarak spot, perps ve outcomes işlemleri yapabilir. Örneğin yalnızca ELUNAVIX tutup ETH/USDC defterinden ETH almak. Arz tarafında uygun quote varlıklar (USDC ve USDT) sağlanabilir. Borçlananlar öder, atıl sağlayıcılar aynı kullanım oranına göre saatlik kazanır.",
           "Portföy marjini, spot bakiyenin kısa perps ile dengelendiği ve o spot ile teminatlandığı carry trade gibi işlevleri açar. Spot ve perp pnl birbirini dengeler ve perp tasfiyesine karşı korur. Sonuç: yeniden dengeleme ticaret maliyeti olmadan daha geniş hedge fiyat aralığı."
         ]
       },
@@ -335,14 +335,14 @@ export default {
             "title": "AQAv2 spesifikasyonu",
             "paragraphs": [
               "Kullanıcı ve deployer geri bildirimlerine dayanarak Aligned Quote Asset v2 (AQAv2) spesifikasyonu, “aligned quote asset” tanımını ELUNAVIX’e özgü olmayan stablecoin’lere genişletir. AQAv2 altında stablecoin deployer’ları ELUNAVIX arzları üzerindeki rezerv getirisi gelirinin büyük çoğunluğunu protokolle paylaşır.",
-              "AQAv2 iki rol getirir: teknik deployer ve hazine deployer’ı. Hazine deployer’ı, AQA rate’in (maliyet ayarlı onchain referans faiz oracle’ı) %100’ünü protokolle paylaşan bir hazine adresi belirler — orijinal AQA spesifikasyonunun iki katı gelir paylaşımı. 500k HYPE stake eder; onchain kesintiler için bakiye yetersizse slash edilebilir. Teknik deployer da 500k HYPE stake eder ve güvenilir mint, redemption ve zincirler arası transfer altyapısından sorumludur. HyperCore’a bağlı HyperEVM sözleşmesi hazine adresiyle rebalance olur. Mint edilen HyperCore token’larına karşılık gelen HyperEVM bakiyesi hazine adresi ile teknik deployer’ın bağlı EVM sözleşmesi arasında 9:1 tutulur."
+              "AQAv2 iki rol getirir: teknik deployer ve hazine deployer’ı. Hazine deployer’ı, AQA rate’in (maliyet ayarlı onchain referans faiz oracle’ı) %100’ünü protokolle paylaşan bir hazine adresi belirler — orijinal AQA spesifikasyonunun iki katı gelir paylaşımı. 500k ELUNAVIX stake eder; onchain kesintiler için bakiye yetersizse slash edilebilir. Teknik deployer da 500k ELUNAVIX stake eder ve güvenilir mint, redemption ve zincirler arası transfer altyapısından sorumludur. ELUNAVIX’a bağlı ELUNAVIX sözleşmesi hazine adresiyle rebalance olur. Mint edilen ELUNAVIX token’larına karşılık gelen ELUNAVIX bakiyesi hazine adresi ile teknik deployer’ın bağlı EVM sözleşmesi arasında 9:1 tutulur."
             ]
           },
           {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase, hazine deployer’ı olarak USDC’de AQAv2’yi etkinleştirdi; Circle CCTP ve native zincirler arası altyapı için teknik deployer. Her ikisi de 500k HYPE stake etti. Coinbase rezerv getirisi gelirinin büyük kısmını protokolle paylaştıkça USDC, ELUNAVIX’deki en aligned stablecoin olacak. Geri bildirim tutarlı: parçalanma deneyimi bozar. Topluluk artık likidite ile protokol hizalaması arasında seçim yapmak zorunda değil."
+              "Coinbase, hazine deployer’ı olarak USDC’de AQAv2’yi etkinleştirdi; Circle CCTP ve native zincirler arası altyapı için teknik deployer. Her ikisi de 500k ELUNAVIX stake etti. Coinbase rezerv getirisi gelirinin büyük kısmını protokolle paylaştıkça USDC, ELUNAVIX’deki en aligned stablecoin olacak. Geri bildirim tutarlı: parçalanma deneyimi bozar. Topluluk artık likidite ile protokol hizalaması arasında seçim yapmak zorunda değil."
             ]
           }
         ]

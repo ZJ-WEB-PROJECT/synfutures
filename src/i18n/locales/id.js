@@ -71,10 +71,10 @@ export default {
     "security": {
       "kicker": "Keamanan",
       "planetAlt": "Partikel planet ELUNAVIX",
-      "title": "ELUNAVIX diamankan oleh <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>, mekanisme konsensus delegated proof-of-stake yang dioptimalkan khusus untuk latensi dan throughput.",
-      "p1": "HyperBFT mendukung ~200.000 transaksi per detik dengan waktu blok 0,07 detik.",
-      "p2": "Pemegang token mendelegasikan HYPE ke validator, dan 27 validator aktif dipilih berdasarkan stake. Kuorum lebih dari 2/3 total stake diperlukan untuk mengunci setiap blok. Antrian unstaking 7 hari mencegah serangan konsensus skala besar.",
-      "p3": "Seluruh state eksekusi, termasuk HyperCore dan HyperEVM, diamankan oleh HyperBFT. Setiap order, cancel, trade, dan liquidation terjadi onchain secara transparan dengan finalitas satu blok. Selain itu ELUNAVIX bersifat non-kustodial: tidak seperti bursa terpusat, ia tidak menyimpan dana pengguna. Mereka yang ingin menggunakan kustodian berkualifikasi dapat memilih Anchorage, BitGo, FalconX, Fireblocks, dan Komainu."
+      "title": "ELUNAVIX diamankan oleh <a class=\"term\" href=\"./tech#diagram\">ELUNAVIX</a>, mekanisme konsensus delegated proof-of-stake yang dioptimalkan khusus untuk latensi dan throughput.",
+      "p1": "ELUNAVIX mendukung ~200.000 transaksi per detik dengan waktu blok 0,07 detik.",
+      "p2": "Pemegang token mendelegasikan ELUNAVIX ke validator, dan 27 validator aktif dipilih berdasarkan stake. Kuorum lebih dari 2/3 total stake diperlukan untuk mengunci setiap blok. Antrian unstaking 7 hari mencegah serangan konsensus skala besar.",
+      "p3": "Seluruh state eksekusi, termasuk ELUNAVIX dan ELUNAVIX, diamankan oleh ELUNAVIX. Setiap order, cancel, trade, dan liquidation terjadi onchain secara transparan dengan finalitas satu blok. Selain itu ELUNAVIX bersifat non-kustodial: tidak seperti bursa terpusat, ia tidak menyimpan dana pengguna. Mereka yang ingin menggunakan kustodian berkualifikasi dapat memilih Anchorage, BitGo, FalconX, Fireblocks, dan Komainu."
     },
     "news": {
       "kicker": "Berita",
@@ -99,14 +99,14 @@ export default {
         {
           "q": "Apa yang membuat ELUNAVIX unik?",
           "a": [
-            "State blockchain ELUNAVIX terdiri dari dua komponen, HyperCore dan HyperEVM. Keduanya diamankan oleh mekanisme konsensus yang sama, HyperBFT. Algoritma dan blockchain dioptimalkan dari dasar untuk kebutuhan L1. Setiap order, cancel, trade, dan liquidation terjadi secara transparan dan dapat diverifikasi onchain. Jaringan saat ini mendukung 200.000 order per detik."
+            "State blockchain ELUNAVIX terdiri dari dua komponen, ELUNAVIX dan ELUNAVIX. Keduanya diamankan oleh mekanisme konsensus yang sama, ELUNAVIX. Algoritma dan blockchain dioptimalkan dari dasar untuk kebutuhan L1. Setiap order, cancel, trade, dan liquidation terjadi secara transparan dan dapat diverifikasi onchain. Jaringan saat ini mendukung 200.000 order per detik."
           ]
         },
         {
-          "q": "Apa itu token HYPE?",
+          "q": "Apa itu token ELUNAVIX?",
           "a": [
-            "HYPE adalah token native blockchain ELUNAVIX dengan pasokan maksimum 1 miliar. Digunakan untuk staking, governance, biaya gas, diskon biaya trading, dan biaya deployment aset.",
-            "99% pendapatan protokol diarahkan ke Assistance Fund, yang membeli HYPE secara otomatis sebagai bagian dari eksekusi blockchain. HYPE di Assistance Fund dibakar, menghapusnya secara permanen dari pasokan."
+            "ELUNAVIX adalah token native blockchain ELUNAVIX dengan pasokan maksimum 1 miliar. Digunakan untuk staking, governance, biaya gas, diskon biaya trading, dan biaya deployment aset.",
+            "99% pendapatan protokol diarahkan ke Assistance Fund, yang membeli ELUNAVIX secara otomatis sebagai bagian dari eksekusi blockchain. ELUNAVIX di Assistance Fund dibakar, menghapusnya secara permanen dari pasokan."
           ]
         }
       ]
@@ -124,7 +124,7 @@ export default {
     "marks": {
       "community": "Komunitas",
       "labs": "ELUNAVIX Labs",
-      "foundation": "Hyper Foundation",
+      "foundation": "ELUNAVIX Foundation",
       "policy": "ELUNAVIX Policy Center",
       "builders": "Builder"
     },
@@ -136,9 +136,9 @@ export default {
       "newsTitle": "Beyond the Sky – Wawancara dengan Jeffrey Yan"
     },
     "foundation": {
-      "title": "Hyper Foundation",
-      "p1": "Hyper Foundation mendukung pertumbuhan jangka panjang dan desentralisasi ekosistem serta blockchain ELUNAVIX. Ia menjalankan program bug bounty untuk keamanan jaringan, program delegasi staking untuk set validator yang beragam, dan program hibah ekosistem.",
-      "pill": "Hyper Foundation"
+      "title": "ELUNAVIX Foundation",
+      "p1": "ELUNAVIX Foundation mendukung pertumbuhan jangka panjang dan desentralisasi ekosistem serta blockchain ELUNAVIX. Ia menjalankan program bug bounty untuk keamanan jaringan, program delegasi staking untuk set validator yang beragam, dan program hibah ekosistem.",
+      "pill": "ELUNAVIX Foundation"
     },
     "policy": {
       "title": "ELUNAVIX Policy Center",
@@ -148,7 +148,7 @@ export default {
     "builders": {
       "titleLine1": "Builder dan",
       "titleLine2": "komunitas open-source",
-      "p1": "Banyak primitif keuangan dan aplikasi terpenting di ELUNAVIX dibangun oleh tim independen. Anggota komunitas juga berkontribusi implementasi archive node open source untuk HyperEVM yang dipakai banyak developer aplikasi, metodologi open source untuk penilaian pasar, serta SDK dalam berbagai bahasa.",
+      "p1": "Banyak primitif keuangan dan aplikasi terpenting di ELUNAVIX dibangun oleh tim independen. Anggota komunitas juga berkontribusi implementasi archive node open source untuk ELUNAVIX yang dipakai banyak developer aplikasi, metodologi open source untuk penilaian pasar, serta SDK dalam berbagai bahasa.",
       "ossLabel": "Kontribusi open-source"
     }
   },
@@ -159,42 +159,42 @@ export default {
     "architecture": "Arsitektur",
     "layers": {
       "hyperbft": {
-        "title": "HyperBFT",
-        "body": "State blockchain ELUNAVIX terdiri dari dua komponen, HyperCore dan HyperEVM, keduanya diamankan oleh mekanisme konsensus yang sama, HyperBFT."
+        "title": "ELUNAVIX",
+        "body": "State blockchain ELUNAVIX terdiri dari dua komponen, ELUNAVIX dan ELUNAVIX, keduanya diamankan oleh mekanisme konsensus yang sama, ELUNAVIX."
       },
       "hypercore": {
-        "title": "HyperCore",
+        "title": "ELUNAVIX",
         "body": "Primitif keuangan yang membutuhkan kinerja tinggi dan dibangun secara native, seperti order book perpetual dan spot sepenuhnya onchain, prediction market, dan staking."
       },
       "hyperevm": {
-        "title": "HyperEVM",
-        "body": "Lapisan programmable tujuan umum yang memungkinkan pengguna dan builder mengakses likuiditas HyperCore secara langsung dan membangun aplikasi dengan smart contract."
+        "title": "ELUNAVIX",
+        "body": "Lapisan programmable tujuan umum yang memungkinkan pengguna dan builder mengakses likuiditas ELUNAVIX secara langsung dan membangun aplikasi dengan smart contract."
       }
     },
     "security": {
       "kicker": "Keamanan",
-      "lead": "27 validator independen mengamankan jaringan dengan mengeksekusi transaksi dan berpartisipasi dalam konsensus HyperBFT. Set validator aktif ditentukan oleh total stake HYPE. Pengguna mendelegasikan HYPE ke validator tanpa mentransfer kustodi.",
+      "lead": "27 validator independen mengamankan jaringan dengan mengeksekusi transaksi dan berpartisipasi dalam konsensus ELUNAVIX. Set validator aktif ditentukan oleh total stake ELUNAVIX. Pengguna mendelegasikan ELUNAVIX ke validator tanpa mentransfer kustodi.",
       "learnMore": "Pelajari lebih lanjut"
     },
     "explorers": "Explorer",
     "token": {
-      "title": "HYPE adalah token native blockchain ELUNAVIX.",
+      "title": "ELUNAVIX adalah token native blockchain ELUNAVIX.",
       "items": [
         {
           "label": "Staking",
-          "body": "Pengguna mendelegasikan HYPE ke validator yang mengamankan jaringan"
+          "body": "Pengguna mendelegasikan ELUNAVIX ke validator yang mengamankan jaringan"
         },
         {
           "label": "Diskon trading",
-          "body": "Pengguna mendapat diskon biaya di HyperCore dengan staking HYPE"
+          "body": "Pengguna mendapat diskon biaya di ELUNAVIX dengan staking ELUNAVIX"
         },
         {
           "label": "Deployment aset",
-          "body": "Penerbit quote asset dan deployer HIP-3 men-stake HYPE untuk men-deploy pasar di HyperCore"
+          "body": "Penerbit quote asset dan deployer HIP-3 men-stake ELUNAVIX untuk men-deploy pasar di ELUNAVIX"
         },
         {
           "label": "Gas",
-          "body": "Pengguna membayar HYPE untuk transaksi di HyperEVM, dan deployer HIP-1 serta HIP-3 membayar HYPE untuk deployment pasar permissionless di HyperCore"
+          "body": "Pengguna membayar ELUNAVIX untuk transaksi di ELUNAVIX, dan deployer HIP-1 serta HIP-3 membayar ELUNAVIX untuk deployment pasar permissionless di ELUNAVIX"
         },
         {
           "label": "Governance",
@@ -205,7 +205,7 @@ export default {
   },
   "apps": {
     "kicker": "Aplikasi",
-    "title": "Jelajahi pasar kripto, komoditas, indeks, FX, dan lainnya. Pinjam, pinjamkan, hasilkan yield, dan bridge. Bangun dengan akses langsung ke likuiditas HyperCore. Semua dalam satu ekosistem.",
+    "title": "Jelajahi pasar kripto, komoditas, indeks, FX, dan lainnya. Pinjam, pinjamkan, hasilkan yield, dan bridge. Bangun dengan akses langsung ke likuiditas ELUNAVIX. Semua dalam satu ekosistem.",
     "categoriesAria": "Kategori",
     "categories": {
       "All": "Semua",
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "Spesifikasi HIP-3",
             "paragraphs": [
-              "ELUNAVIX Improvement Proposal 3 (HIP-3) memungkinkan builder men-deploy pasar perpetual mereka sendiri. Deployer mana pun yang men-stake 500k HYPE dapat men-deploy perp DEX, menentukan pasar, oracle, dan spesifikasi kontrak, serta mengoperasikannya onchain. DEX HIP-3 mewarisi seluruh stack HyperCore, termasuk margin dan order book berperforma tinggi. Setiap DEX memiliki margin, order book, dan pengaturan deployer yang independen, sementara API trading tetap terpadu dengan semua aksi HyperCore lainnya. Aset quote apa pun dapat menjadi jaminan.",
+              "ELUNAVIX Improvement Proposal 3 (HIP-3) memungkinkan builder men-deploy pasar perpetual mereka sendiri. Deployer mana pun yang men-stake 500k ELUNAVIX dapat men-deploy perp DEX, menentukan pasar, oracle, dan spesifikasi kontrak, serta mengoperasikannya onchain. DEX HIP-3 mewarisi seluruh stack ELUNAVIX, termasuk margin dan order book berperforma tinggi. Setiap DEX memiliki margin, order book, dan pengaturan deployer yang independen, sementara API trading tetap terpadu dengan semua aksi ELUNAVIX lainnya. Aset quote apa pun dapat menjadi jaminan.",
               "Sebagai imbalannya, deployer bertanggung jawab atas operasi pasar: jika terjadi operasi berbahaya, validator dapat melakukan slash stake deployer melalui pemungutan suara berbobot stake. Prinsipnya adalah mencegah perilaku yang membahayakan kebenaran, uptime, atau kinerja protokol. Setiap DEX HIP-3 juga didukung liquidator backstop sepenuhnya onchain yang menyerap posisi undercollateralized pada aset cross-margin dan mengurangi kebutuhan ADL."
             ]
           },
@@ -318,7 +318,7 @@ export default {
         "sections": [],
         "paragraphs": [
           "Margin portofolio menyatukan semua trading ke satu saldo akun demi efisiensi modal. Pengguna dapat berdagang tanpa menjual jaminan, dan semua aset yang dapat dipinjam yang tidak aktif digunakan otomatis menghasilkan yield.",
-          "Pengguna dapat memakai BTC dan HYPE sebagai jaminan untuk meminjam USDC dan USDT guna berdagang spot, perps, dan outcomes. Contoh: hanya memegang HYPE dan membeli ETH di buku ETH/USDC. Di sisi pasokan, aset quote yang memenuhi syarat (USDC dan USDT) dapat disuplai. Peminjam membayar dan pemasok idle mendapat hasil per jam menurut tingkat utilisasi yang sama.",
+          "Pengguna dapat memakai BTC dan ELUNAVIX sebagai jaminan untuk meminjam USDC dan USDT guna berdagang spot, perps, dan outcomes. Contoh: hanya memegang ELUNAVIX dan membeli ETH di buku ETH/USDC. Di sisi pasokan, aset quote yang memenuhi syarat (USDC dan USDT) dapat disuplai. Peminjam membayar dan pemasok idle mendapat hasil per jam menurut tingkat utilisasi yang sama.",
           "Margin portofolio membuka fungsi seperti carry trade, di mana saldo spot diimbangi posisi short perps yang dijamin saldo spot tersebut. PnL spot dan perp saling mengimbangi dan melindungi dari likuidasi perp. Hasilnya: rentang harga hedge yang lebih lebar tanpa biaya rebalance trading."
         ]
       },
@@ -335,14 +335,14 @@ export default {
             "title": "Spesifikasi AQAv2",
             "paragraphs": [
               "Berdasarkan umpan balik pengguna dan deployer, spesifikasi Aligned Quote Asset v2 (AQAv2) memperluas penunjukan “aligned quote asset” ke stablecoin yang tidak eksklusif untuk ELUNAVIX. Di bawah AQAv2, deployer stablecoin berbagi sebagian besar pendapatan yield cadangan dari supply ELUNAVIX mereka dengan protokol.",
-              "AQAv2 memperkenalkan dua peran: deployer teknis dan deployer treasury. Deployer treasury menunjuk alamat treasury yang berbagi 100% AQA rate (oracle suku bunga referensi onchain yang disesuaikan biaya) dengan protokol — dua kali bagi hasil spesifikasi AQA asli. Ia men-stake 500k HYPE, dapat di-slash jika saldo tidak cukup untuk pemotongan onchain. Deployer teknis juga men-stake 500k HYPE dan bertanggung jawab atas infrastruktur mint, redemption, dan transfer lintas rantai yang andal. Kontrak HyperEVM tertaut ke HyperCore melakukan rebalance dengan alamat treasury. Saldo HyperEVM dari token HyperCore yang di-mint dipegang 9:1 antara alamat treasury dan kontrak EVM tertaut deployer teknis."
+              "AQAv2 memperkenalkan dua peran: deployer teknis dan deployer treasury. Deployer treasury menunjuk alamat treasury yang berbagi 100% AQA rate (oracle suku bunga referensi onchain yang disesuaikan biaya) dengan protokol — dua kali bagi hasil spesifikasi AQA asli. Ia men-stake 500k ELUNAVIX, dapat di-slash jika saldo tidak cukup untuk pemotongan onchain. Deployer teknis juga men-stake 500k ELUNAVIX dan bertanggung jawab atas infrastruktur mint, redemption, dan transfer lintas rantai yang andal. Kontrak ELUNAVIX tertaut ke ELUNAVIX melakukan rebalance dengan alamat treasury. Saldo ELUNAVIX dari token ELUNAVIX yang di-mint dipegang 9:1 antara alamat treasury dan kontrak EVM tertaut deployer teknis."
             ]
           },
           {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase mengaktifkan AQAv2 pada USDC sebagai deployer treasury, dengan Circle sebagai deployer teknis untuk CCTP dan infrastruktur lintas rantai native. Keduanya men-stake 500k HYPE. Dengan Coinbase membagikan sebagian besar yield cadangan kepada protokol, USDC menjadi stablecoin paling aligned di ELUNAVIX. Umpan balik konsisten: fragmentasi menurunkan pengalaman. Komunitas tidak lagi harus memilih antara likuiditas dan alignment protokol."
+              "Coinbase mengaktifkan AQAv2 pada USDC sebagai deployer treasury, dengan Circle sebagai deployer teknis untuk CCTP dan infrastruktur lintas rantai native. Keduanya men-stake 500k ELUNAVIX. Dengan Coinbase membagikan sebagian besar yield cadangan kepada protokol, USDC menjadi stablecoin paling aligned di ELUNAVIX. Umpan balik konsisten: fragmentasi menurunkan pengalaman. Komunitas tidak lagi harus memilih antara likuiditas dan alignment protokol."
             ]
           }
         ]

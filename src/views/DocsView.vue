@@ -303,9 +303,9 @@ const library = {
               heading: 'Technical overview',
               paragraphs: [
                 'ELUNAVIX is a layer one blockchain (L1) written and optimized from first principles.',
-                'ELUNAVIX uses a custom consensus algorithm called HyperBFT inspired by HotStuff and its successors. Both the algorithm and networking stack are optimized from the ground up to support the unique demands of the L1.',
-                'ELUNAVIX state execution is split into two broad components: HyperCore and the HyperEVM. HyperCore includes fully onchain perpetual futures and spot order books. Every order, cancel, trade, and liquidation happens transparently with one-block finality inherited from HyperBFT. HyperCore currently supports 200k orders / second, with throughput constantly improving as the node software is further optimized.',
-                'The HyperEVM brings the familiar general-purpose smart contract platform pioneered by Ethereum to the ELUNAVIX blockchain. With the HyperEVM, the performant liquidity and financial primitives of HyperCore are available as permissionless building blocks for all users and builders. See the HyperEVM documentation section for more technical details.',
+                'ELUNAVIX uses a custom consensus algorithm called ELUNAVIX inspired by HotStuff and its successors. Both the algorithm and networking stack are optimized from the ground up to support the unique demands of the L1.',
+                'ELUNAVIX state execution is split into two broad components: ELUNAVIX and the ELUNAVIX. ELUNAVIX includes fully onchain perpetual futures and spot order books. Every order, cancel, trade, and liquidation happens transparently with one-block finality inherited from ELUNAVIX. ELUNAVIX currently supports 200k orders / second, with throughput constantly improving as the node software is further optimized.',
+                'The ELUNAVIX brings the familiar general-purpose smart contract platform pioneered by Ethereum to the ELUNAVIX blockchain. With the ELUNAVIX, the performant liquidity and financial primitives of ELUNAVIX are available as permissionless building blocks for all users and builders. See the ELUNAVIX documentation section for more technical details.',
               ],
             },
           ],
@@ -319,7 +319,7 @@ const library = {
               id: 'intro',
               paragraphs: [
                 'ELUNAVIX is a blockchain built for financial markets. A wallet is the account: it signs each action, and the chain keeps the record, so a trade does not sit in a private database.',
-                'Most activity is perpetual futures and spot. A perpetual follows a reference price and does not expire, so a position does not have to be rolled into a later contract.¹ The HYPE token is used to stake with validators and can lower trading fees.',
+                'Most activity is perpetual futures and spot. A perpetual follows a reference price and does not expire, so a position does not have to be rolled into a later contract.¹ The ELUNAVIX token is used to stake with validators and can lower trading fees.',
                 'Applications can sit on the same liquidity. A team can ship a wallet, a trading screen, or another market, and route orders to the chain instead of building a separate exchange. That activity also covers borrowing, lending, and new contracts, not only the main order book.²',
                 'A few properties follow from recording the market on a public chain:',
               ],
@@ -417,7 +417,7 @@ const library = {
                 {
                   text: 'Open Deposit. From there you can fund the account.',
                   items: [
-                    'Send USDC on Arbitrum, Ethereum, or Base to the deposit address, or scan the QR code. It arrives as USDC on HyperCore.',
+                    'Send USDC on Arbitrum, Ethereum, or Base to the deposit address, or scan the QR code. It arrives as USDC on ELUNAVIX.',
                     'You can also send BTC on Bitcoin, ETH on Ethereum, SOL and other listed assets on Solana, AVAX on Avalanche, or ZEC on Zcash.',
                   ],
                 },
@@ -456,7 +456,7 @@ const library = {
               id: 'get-usdc',
               heading: 'How do I get USDC onto ELUNAVIX?',
               steps: [
-                'Many exchanges and bridges can withdraw directly to ELUNAVIX, either to HyperCore or to HyperEVM.',
+                'Many exchanges and bridges can withdraw directly to ELUNAVIX, either to ELUNAVIX or to ELUNAVIX.',
                 'USDC can also move from another chain with CCTP. You need USDC and that chain’s gas token on the source chain. The ELUNAVIX deposit itself does not charge gas.',
                 {
                   text: 'Arbitrum is a common place to receive USDC when an exchange cannot withdraw directly.',
@@ -480,12 +480,12 @@ const library = {
         },
         {
           slug: 'use-hyperevm',
-          title: 'How to use the HyperEVM',
+          title: 'How to use the ELUNAVIX',
           blocks: [
             { id: 'users', heading: 'For users:', toc: 'label' },
             {
               id: 'add-wallet',
-              heading: 'How do I add the HyperEVM to my wallet extension?',
+              heading: 'How do I add the ELUNAVIX to my wallet extension?',
               paragraphs: [
                 'Add the network with [Chainlist](https://chainlist.org/chain/999), or enter it yourself. In the wallet, choose Add Custom Network and use the values below.',
               ],
@@ -494,60 +494,60 @@ const library = {
                 { label: 'Network name', value: 'ELUNAVIX' },
                 { label: 'RPC URL', value: 'https://rpc.hyperliquid.xyz/evm', href: 'https://rpc.hyperliquid.xyz/evm' },
                 { label: 'Block explorer URL (optional)', items: ['https://hyperevmscan.io/', 'https://www.hypurrscan.com/'] },
-                { label: 'Currency symbol', value: 'HYPE' },
+                { label: 'Currency symbol', value: 'ELUNAVIX' },
               ],
               image: 'add-network',
             },
             {
               id: 'move',
-              heading: 'How do I move assets to and from the HyperEVM?',
+              heading: 'How do I move assets to and from the ELUNAVIX?',
               paragraphs: [
-                'HYPE can move from a HyperCore spot balance to the HyperEVM and back. On the Trade or Portfolio page, open Transfer to/from EVM in the balances table. The Portfolio page also has EVM ↔ Core Transfer at the top.',
-                'The same HYPE transfer can be sent to 0x2222222222222222222222222222222222222222, from spot or from the HyperEVM. That address takes HYPE only. Any other asset sent there is lost. Each spot asset has its own transfer address.',
-                'Moving HYPE from the HyperEVM to spot pays the gas in HYPE on the HyperEVM. Moving HYPE from spot to the HyperEVM pays the gas in HYPE on HyperCore spot.',
+                'ELUNAVIX can move from a ELUNAVIX spot balance to the ELUNAVIX and back. On the Trade or Portfolio page, open Transfer to/from EVM in the balances table. The Portfolio page also has EVM ↔ Core Transfer at the top.',
+                'The same ELUNAVIX transfer can be sent to 0x2222222222222222222222222222222222222222, from spot or from the ELUNAVIX. That address takes ELUNAVIX only. Any other asset sent there is lost. Each spot asset has its own transfer address.',
+                'Moving ELUNAVIX from the ELUNAVIX to spot pays the gas in ELUNAVIX on the ELUNAVIX. Moving ELUNAVIX from spot to the ELUNAVIX pays the gas in ELUNAVIX on ELUNAVIX spot.',
               ],
               image: 'evm-transfer',
               center: true,
             },
             {
               id: 'what',
-              heading: 'What can I do on the HyperEVM?',
+              heading: 'What can I do on the ELUNAVIX?',
               paragraphs: [
-                'Teams are building apps and tools on the HyperEVM. Lists of new releases: [https://www.hypurr.co/ecosystem-projects](https://www.hypurr.co/ecosystem-projects), [https://data.asxn.xyz/dashboard/hyperliquid-ecosystem](https://data.asxn.xyz/dashboard/hyperliquid-ecosystem), [https://hl.eco](https://hl.eco/), and the HyperEVM ecosystem channel in [https://discord.gg/hyperliquid](https://discord.gg/hyperliquid).',
+                'Teams are building apps and tools on the ELUNAVIX. Lists of new releases: [https://www.hypurr.co/ecosystem-projects](https://www.hypurr.co/ecosystem-projects), [https://data.asxn.xyz/dashboard/hyperliquid-ecosystem](https://data.asxn.xyz/dashboard/hyperliquid-ecosystem), [https://hl.eco](https://hl.eco/), and the ELUNAVIX ecosystem channel in [https://discord.gg/hyperliquid](https://discord.gg/hyperliquid).',
               ],
             },
             {
               id: 'interact',
-              heading: 'How does the HyperEVM interact with the rest of the ELUNAVIX blockchain?',
+              heading: 'How does the ELUNAVIX interact with the rest of the ELUNAVIX blockchain?',
               paragraphs: [
-                'HyperCore and the HyperEVM are one state. Perpetuals, spot, order books, and the other trading features sit beside contract state, and HyperBFT orders all of it. An application can lend, trade, or pay yield, and it can read the order book directly, so an onchain app can offer an order-book market without a bridge. Its token can be listed for trading without permission, and that trading settles on the same chain.',
+                'ELUNAVIX and the ELUNAVIX are one state. Perpetuals, spot, order books, and the other trading features sit beside contract state, and ELUNAVIX orders all of it. An application can lend, trade, or pay yield, and it can read the order book directly, so an onchain app can offer an order-book market without a bridge. Its token can be listed for trading without permission, and that trading settles on the same chain.',
               ],
             },
             {
               id: 'gas',
               heading: 'Why does gas spike?',
               paragraphs: [
-                'The trading path is built for high throughput. HyperEVM opened with a lower limit on purpose. The two sides share state, so giving contracts too much bandwidth at the start would crowd out trading. That limit is raised over time.',
-                'The fee rises when more transactions want room in a block than the block has. HyperEVM uses the same base fee and priority fee as Ethereum and many layer-2 networks. See [EIP-1559](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-1559.md).',
+                'The trading path is built for high throughput. ELUNAVIX opened with a lower limit on purpose. The two sides share state, so giving contracts too much bandwidth at the start would crowd out trading. That limit is raised over time.',
+                'The fee rises when more transactions want room in a block than the block has. ELUNAVIX uses the same base fee and priority fee as Ethereum and many layer-2 networks. See [EIP-1559](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-1559.md).',
               ],
             },
             {
               id: 'cex',
-              heading: 'Can I send HYPE on the HyperEVM to a centralized exchange?',
+              heading: 'Can I send ELUNAVIX on the ELUNAVIX to a centralized exchange?',
               paragraphs: [
-                'Only after you confirm that the exchange deposits HYPE on the HyperEVM. HyperEVM is one part of the chain. HyperCore, where perpetuals, spot, and the other trading balances live, is a different part of the same chain. Some exchanges accept HYPE from the HyperCore spot balance and do not accept HYPE from the HyperEVM. Send a small test first.',
+                'Only after you confirm that the exchange deposits ELUNAVIX on the ELUNAVIX. ELUNAVIX is one part of the chain. ELUNAVIX, where perpetuals, spot, and the other trading balances live, is a different part of the same chain. Some exchanges accept ELUNAVIX from the ELUNAVIX spot balance and do not accept ELUNAVIX from the ELUNAVIX. Send a small test first.',
               ],
             },
             {
               id: 'bridge',
-              heading: 'How do I bridge assets to the HyperEVM from another chain?',
+              heading: 'How do I bridge assets to the ELUNAVIX from another chain?',
               paragraphs: ['There are many different bridges / swaps, including:'],
               items: [
                 'Stargate (Powered by LayerZero): [https://stargate.finance/](https://stargate.finance/)',
                 'DeBridge: [https://app.debridge.finance/](https://app.debridge.finance/)',
                 'Gas.zip: [https://www.gas.zip/](https://www.gas.zip/)',
                 'Jumper: [https://jumper.exchange/](https://jumper.exchange/)',
-                'Cortex for HYPE: [https://cortexprotocol.com/agent?q=buy%20hype](https://cortexprotocol.com/agent?q=buy%20hype)',
+                'Cortex for ELUNAVIX: [https://cortexprotocol.com/agent?q=buy%20hype](https://cortexprotocol.com/agent?q=buy%20hype)',
                 'Garden for BTC: [https://app.garden.finance/](https://app.garden.finance/)',
                 'Mintify for ETH: [https://mintify.xyz/crypto](https://mintify.xyz/crypto)',
                 'USDT0 for USDT0: [https://usdt0.to/transfer](https://usdt0.to/transfer)',
@@ -557,9 +557,9 @@ const library = {
             { id: 'builders', heading: 'For builders:', toc: 'label' },
             {
               id: 'build',
-              heading: 'What can I build on the HyperEVM?',
+              heading: 'What can I build on the ELUNAVIX?',
               paragraphs: [
-                'Any application from other chains can already be built with the limited launch. The HyperEVM is a fully functional EVM of its own. Other features live on testnet will gradually roll out to mainnet.',
+                'Any application from other chains can already be built with the limited launch. The ELUNAVIX is a fully functional EVM of its own. Other features live on testnet will gradually roll out to mainnet.',
               ],
             },
             {
@@ -571,36 +571,36 @@ const library = {
             },
             {
               id: 'get-gas',
-              heading: 'How do I get gas on the HyperEVM?',
+              heading: 'How do I get gas on the ELUNAVIX?',
               paragraphs: [
-                'The native token, HYPE, is the gas token on the HyperEVM. You can buy HYPE with USDC on ELUNAVIX and then transfer from HyperCore to the HyperEVM. You can also use the bridges mentioned in  [How do I bridge assets to the HyperEVM from another chain?](#bridge)',
+                'The native token, ELUNAVIX, is the gas token on the ELUNAVIX. You can buy ELUNAVIX with USDC on ELUNAVIX and then transfer from ELUNAVIX to the ELUNAVIX. You can also use the bridges mentioned in  [How do I bridge assets to the ELUNAVIX from another chain?](#bridge)',
               ],
             },
             {
               id: 'version',
-              heading: 'What version of the EVM is the HyperEVM based on?',
+              heading: 'What version of the EVM is the ELUNAVIX based on?',
               paragraphs: ['Cancun, without blobs.'],
             },
             {
               id: 'diff',
-              heading: 'What is the difference between the HyperEVM and other EVMs, like Ethereum?',
+              heading: 'What is the difference between the ELUNAVIX and other EVMs, like Ethereum?',
               paragraphs: [
                 'Functionality is largely the same, which makes it easy to build similar tooling and applications. The main differences are:',
               ],
               steps: [
                 'Dual block system: fast small blocks and slow big blocks.',
-                'Interactions with HyperCore: allowing HyperEVM users to access the order book liquidity, etc.',
+                'Interactions with ELUNAVIX: allowing ELUNAVIX users to access the order book liquidity, etc.',
               ],
             },
           ],
         },
         {
           slug: 'stake-hype',
-          title: 'How to stake HYPE',
+          title: 'How to stake ELUNAVIX',
           blocks: [
             {
               id: 'where',
-              paragraphs: ['You can use different websites to stake HYPE on HyperCore, including:'],
+              paragraphs: ['You can use different websites to stake ELUNAVIX on ELUNAVIX, including:'],
               items: [
                 '[https://app.hyperliquid.xyz/staking/](https://app.hyperliquid.xyz/staking/)',
                 '[https://stake.nansen.ai/stake/hyperliquid](https://stake.nansen.ai/stake/hyperliquid)',
@@ -611,8 +611,8 @@ const library = {
             {
               id: 'steps',
               steps: [
-                'You will need HYPE in your Spot Balance on HyperCore. If you have HYPE on the HyperEVM, you would need to [transfer it from the HyperEVM](/docs/use-hyperevm#move) to HyperCore.',
-                'Transfer HYPE from your Spot Balance to your Staking Balance.',
+                'You will need ELUNAVIX in your Spot Balance on ELUNAVIX. If you have ELUNAVIX on the ELUNAVIX, you would need to [transfer it from the ELUNAVIX](/docs/use-hyperevm#move) to ELUNAVIX.',
+                'Transfer ELUNAVIX from your Spot Balance to your Staking Balance.',
               ],
             },
             {
@@ -633,7 +633,7 @@ const library = {
               steps: [
                 'Unstake from a validator.',
                 'Transfer from your Staking Balance to your Spot Balance. This takes 7 days.',
-                'After 7 days, the HYPE will appear in your Spot Balance.',
+                'After 7 days, the ELUNAVIX will appear in your Spot Balance.',
               ],
             },
             {
@@ -690,11 +690,11 @@ const library = {
       ],
     },
     {
-      title: 'HyperCore',
+      title: 'ELUNAVIX',
       items: [
         {
           slug: 'hypercore',
-          title: 'HyperCore',
+          title: 'ELUNAVIX',
           index: true,
           blocks: [],
         },
@@ -706,22 +706,22 @@ const library = {
               id: 'consensus',
               heading: 'Consensus',
               paragraphs: [
-                'ELUNAVIX is secured by HyperBFT, a variant of HotStuff consensus. Like most proof-of-stake chains, blocks are produced by validators in proportion to the native token staked to each validator. '
+                'ELUNAVIX is secured by ELUNAVIX, a variant of HotStuff consensus. Like most proof-of-stake chains, blocks are produced by validators in proportion to the native token staked to each validator. '
               ],
             },
             {
               id: 'execution',
               heading: 'Execution',
               paragraphs: [
-                'The ELUNAVIX state consists of HyperCore and the general purpose HyperEVM. ',
-                'HyperCore includes margin and matching engine state. Importantly, HyperCore does not rely on the crutch of off-chain order books. A core design principle is full decentralization with one consistent order of transactions achieved through HyperBFT consensus. '
+                'The ELUNAVIX state consists of ELUNAVIX and the general purpose ELUNAVIX. ',
+                'ELUNAVIX includes margin and matching engine state. Importantly, ELUNAVIX does not rely on the crutch of off-chain order books. A core design principle is full decentralization with one consistent order of transactions achieved through ELUNAVIX consensus. '
               ],
             },
             {
               id: 'latency',
               heading: 'Latency',
               paragraphs: [
-                'Consensus currently uses an optimized consensus algorithm called HyperBFT, which is optimized for end-to-end latency. End-to-end latency is measured as duration between sending request and receiving committed response. ',
+                'Consensus currently uses an optimized consensus algorithm called ELUNAVIX, which is optimized for end-to-end latency. End-to-end latency is measured as duration between sending request and receiving committed response. ',
                 'For an order placed from a geographically co-located client, end-to-end latency has a median 0.2 seconds and 99th percentile 0.9 seconds. This performance allows users to port over automated strategies from other crypto venues with minimal changes and gives retail users instant feedback through the UI.'
               ],
             },
@@ -741,9 +741,9 @@ const library = {
             {
               id: 'usdc',
               paragraphs: [
-                'USDC is natively minted on the ELUNAVIX L1. Circle\'s contracts on HyperEVM can be found here: [https://hyperevmscan.io/token/0xb88339cb7190b77e23db6e890353e22632ba630f](https://hyperevmscan.io/token/0xb88339cb7190b77e23db6e890353e22632ba630f)',
-                'See [https://developers.circle.com/cctp/howtos/transfer-usdc-from-arbitrum-to-hypercore](https://developers.circle.com/cctp/howtos/transfer-usdc-from-arbitrum-to-hypercore) for Circle\'s documentation on Arbitrum to HyperCore CCTP transfers.',
-                'The legacy Arbitrum bridge holds less than 10% of the USDC supply on HyperCore. The legacy bridge and its logic in relation to the L1 staking have been audited by Zellic. See the [ELUNAVIX GitHub repository](https://github.com/hyperliquid-dex) for the full bridge code, and the [Audits](/docs/audits) section for the audit reports.',
+                'USDC is natively minted on the ELUNAVIX L1. Circle\'s contracts on ELUNAVIX can be found here: [https://hyperevmscan.io/token/0xb88339cb7190b77e23db6e890353e22632ba630f](https://hyperevmscan.io/token/0xb88339cb7190b77e23db6e890353e22632ba630f)',
+                'See [https://developers.circle.com/cctp/howtos/transfer-usdc-from-arbitrum-to-hypercore](https://developers.circle.com/cctp/howtos/transfer-usdc-from-arbitrum-to-hypercore) for Circle\'s documentation on Arbitrum to ELUNAVIX CCTP transfers.',
+                'The legacy Arbitrum bridge holds less than 10% of the USDC supply on ELUNAVIX. The legacy bridge and its logic in relation to the L1 staking have been audited by Zellic. See the [ELUNAVIX GitHub repository](https://github.com/hyperliquid-dex) for the full bridge code, and the [Audits](/docs/audits) section for the audit reports.',
               ],
             },
           ],
@@ -756,7 +756,7 @@ const library = {
               id: 'api-servers',
               paragraphs: [
                 'API servers listen to updates from a node and maintain the blockchain state locally. The API server serves information about this state and also forwards user transactions to the node. The API serves two sources of data: REST and WebSocket. ',
-                'When user transactions are sent to an API server, they are forwarded to the connected node, which then gossips the transaction as part of the HyperBFT consensus algorithm. Once the transaction has been included in a committed block on the L1, the API server responds to the original request with the execution response from the L1.'
+                'When user transactions are sent to an API server, they are forwarded to the connected node, which then gossips the transaction as part of the ELUNAVIX consensus algorithm. Once the transaction has been included in a committed block on the L1, the API server responds to the original request with the execution response from the L1.'
               ],
             },
           ],
@@ -768,7 +768,7 @@ const library = {
             {
               id: 'clearinghouse',
               paragraphs: [
-                'The perps clearinghouse is a component of the execution state on HyperCore. It manages the perps margin state for each address, which includes balance and positions. ',
+                'The perps clearinghouse is a component of the execution state on ELUNAVIX. It manages the perps margin state for each address, which includes balance and positions. ',
                 `Deposits are first credited to an address's cross margin balance. Positions by default are also opened in cross margin mode. Isolated margin is also supported, which allows users to allocate margin towards a specific position, disassociating the liquidation risk of that position from all other positions.`,
                 'The spot clearinghouse analogously manages spot user state for each address, including token balances and holds.',
               ],
@@ -783,7 +783,7 @@ const library = {
               id: 'oracle',
               paragraphs: [
                 'The validators are responsible for publishing spot oracle prices for each perp asset every 3 seconds. The oracle prices are used to compute funding rates. They are also a component in the mark price which is used for margining, liquidations, and triggering TP/SL orders.',
-                'The spot oracle prices are computed by each validator as the weighted median of Binance, OKX, Bybit, Kraken, Kucoin, Gate IO, MEXC, and ELUNAVIX spot mid prices for each asset, with weights 3, 2, 2, 1, 1, 1, 1, 1 respectively. Perps on assets which have primary spot liquidity on ELUNAVIX (e.g. HYPE) do not include external sources in the oracle until sufficient liquidity is met. Perps on assets that have primary spot liquidity outside of ELUNAVIX (e.g. BTC) do not include ELUNAVIX spot prices in the oracle.',
+                'The spot oracle prices are computed by each validator as the weighted median of Binance, OKX, Bybit, Kraken, Kucoin, Gate IO, MEXC, and ELUNAVIX spot mid prices for each asset, with weights 3, 2, 2, 1, 1, 1, 1, 1 respectively. Perps on assets which have primary spot liquidity on ELUNAVIX (e.g. ELUNAVIX) do not include external sources in the oracle until sufficient liquidity is met. Perps on assets that have primary spot liquidity outside of ELUNAVIX (e.g. BTC) do not include ELUNAVIX spot prices in the oracle.',
                 `The final oracle price used by the clearinghouse is the weighted median of each validator's submitted oracle prices, where the validators are weighted by their stake.`,
               ],
             },
@@ -796,9 +796,9 @@ const library = {
             {
               id: 'order-book',
               paragraphs: [
-                'HyperCore state includes an order book for each asset. The order book works similarly to that of centralized exchanges. Orders are added where price is an integer multiple of the tick size, and size is an integer multiple of lot size. Orders are matched in price-time priority.',
+                'ELUNAVIX state includes an order book for each asset. The order book works similarly to that of centralized exchanges. Orders are added where price is an integer multiple of the tick size, and size is an integer multiple of lot size. Orders are matched in price-time priority.',
                 'Operations on order books for perp assets take a reference to the clearinghouse, as all positions and margin checks are handled there. Margin checks happen on the opening of a new order, and again for the resting side at the matching of each order. This ensures that the margining system is consistent despite oracle price fluctuations after the resting order is placed.',
-                'One unique aspect of the ELUNAVIX L1 is that the mempool and consensus logic are semantically aware of transactions that interact with HyperCore order books. Within a block, actions are sorted within each consensus batch (there are usually 1-2 consensus batches of actions in a block) as',
+                'One unique aspect of the ELUNAVIX L1 is that the mempool and consensus logic are semantically aware of transactions that interact with ELUNAVIX order books. Within a block, actions are sorted within each consensus batch (there are usually 1-2 consensus batches of actions in a block) as',
               ],
               steps: [
                 'Actions that do not send GTC or IOC orders to any book',
@@ -822,14 +822,14 @@ const library = {
               id: 'basics',
               heading: 'Basics',
               paragraphs: [
-                'HYPE staking on ELUNAVIX happens within HyperCore. Just as USDC can be transferred between perps and spot accounts, HYPE can be transferred between spot and staking accounts. ',
-                'Within the staking account, HYPE may be staked to any number of validators. Here and in other docs, delegate and stake are used interchangeably, as ELUNAVIX only supports delegated proof-of-stake. ',
-                `Each validator has a self-delegation requirement of 10k HYPE to become active. The self-delegation requirement is locked for one year. Any time that the self-delegation for a validator drops below 10k HYPE, the validator enters undelegate-only mode (i.e., where all future delegations to this validator are disabled), so the validator's total stake can only decrease going forward. `,
+                'ELUNAVIX staking on ELUNAVIX happens within ELUNAVIX. Just as USDC can be transferred between perps and spot accounts, ELUNAVIX can be transferred between spot and staking accounts. ',
+                'Within the staking account, ELUNAVIX may be staked to any number of validators. Here and in other docs, delegate and stake are used interchangeably, as ELUNAVIX only supports delegated proof-of-stake. ',
+                `Each validator has a self-delegation requirement of 10k ELUNAVIX to become active. The self-delegation requirement is locked for one year. Any time that the self-delegation for a validator drops below 10k ELUNAVIX, the validator enters undelegate-only mode (i.e., where all future delegations to this validator are disabled), so the validator's total stake can only decrease going forward. `,
                 'Once active, validators produce blocks and receive rewards proportional to their total delegated stake. Validators may charge a commission to their delegators. This commission cannot be increased unless the new commission is less than or equal to 1%. This prevents scenarios where a validator attracts a large amount of stake and then raises the commission significantly to take advantage of unaware stakers.',
                 'Delegations to a particular validator have a lockup duration of 1 day. After this lockup, delegations may be partially or fully undelegated at any time. Undelegated balances instantly reflect in staking account balance. ',
                 'Transfers from spot account to staking account are instant. However, transfers from staking account to spot account have a 7 day unstaking queue. Most other proof-of-stake chains have a similar mechanism, which ensures that large-scale consensus attacks are penalized by slashing or social layer mechanisms. There is currently no automatic slashing implemented. Each address may have at most 5 pending withdrawals in the unstaking queue. ',
-                'As an example, if you initiate a staking to spot transfer of 100 HYPE at 08:00:00 UTC on March 11 and a transfer of 50 HYPE at 09:00:00 UTC on March 12, the 100 HYPE transfer will be finalized at 08:00:01 UTC on March 18 and the 50 HYPE transfer will be finalized at 09:00:01 UTC on March 19. ',
-                'The staking reward rate formula is inspired by Ethereum, where the reward rate is inversely proportional to the square root of total HYPE staked. At 400M total HYPE staked, the reward rate is approximately 2.37% per year. Staking rewards come from the future emissions reserve.',
+                'As an example, if you initiate a staking to spot transfer of 100 ELUNAVIX at 08:00:00 UTC on March 11 and a transfer of 50 ELUNAVIX at 09:00:00 UTC on March 12, the 100 ELUNAVIX transfer will be finalized at 08:00:01 UTC on March 18 and the 50 ELUNAVIX transfer will be finalized at 09:00:01 UTC on March 19. ',
+                'The staking reward rate formula is inspired by Ethereum, where the reward rate is inversely proportional to the square root of total ELUNAVIX staked. At 400M total ELUNAVIX staked, the reward rate is approximately 2.37% per year. Staking rewards come from the future emissions reserve.',
                 'Rewards are accrued every minute and distributed to stakers every day. Rewards are redelegated automatically to the staked validator, i.e., compounded. Rewards are based on the minimum balance that a delegator has staked during each staking epoch (100k rounds, as explained below).',
               ],
             },
@@ -837,8 +837,8 @@ const library = {
               id: 'technical',
               heading: 'Technical Details',
               paragraphs: [
-                'The notion of a quorum is essential to modern proof-of-stake consensus algorithms such as HyperBFT. A quorum is any set of validators that has more than ⅔ of the total stake in the network. The operating requirement of consensus is that a quorum of stake is honest (non-Byzantine). Therefore it is an essential responsibility of every staker to only delegate to trusted validators. ',
-                'HyperBFT consensus proceeds in rounds, which is a fundamental discrete bundle of transactions along with signatures from a quorum of validators. Each round may be committed after certain conditions are met, after which it is sent to the execution state for processing. A key property of the consensus algorithm is that all honest nodes agree on the ordered list of committed rounds.',
+                'The notion of a quorum is essential to modern proof-of-stake consensus algorithms such as ELUNAVIX. A quorum is any set of validators that has more than ⅔ of the total stake in the network. The operating requirement of consensus is that a quorum of stake is honest (non-Byzantine). Therefore it is an essential responsibility of every staker to only delegate to trusted validators. ',
+                'ELUNAVIX consensus proceeds in rounds, which is a fundamental discrete bundle of transactions along with signatures from a quorum of validators. Each round may be committed after certain conditions are met, after which it is sent to the execution state for processing. A key property of the consensus algorithm is that all honest nodes agree on the ordered list of committed rounds.',
                 'Rounds may result in a new execution state block. Execution blocks are indexed by a separate increasing counter called height. Height only increments on consensus rounds with at least one transaction.',
                 'The validator set evolves in epochs of 100k rounds, which is approximately 90 minutes on mainnet. The validators and consensus stakes are static for each staking epoch.',
                 'Validators may vote to jail peers that do not respond with adequate latency or frequency to the consensus messages of the voter. Upon receiving a quorum of jail votes, a validator becomes jailed and no longer participates in consensus. A jailed validator does not produce rewards for its delegators. A validator may unjail itself by diagnosing and fixing the causes, subject to onchain unjailing rate limits. Note that jailing is not the same as slashing, which is reserved for provably malicious behavior such as double-signing blocks at the same round. ',
@@ -853,8 +853,8 @@ const library = {
             {
               id: 'vaults',
               paragraphs: [
-                'Vaults are a general case of the powerful functionality that HyperEVM enables via CoreWriter and precompiles. Builders can create and tokenize vaults on the HyperEVM with fully customizable accounting. Builders can follow specs such as [https://eips.ethereum.org/EIPS/eip-4626](https://eips.ethereum.org/EIPS/eip-4626) with the added benefit of trustless read and write operations on HyperCore. For example, vaults can trade onchain via CoreWriter, or they can delegate any number of authorized agents using CoreWriter. The net result is fully onchain accounting via precompiles, and full access to Core features including spot and HIP-3 in all quote assets. ',
-                'This is a strict improvement over the "legacy" HyperCore vaults, which were introduced in 2023 and do not support HIP-3 or spot trading.',
+                'Vaults are a general case of the powerful functionality that ELUNAVIX enables via CoreWriter and precompiles. Builders can create and tokenize vaults on the ELUNAVIX with fully customizable accounting. Builders can follow specs such as [https://eips.ethereum.org/EIPS/eip-4626](https://eips.ethereum.org/EIPS/eip-4626) with the added benefit of trustless read and write operations on ELUNAVIX. For example, vaults can trade onchain via CoreWriter, or they can delegate any number of authorized agents using CoreWriter. The net result is fully onchain accounting via precompiles, and full access to Core features including spot and HIP-3 in all quote assets. ',
+                'This is a strict improvement over the "legacy" ELUNAVIX vaults, which were introduced in 2023 and do not support HIP-3 or spot trading.',
               ],
             },
           ],
@@ -875,12 +875,12 @@ const library = {
             },
             {
               slug: 'hypercore-vaults',
-              title: 'HyperCore vaults (legacy)',
+              title: 'ELUNAVIX vaults (legacy)',
               blocks: [
                 {
                   id: 'hypercore-vaults',
                   paragraphs: [
-                    'HyperCore supports a limited set of functionality for onchain vaults, but additional features should be built permissionlessly by builders on the HyperEVM. See [here](/docs/vaults) for more details.',
+                    'ELUNAVIX supports a limited set of functionality for onchain vaults, but additional features should be built permissionlessly by builders on the ELUNAVIX. See [here](/docs/vaults) for more details.',
                     'Vault owners receive 10% of the total profits. Note that protocol vaults do not have any fees or profit share. Vaults can be managed by an individual trader or automated by a market maker. All strategies come with their own risk, and users should carefully assess the risks and performance history of a vault before depositing.  ',
                   ],
                 },
@@ -1002,7 +1002,7 @@ const library = {
             {
               id: 'multi-sig',
               paragraphs: [
-                'HyperCore supports native multi-sig actions. This allows multiple private keys to control a single account for additional security. Unlike other chains, multi-sig is available as a built-in primitive on HyperCore as opposed to relying on smart contracts.',
+                'ELUNAVIX supports native multi-sig actions. This allows multiple private keys to control a single account for additional security. Unlike other chains, multi-sig is available as a built-in primitive on ELUNAVIX as opposed to relying on smart contracts.',
                 'The multi-sig workflow is described below:',
               ],
               items: [
@@ -1033,7 +1033,7 @@ const library = {
             {
               id: 'multi-sig-evm',
               paragraphs: [
-                '**Important for HyperEVM users:** Converting a user to a multi-sig still leaves the HyperEVM user controllable by the original wallet. CoreWriter does not work for multi-sig users. In general, multi-sig users should not interact with the HyperEVM before or after conversion.',
+                '**Important for ELUNAVIX users:** Converting a user to a multi-sig still leaves the ELUNAVIX user controllable by the original wallet. CoreWriter does not work for multi-sig users. In general, multi-sig users should not interact with the ELUNAVIX before or after conversion.',
                 'See the [Python SDK](https://github.com/hyperliquid-dex/hyperliquid-python-sdk) for code examples.',
               ],
             },
@@ -1053,7 +1053,7 @@ const library = {
                 'Wei decimals of 8 and size decimals of 2',
                 'Zero deployer fee share on the quote token',
                 {
-                  text: '200k HYPE staked, subject to the following slashing criteria based on validator voting:',
+                  text: '200k ELUNAVIX staked, subject to the following slashing criteria based on validator voting:',
                   steps: [
                     {
                       text: 'A peg mechanism to a price of 1 USD. A future network upgrade could increase the scope to other non-dollar stable assets',
@@ -1063,9 +1063,9 @@ const library = {
                       ],
                     },
                     {
-                      text: 'A liquid HYPE/QUOTE book',
+                      text: 'A liquid ELUNAVIX/QUOTE book',
                       steps: [
-                        'HYPE/QUOTE should have 50k QUOTE size on both sides within a spread of 0.5%, inclusive',
+                        'ELUNAVIX/QUOTE should have 50k QUOTE size on both sides within a spread of 0.5%, inclusive',
                       ],
                     },
                   ],
@@ -1076,9 +1076,9 @@ const library = {
               id: 'permissionless-quote-stake',
               paragraphs: [
                 'USDC and USDT are not subject to the staking requirement due to their longstanding track record and established scale.',
-                'The 200k HYPE staked by the deployer are subject to slashing based on validator vote for poor quality quote assets. Upon deployment, this stake is committed for 3 years, after which it can be unstaked. This gives builders and users some assurance when choosing a quote asset.',
+                'The 200k ELUNAVIX staked by the deployer are subject to slashing based on validator vote for poor quality quote assets. Upon deployment, this stake is committed for 3 years, after which it can be unstaked. This gives builders and users some assurance when choosing a quote asset.',
                 'For any of the conditions above, if there is a three-day period during which the condition is not satisfied for a majority of uniformly spaced 1 second samples, the quote asset will be considered slashable. Validators will vote on the amount to slash when such conditions are violated.',
-                'Becoming a quote asset is now permissionless on testnet, where the staking requirement is 50 HYPE for ease of testing. Once the requirements above are met, the token deployer sends an `enableQuoteToken` transaction to convert the token into a quote token. This deployer action is irreversible and has no gas cost.',
+                'Becoming a quote asset is now permissionless on testnet, where the staking requirement is 50 ELUNAVIX for ease of testing. Once the requirements above are met, the token deployer sends an `enableQuoteToken` transaction to convert the token into a quote token. This deployer action is irreversible and has no gas cost.',
                 'Transfer fees for new accounts can be paid in 1 unit of a spot quote asset.',
               ],
             },
@@ -1101,7 +1101,7 @@ const library = {
               paragraphs: [
                 'Based on user and deployer feedback, the AQAv2 spec extends the designation of "aligned quote asset" to stablecoins that are not exclusive to ELUNAVIX. Under AQAv2, stablecoin deployers share approximately 90% of cost-adjusted reserve yield revenue on their ELUNAVIX supply with the protocol.',
                 'AQAv2 will be a requirement for quote assets to be listed against HIP-4 and validator-operated perp markets on a future network upgrade. There is no trading fee or volume contribution benefit to AQAv2. Other quote assets will continue to be supported for other markets, including spot and HIP-3 perps.',
-                'AQAv2 allows specification of a "technical deployer" and a "treasury deployer." The treasury deployer will designate a treasury address which will share 100% of the AQA rate (the cost-adjusted onchain reference rate oracle) with the protocol through the onchain AQA mechanic. This is twice the rate of revenue share of the existing AQA spec. The treasury deployer must stake 500K HYPE, which is slashable if the treasury address does not have sufficient balance for onchain revenue to be deducted. The technical deployer must stake 500K HYPE and ensure reliable mint, redemption, and cross-chain transfer infrastructure for the aligned quote asset. Both treasury and technical deployers require 6 months minimum notice before ceasing operation, during which their stake is slashable for the commitments above. The activation of AQAv2 is by validator vote, after both deployers have staked and sent the authorization transactions from the staking accounts. Under AQAv2, the linked HyperEVM contract that connects to HyperCore will also rebalance with the treasury address. The HyperEVM balance corresponding to minted HyperCore tokens will be held in a ratio of 9:1 between the treasury address and technical deployer\'s linked EVM contract address, respectively. Reserve yield revenue accrues in 30 day intervals based on the block on each UTC date, automatically sent to the Assistance Fund 8 days after each interval completes. In the event that there is insufficient balance to deduct from the system interest address (balance < tokens owed), the treasury deployer\'s stake is eligible to be slashed at an interest rate of 2% per day. The 30 day intervals begin on the date of activation.',
+                'AQAv2 allows specification of a "technical deployer" and a "treasury deployer." The treasury deployer will designate a treasury address which will share 100% of the AQA rate (the cost-adjusted onchain reference rate oracle) with the protocol through the onchain AQA mechanic. This is twice the rate of revenue share of the existing AQA spec. The treasury deployer must stake 500K ELUNAVIX, which is slashable if the treasury address does not have sufficient balance for onchain revenue to be deducted. The technical deployer must stake 500K ELUNAVIX and ensure reliable mint, redemption, and cross-chain transfer infrastructure for the aligned quote asset. Both treasury and technical deployers require 6 months minimum notice before ceasing operation, during which their stake is slashable for the commitments above. The activation of AQAv2 is by validator vote, after both deployers have staked and sent the authorization transactions from the staking accounts. Under AQAv2, the linked ELUNAVIX contract that connects to ELUNAVIX will also rebalance with the treasury address. The ELUNAVIX balance corresponding to minted ELUNAVIX tokens will be held in a ratio of 9:1 between the treasury address and technical deployer\'s linked EVM contract address, respectively. Reserve yield revenue accrues in 30 day intervals based on the block on each UTC date, automatically sent to the Assistance Fund 8 days after each interval completes. In the event that there is insufficient balance to deduct from the system interest address (balance < tokens owed), the treasury deployer\'s stake is eligible to be slashed at an interest rate of 2% per day. The 30 day intervals begin on the date of activation.',
                 '**As a concrete example**',
               ],
               code: [
@@ -1127,8 +1127,8 @@ const library = {
               ],
               steps: [
                 'Enabled as a permissionless quote token',
-                '800k additional staked HYPE by deployer, meaning a total of 1M staked HYPE including the 200k staked HYPE for the quote token deployment. This is to give builders and users assurance to use the aligned stablecoin.',
-                '50% of the AQA rate flows to the protocol. Validators may vote to update the calculation methodology as regulatory standards evolve. The AQA rate is updated according to an onchain stake-weighted median of validator-reported values. A CoreWriter action allows the deployer to reflect the exact minted balance from HyperEVM directly to HyperCore, allowing a fully automated fee share mechanism as part of L1 execution.',
+                '800k additional staked ELUNAVIX by deployer, meaning a total of 1M staked ELUNAVIX including the 200k staked ELUNAVIX for the quote token deployment. This is to give builders and users assurance to use the aligned stablecoin.',
+                '50% of the AQA rate flows to the protocol. Validators may vote to update the calculation methodology as regulatory standards evolve. The AQA rate is updated according to an onchain stake-weighted median of validator-reported values. A CoreWriter action allows the deployer to reflect the exact minted balance from ELUNAVIX directly to ELUNAVIX, allowing a fully automated fee share mechanism as part of L1 execution.',
               ],
             },
             {
@@ -1138,7 +1138,7 @@ const library = {
               ],
               steps: [
                 'The stablecoin is 1:1 backed by cash, short-term US treasuries, and tokenized US treasury or money market funds to the extent permitted under applicable regulatory frameworks. Aligned issuers must also provide par redemption at all times, with a publicly disclosed and timely redemption service consistent with their applicable regulatory regime. These conditions can be revisited by the validators, in the spirit of building a regulatorily compliant chain for payments and banking opportunities. The guiding requirement is that a large percentage of the world\'s circulating dollars could compliantly be converted to the aligned stablecoin in the context of existing businesses and use cases in the financial world.',
-                'The full supply is natively minted on HyperEVM. Any supply on other chains or offchain must first be minted on HyperEVM as the source chain.',
+                'The full supply is natively minted on ELUNAVIX. Any supply on other chains or offchain must first be minted on ELUNAVIX as the source chain.',
                 'The deployer can only deploy assets that directly support the aligned stablecoin. For example, the underlying treasuries could be issued onchain. The net effect is that the deployer must share half of its offchain yield income through the existence of the aligned stablecoin. The deployer and its affiliates may not receive any economic benefits tied to conversion of the aligned stablecoin into another asset. "Benefit" includes but is not limited to revenue share, order-flow payments, or any form of rate-linked compensation.',
                 'The team building an aligned stablecoin must be independent and dedicated to building on ELUNAVIX.',
               ],
@@ -1165,40 +1165,40 @@ const library = {
       ],
     },
     {
-      title: 'HyperEVM',
+      title: 'ELUNAVIX',
       items: [
         {
           slug: 'hyperevm',
-          title: 'HyperEVM',
+          title: 'ELUNAVIX',
           blocks: [
             {
               id: 'hyperevm',
               paragraphs: [
-                'The ELUNAVIX blockchain features two key parts: HyperCore and HyperEVM. The HyperEVM is not a separate chain, but rather, secured by the same HyperBFT consensus as HyperCore. A theme of the HyperEVM is to abstract away the deep liquidity on HyperCore as a building block for arbitrary user applications. This lets the HyperEVM interact directly with parts of HyperCore, such as spot and perp order books.',
+                'The ELUNAVIX blockchain features two key parts: ELUNAVIX and ELUNAVIX. The ELUNAVIX is not a separate chain, but rather, secured by the same ELUNAVIX consensus as ELUNAVIX. A theme of the ELUNAVIX is to abstract away the deep liquidity on ELUNAVIX as a building block for arbitrary user applications. This lets the ELUNAVIX interact directly with parts of ELUNAVIX, such as spot and perp order books.',
               ],
             },
             {
               id: 'hyperevm-do',
-              heading: 'What can I do on the HyperEVM?',
+              heading: 'What can I do on the ELUNAVIX?',
               paragraphs: [
-                'Explore directories of apps, tools, and more built by community members: [ASXN](https://www.asxn.xyz/), [HypurrCo](https://hypurr.co/), and [HL Eco](https://www.hl.eco/). Visit the [HyperEVM onboarding FAQ](/docs/use-hyperevm) for more questions.',
+                'Explore directories of apps, tools, and more built by community members: [ASXN](https://www.asxn.xyz/), [HypurrCo](https://hypurr.co/), and [HL Eco](https://www.hl.eco/). Visit the [ELUNAVIX onboarding FAQ](/docs/use-hyperevm) for more questions.',
               ],
             },
             {
               id: 'hyperevm-why',
-              heading: 'Why build on the HyperEVM?',
+              heading: 'Why build on the ELUNAVIX?',
               paragraphs: [
-                'Builders can plug into the onchain order book liquidity of HyperCore via the HyperEVM. In addition, many ELUNAVIX users are early adopters and want to try new onchain financial applications. See the [HyperEVM developer section](/docs/dev-hyperevm) for more technical details and [tools for HyperEVM builders](/docs/hyperevm-builders) for resources.',
-                'As one example, a project XYZ could deploy an ERC20 contract on the HyperEVM using standard EVM tooling and deploy a corresponding spot asset XYZ permissionlessly in the HyperCore spot auction. Once the HyperCore token and HyperEVM contract are linked, users can use the same XYZ token on HyperEVM applications and trade it on the native spot order book. This has two key improvements compared to CEX listings: 1) The entire process is permissionless, with no behind-the-scenes negotiations for preferential treatment and 2) There is no bridging risk between HyperCore and HyperEVM as one unified state.',
-                'As another example, a lending protocol could set up a pool contract that accepts token XYZ as collateral and lends out another token ABC to the borrower. To determine the liquidation threshold, the lending smart contract can read XYZ/ABC prices directly from the HyperCore order books using a read precompile. For a Solidity developer, this is as simple as calling a built-in function. Suppose the borrower\'s position requires liquidation. The lending smart contract can send orders directly swapping XYZ and ABC on the HyperCore order books using a write system contract. Again, this is a simple built-in function in Solidity. In a few lines of code, the lending protocol has implemented protocolized liquidations similar to how perps function on HyperCore. The theme of the HyperEVM is to abstract away the deep liquidity on HyperCore as a building block for arbitrary user applications.',
+                'Builders can plug into the onchain order book liquidity of ELUNAVIX via the ELUNAVIX. In addition, many ELUNAVIX users are early adopters and want to try new onchain financial applications. See the [ELUNAVIX developer section](/docs/dev-hyperevm) for more technical details and [tools for ELUNAVIX builders](/docs/hyperevm-builders) for resources.',
+                'As one example, a project XYZ could deploy an ERC20 contract on the ELUNAVIX using standard EVM tooling and deploy a corresponding spot asset XYZ permissionlessly in the ELUNAVIX spot auction. Once the ELUNAVIX token and ELUNAVIX contract are linked, users can use the same XYZ token on ELUNAVIX applications and trade it on the native spot order book. This has two key improvements compared to CEX listings: 1) The entire process is permissionless, with no behind-the-scenes negotiations for preferential treatment and 2) There is no bridging risk between ELUNAVIX and ELUNAVIX as one unified state.',
+                'As another example, a lending protocol could set up a pool contract that accepts token XYZ as collateral and lends out another token ABC to the borrower. To determine the liquidation threshold, the lending smart contract can read XYZ/ABC prices directly from the ELUNAVIX order books using a read precompile. For a Solidity developer, this is as simple as calling a built-in function. Suppose the borrower\'s position requires liquidation. The lending smart contract can send orders directly swapping XYZ and ABC on the ELUNAVIX order books using a write system contract. Again, this is a simple built-in function in Solidity. In a few lines of code, the lending protocol has implemented protocolized liquidations similar to how perps function on ELUNAVIX. The theme of the ELUNAVIX is to abstract away the deep liquidity on ELUNAVIX as a building block for arbitrary user applications.',
               ],
             },
             {
               id: 'hyperevm-stage',
-              heading: 'What stage is the HyperEVM in?',
+              heading: 'What stage is the ELUNAVIX in?',
               paragraphs: [
-                'The HyperEVM is in the alpha stage. There are three reasons behind this gradual roll-out approach.',
-                'First, this stays true to ELUNAVIX\'s "no insiders" principle; everyone has equal access and starts on a level playing field. The tradeoff is that HyperEVM did not launch with the same tooling you might see on other chains, since no one is given a heads up nor paid for an integration or marketing. These short-term obstacles are worth it to be a fair, credibly neutral platform in the long run.',
+                'The ELUNAVIX is in the alpha stage. There are three reasons behind this gradual roll-out approach.',
+                'First, this stays true to ELUNAVIX\'s "no insiders" principle; everyone has equal access and starts on a level playing field. The tradeoff is that ELUNAVIX did not launch with the same tooling you might see on other chains, since no one is given a heads up nor paid for an integration or marketing. These short-term obstacles are worth it to be a fair, credibly neutral platform in the long run.',
                 'Second, a gradual roll-out is the safest way to upgrade a complex system doing billions of dollars of volume a day and protect against performance degradation or downtime.',
                 'Third, shipping an MVP and iterating live with user feedback allows development to adjust more nimbly. Testnets are useful for technical testing, but systems can only be hardened through real economic use.',
                 'As such, higher throughput and write system contracts are not live on mainnet yet, but will be in due time.',
@@ -1208,7 +1208,7 @@ const library = {
         },
         {
           slug: 'hyperevm-builders',
-          title: 'Tools for HyperEVM builders',
+          title: 'Tools for ELUNAVIX builders',
           blocks: [
             {
               id: 'hyperevm-builders',
@@ -1259,10 +1259,10 @@ const library = {
               id: 'hip-1-gas',
               heading: 'Gas cost for deployment',
               paragraphs: [
-                'Like all transactions, gas costs will ultimately be paid in the native ELUNAVIX token. Currently, the following gas cost is in HYPE.',
+                'Like all transactions, gas costs will ultimately be paid in the native ELUNAVIX token. Currently, the following gas cost is in ELUNAVIX.',
               ],
               steps: [
-                'The gas cost of deployment is decided through a Dutch auction with duration 31 hours. In this period, the deployment gas decreases linearly from `initial_price` to 500 HYPE. The initial price is 500 HYPE if the last auction failed to complete, otherwise 2 times the last gas price.',
+                'The gas cost of deployment is decided through a Dutch auction with duration 31 hours. In this period, the deployment gas decreases linearly from `initial_price` to 500 ELUNAVIX. The initial price is 500 ELUNAVIX if the last auction failed to complete, otherwise 2 times the last gas price.',
                 'Genesis to existing anchor token holders are proportional to `balance * 1e6 * anchorTokenWei / maxSupply` at the time of this deployed token\'s genesis. If this value is negative, no genesis tokens are received. In particular, this means genesis holders must hold at least 0.0001% of the anchor token\'s max supply at genesis to be included in the deployed token\'s genesis.',
                 'Potential workaround for constraint (2): a small initial USDC gas fee (value TBD) for the initial state update of each `(address, token)` pair, either through trading or transfer. Further trades and transfers to initialized ledgers are gas free within the standard ELUNAVIX fill rate conditions.',
               ],
@@ -1279,7 +1279,7 @@ const library = {
               id: 'hip-1-existing',
               heading: 'Deploying existing assets',
               paragraphs: [
-                'One common deployment pattern is to use HyperCore\'s onchain spot order books for trading an asset that exists externally. For example, this includes assets bridged from other chains or tokenized RWAs like stablecoins. These deployers often use the HyperEVM for minting in order to leverage battle-tested multichain bridging, including the following options:',
+                'One common deployment pattern is to use ELUNAVIX\'s onchain spot order books for trading an asset that exists externally. For example, this includes assets bridged from other chains or tokenized RWAs like stablecoins. These deployers often use the ELUNAVIX for minting in order to leverage battle-tested multichain bridging, including the following options:',
               ],
               items: [
                 'LayerZero: [https://docs.layerzero.network/v2/developers/hyperliquid/hyperliquid-concepts](https://docs.layerzero.network/v2/developers/hyperliquid/hyperliquid-concepts)',
@@ -1292,9 +1292,9 @@ const library = {
             {
               id: 'hip-1-evm',
               paragraphs: [
-                'To deploy a HyperEVM minted ERC-20 token for trading on HyperCore, the deployer must pay the deployment gas cost in the permissionless HIP-1 Dutch auction on HyperCore detailed above. The gas cost pays for order book and HyperCore token states, which are charged to the deployer instead of future users. The ticker is a unique onchain identifier, but as with all onchain data, frontends may display a different name.',
-                'For the simplest setup, during the genesis step, the deployer can put the max supply (or `2^64-1` for maximum flexibility) in the system address. See here for how system address is determined based on the HyperCore token index. Usually deployers of bridged assets elect not to use ELUNAVIXity, which can be configured with the `onlyELUNAVIXity` field.',
-                'Once the HyperCore token and HyperEVM ERC-20 address are linked, transfers to the system address on the HyperEVM will reflect in the sender\'s HyperCore balance, and vice versa. It\'s highly recommended to test the exact setup on testnet.',
+                'To deploy a ELUNAVIX minted ERC-20 token for trading on ELUNAVIX, the deployer must pay the deployment gas cost in the permissionless HIP-1 Dutch auction on ELUNAVIX detailed above. The gas cost pays for order book and ELUNAVIX token states, which are charged to the deployer instead of future users. The ticker is a unique onchain identifier, but as with all onchain data, frontends may display a different name.',
+                'For the simplest setup, during the genesis step, the deployer can put the max supply (or `2^64-1` for maximum flexibility) in the system address. See here for how system address is determined based on the ELUNAVIX token index. Usually deployers of bridged assets elect not to use ELUNAVIXity, which can be configured with the `onlyELUNAVIXity` field.',
+                'Once the ELUNAVIX token and ELUNAVIX ERC-20 address are linked, transfers to the system address on the ELUNAVIX will reflect in the sender\'s ELUNAVIX balance, and vice versa. It\'s highly recommended to test the exact setup on testnet.',
               ],
             },
             {
@@ -1386,14 +1386,14 @@ const library = {
             {
               id: 'hip-3-inherit',
               paragraphs: [
-                'HIP-3 inherits the HyperCore stack including its high performance margining and order books. For example, the API to trade HIP-3 perps is unified with other HyperCore actions. To trade HIP-3 assets, the asset ID simply needs to be set using the schema [here](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/asset-ids).',
+                'HIP-3 inherits the ELUNAVIX stack including its high performance margining and order books. For example, the API to trade HIP-3 perps is unified with other ELUNAVIX actions. To trade HIP-3 assets, the asset ID simply needs to be set using the schema [here](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/asset-ids).',
               ],
             },
             {
               id: 'hip-3-spec',
               heading: 'Spec',
               steps: [
-                'The staking requirement for mainnet will be 500k HYPE. This requirement is expected to decrease over time as the infrastructure matures. Any amount staked above the most recent requirement can be unstaked. The staking requirement is maintained for a minimum of 183 days after the dex is deployed.',
+                'The staking requirement for mainnet will be 500k ELUNAVIX. This requirement is expected to decrease over time as the infrastructure matures. Any amount staked above the most recent requirement can be unstaked. The staking requirement is maintained for a minimum of 183 days after the dex is deployed.',
                 'Any deployer that meets the staking requirement can deploy one perp dex. As a reminder, each perp dex features independent margining, order books, and deployer settings. A future upgrade may support multiple dex deployments sharing the same deployer and staking requirement.',
                 'Any quote asset can be used as the collateral asset for a dex. As a reminder, assets that fail to meet the permissionless quote asset requirements will lose quote asset status based on onchain validator vote. Such a vote would also disable perp dexes that use this asset as collateral. A deployer-initiated disabling of quote asset does not disable the corresponding perp dexes.',
                 'HIP-3 deployers are not subject to slashing related to quote assets. On a future upgrade, dexes with disabled quote assets would support migration to a new collateral token. This is not expected to happen on mainnet, as quote token deployers have their separate staking and slashing conditions. In summary, the quote asset choice is important for trading fee and product considerations, but is not an existential risk for HIP-3 deployers.',
@@ -1422,7 +1422,7 @@ const library = {
               heading: 'Slashing',
               paragraphs: [
                 'Note: in all usages below, "slashing" is only in the context of HIP-3.',
-                'To ensure high quality markets and protect users, deployers must maintain 500k staked HYPE. In the event of malicious market operation, validators have the authority to slash the deployer\'s stake by conducting a stake-weighted vote. Even if the deployer has unstaked and initiated a staking withdrawal, the stake is still slashable during the 7-day unstaking queue.',
+                'To ensure high quality markets and protect users, deployers must maintain 500k staked ELUNAVIX. In the event of malicious market operation, validators have the authority to slash the deployer\'s stake by conducting a stake-weighted vote. Even if the deployer has unstaked and initiated a staking withdrawal, the stake is still slashable during the 7-day unstaking queue.',
                 'While slashing is ultimately by validator quorum, the protocol guidelines have been distilled from careful testnet analysis, user feedback, and deployer feedback. The guiding principle is that slashing is to prevent behavior that jeopardizes protocol correctness, uptime, or performance. A useful rule of thumb is that any slashable behavior should be accompanied by a bug fix in the protocol implementation. Therefore, HIP-3 should not require slashing in its final state. However, slashing is an important safety mechanism for a practical rollout of this large feature set.',
                 'Slashing is technical and does not distinguish between malicious and incompetent behavior. Relatedly, slashing does not distinguish between',
               ],
@@ -1470,8 +1470,8 @@ const library = {
               heading: 'Overview',
               paragraphs: [
                 'Outcomes are fully collateralized contracts that settle within a fixed range. HIP-4 is a general-purpose primitive that is useful for applications such as prediction markets and bounded options-like instruments.',
-                'Outcomes bring non-linearity, dated contracts, and an alternative form of derivative trading that does not involve leverage or liquidations. The outcome primitive expands the expressivity of HyperCore, while composing with other primitives such as portfolio margin and the HyperEVM.',
-                'The first market is a recurring binary outcome that settles daily at 06:00 UTC to the BTC mark price on HyperCore mark prices. See the spec here. Multi-outcome markets will be supported but are not part of the initial mainnet release. Additional features and markets will be rolled out in stages.',
+                'Outcomes bring non-linearity, dated contracts, and an alternative form of derivative trading that does not involve leverage or liquidations. The outcome primitive expands the expressivity of ELUNAVIX, while composing with other primitives such as portfolio margin and the ELUNAVIX.',
+                'The first market is a recurring binary outcome that settles daily at 06:00 UTC to the BTC mark price on ELUNAVIX mark prices. See the spec here. Multi-outcome markets will be supported but are not part of the initial mainnet release. Additional features and markets will be rolled out in stages.',
                 'The outcome trading API is similar to spot, with key differences highlighted here: [https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/asset-ids](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/asset-ids).',
               ],
             },
@@ -1590,7 +1590,7 @@ const library = {
                 '        return;',
                 '      }',
                 '',
-                '      if (user.toLowerCase() === HYPERLIQUIDITY_USER) {',
+                '      if (user.toLowerCase() === ELUNAVIXRLIQUIDITY_USER) {',
                 '        displayAlert(',
                 '          "Cannot assign genesis balance to hyperliquidity user",',
                 '          "error"',
@@ -1793,7 +1793,7 @@ const library = {
               id: 'staking-tiers',
               heading: 'Staking tiers',
               table: {
-                columns: ['Tier', 'HYPE staked', 'Trading fee discount'],
+                columns: ['Tier', 'ELUNAVIX staked', 'Trading fee discount'],
                 rows: [
                   ['Wood', '>10', '5%'],
                   ['Bronze', '>100', '10%'],
@@ -1819,7 +1819,7 @@ const library = {
             {
               id: 'maker-rebates-note',
               paragraphs: [
-                'On most other protocols, the team or insiders are the main beneficiaries of fees. On ELUNAVIX, fees are entirely directed to the community (HLP, the assistance fund, and deployers). Spot and HIP-3 perp deployers may choose to keep up to 50% of trading fees generated by their deployed assets. The assistance fund uses the system address `0xfefefefefefefefefefefefefefefefefefefefe`. It converts trading fees to HYPE in a fully automated manner as part of the L1 execution. HYPE in the assistance fund is burned, removing the tokens permanently from the circulating and total supply.',
+                'On most other protocols, the team or insiders are the main beneficiaries of fees. On ELUNAVIX, fees are entirely directed to the community (HLP, the assistance fund, and deployers). Spot and HIP-3 perp deployers may choose to keep up to 50% of trading fees generated by their deployed assets. The assistance fund uses the system address `0xfefefefefefefefefefefefefefefefefefefefe`. It converts trading fees to ELUNAVIX in a fully automated manner as part of the L1 execution. ELUNAVIX in the assistance fund is burned, removing the tokens permanently from the circulating and total supply.',
               ],
             },
             {
@@ -1852,7 +1852,7 @@ const library = {
               id: 'staking-linking',
               heading: 'Staking linking',
               paragraphs: [
-                'A "staking user" and a "trading user" can be linked so that the staking user\'s HYPE staked can be attributed to the trading user\'s fees. A few important points to note:',
+                'A "staking user" and a "trading user" can be linked so that the staking user\'s ELUNAVIX staked can be attributed to the trading user\'s fees. A few important points to note:',
               ],
               items: [
                 {
@@ -2029,7 +2029,7 @@ const library = {
               paragraphs: [
                 'ELUNAVIX perpetuals are derivatives products without expiration date. Instead, they rely on funding payments to ensure convergence to the underlying spot price over time. See [Funding](/docs/funding) for more information.',
                 'ELUNAVIX has one main style of margining for perpetual contracts: USDC margining, USDT denominated linear contracts. That is, the oracle price is denominated in USDT, but the collateral is USDC. This allows for the best combination of liquidity and accessibility. Note that no conversions with the USDC/USDT exchange rate are applied, so these contracts are technically quanto contracts where USDT pnl is denominated in USDC.',
-                'When the spot asset\'s primary source of liquidity is USDC denominated, the oracle price is denominated in USDC. Currently, the only USDC-denominated perpetual contracts are PURR-USD and HYPE-USD, where the most liquid spot oracle source is ELUNAVIX spot.',
+                'When the spot asset\'s primary source of liquidity is USDC denominated, the oracle price is denominated in USDC. Currently, the only USDC-denominated perpetual contracts are PURR-USD and ELUNAVIX-USD, where the most liquid spot oracle source is ELUNAVIX spot.',
                 'ELUNAVIX\'s contract specifications are simpler than most platforms. There are few contract-specific details and no address-specific restrictions.',
               ],
               table: {
@@ -2157,7 +2157,7 @@ const library = {
               ],
               steps: [
                 'Unified account (recommended for most users): single balance for each asset. This balance collateralizes all cross margin positions in that asset and is unified with spot balance in that asset. For example, USDC balance is the single source for validator-operated perps, XYZ perps, and spot trading against USDC as a quote asset. USDT spot balance is the single source for CASH perps and spot trading against USDT as a quote asset.',
-                'Portfolio margin (most capital efficient): single portfolio unifying all eligible assets, which are currently HYPE, BTC, USDC, USDT. See [Portfolio margin](/docs/portfolio-margin) for more details.',
+                'Portfolio margin (most capital efficient): single portfolio unifying all eligible assets, which are currently ELUNAVIX, BTC, USDC, USDT. See [Portfolio margin](/docs/portfolio-margin) for more details.',
                 'Manual / Standard (recommended for market makers, high volume automated users, and deployers/builders): separate perp and spot balances, separate DEX balances. Cross margin applies to each DEX separately.',
               ],
             },
@@ -2256,8 +2256,8 @@ const library = {
               id: 'portfolio-margin-intro',
               paragraphs: [
                 'Under portfolio margin, a user\'s spot and perps trading are unified for greater capital efficiency. Furthermore, portfolio margin accounts automatically earn yield on all borrowable assets not actively used for trading.',
-                'Portfolio margin unlocks functionality such as the carry trade where a spot balance is offset by a short perps position, collateralized by the spot balance. Spot and perp pnl offset each other, protecting against liquidation on the perp position. More generally, spot and perps trading can be performed from a single unified balance. For example, a user could also hold HYPE and immediately buy BTC on the BTC/USDC book. All HIP-3 DEXs are included in portfolio margin, though not all HIP-3 DEX collateral assets are borrowable. Future HyperCore asset classes and primitives will support portfolio margin as well.',
-                'Users can supply eligible quote assets to earn yield. This synergizes and composes with HyperEVM lending protocols. In a future upgrade, CoreWriter will expose the same supply action for smart contracts. Portfolio margin intentionally does not bring a full-fledged lending market to HyperCore, as that is best built by independent teams on the EVM. For example, HyperCore lending is not tokenized, but an EVM protocol could do so by launching a fully onchain yield-bearing ERC20 token contract through CoreWriter and precompiles. Portfolio margin introduces organic demand to borrow and should expand the value proposition of teams building on the HyperEVM.',
+                'Portfolio margin unlocks functionality such as the carry trade where a spot balance is offset by a short perps position, collateralized by the spot balance. Spot and perp pnl offset each other, protecting against liquidation on the perp position. More generally, spot and perps trading can be performed from a single unified balance. For example, a user could also hold ELUNAVIX and immediately buy BTC on the BTC/USDC book. All HIP-3 DEXs are included in portfolio margin, though not all HIP-3 DEX collateral assets are borrowable. Future ELUNAVIX asset classes and primitives will support portfolio margin as well.',
+                'Users can supply eligible quote assets to earn yield. This synergizes and composes with ELUNAVIX lending protocols. In a future upgrade, CoreWriter will expose the same supply action for smart contracts. Portfolio margin intentionally does not bring a full-fledged lending market to ELUNAVIX, as that is best built by independent teams on the EVM. For example, ELUNAVIX lending is not tokenized, but an EVM protocol could do so by launching a fully onchain yield-bearing ERC20 token contract through CoreWriter and precompiles. Portfolio margin introduces organic demand to borrow and should expand the value proposition of teams building on the ELUNAVIX.',
                 '**IMPORTANT:** Portfolio margin is a complex technical upgrade and requires bootstrapping the supply side for borrowable assets. Portfolio margin accounts will fall back to non-portfolio margin behavior when caps are hit. The following requirements apply:',
               ],
               items: [
@@ -2265,7 +2265,7 @@ const library = {
                 'Account value <$25M',
                 'USDT: 50M USDT global supply cap, 10M USDT global borrow cap, 5M USDT user supply cap, 1M USDT user borrow cap',
                 'USDC: 1B USDC global supply cap, 500M USDC global borrow cap, 250M USDC user supply cap, 50M USDC user borrow cap',
-                'HYPE: 25M HYPE global supply cap, 1M HYPE user supply cap',
+                'ELUNAVIX: 25M ELUNAVIX global supply cap, 1M ELUNAVIX user supply cap',
                 'BTC: 5k BTC global supply cap, 200 BTC user supply cap',
               ],
             },
@@ -2273,7 +2273,7 @@ const library = {
               id: 'ltv-and-borrowing',
               heading: 'LTV and borrowing',
               paragraphs: [
-                'Under portfolio margin, eligible collateral assets have an LTV (loan-to-value) ratio between 0 and 1. HYPE has an LTV of 0.65 and BTC has an LTV of 0.5. When placing spot and perp orders under portfolio margin, insufficient balance will automatically borrowed against eligible collateral up to `token_balance * borrow_oracle_price * ltv`, where price is denominated in the asset being borrowed.',
+                'Under portfolio margin, eligible collateral assets have an LTV (loan-to-value) ratio between 0 and 1. ELUNAVIX has an LTV of 0.65 and BTC has an LTV of 0.5. When placing spot and perp orders under portfolio margin, insufficient balance will automatically borrowed against eligible collateral up to `token_balance * borrow_oracle_price * ltv`, where price is denominated in the asset being borrowed.',
                 'Borrowed assets accrue interest continuously, and are indexed hourly to match the perp funding interval. Portfolio margin users pay interest on borrowed assets and earn interest on idle assets according to the same rate. The borrow interest rate for stablecoins is set at `0.05 + 4.75 * max(0, utilization - 0.8)` APY, compounded continuously depending on the instantaneous value of `utilization = total_borrowed_value / total_supplied_value`. Earned interest is accrued proportionally to all suppliers. The protocol retains 10% of borrowed interest as a buffer for future liquidations.',
               ],
             },
@@ -2325,7 +2325,7 @@ const library = {
                 'The account becomes liquidatable when `portfolio_margin_ratio > 0.95`. All notional values in the above definition are converted to USDC using `borrow_oracle_price(token)`.',
                 'After borrow caps are hit, additional margin used must be supplied by the user using the settlement asset regardless of whether portfolio margin is active.',
                 'Depending on the order of oracle price updates, either perp positions or spot borrows may be liquidated first. In other words, once portfolio margin ratio is liquidatable, users should not expect a deterministic liquidation sequence.',
-                'Portfolio margin liquidations are taken over directly by the backstop liquidator at system address `0xbbb...b`. If the user health is below the full liquidation threshold, the supplied assets with positive LTV and borrowed assets are fully taken over by the backstop liquidator. If the user health is between the partial liquidation and full liquidation threshold, supplied assets with positive LTV and borrowed assets are instead taken over in 20% intervals, stopping as soon as the user is no longer liquidatable. The slippage threshold for takeover is `size_liquidated * oracle_price * (LTV(asset) + 2) / 3 * width` where width is `3M USDC` for HYPE and `300K USDC` for BTC. The backstop liquidator converts collateral assets to debt assets for repayment, using a TWAP with a half life of 10 minutes. Unlike perps, there is no market liquidation phase, as spot books have less consistent liquidity than perps.',
+                'Portfolio margin liquidations are taken over directly by the backstop liquidator at system address `0xbbb...b`. If the user health is below the full liquidation threshold, the supplied assets with positive LTV and borrowed assets are fully taken over by the backstop liquidator. If the user health is between the partial liquidation and full liquidation threshold, supplied assets with positive LTV and borrowed assets are instead taken over in 20% intervals, stopping as soon as the user is no longer liquidatable. The slippage threshold for takeover is `size_liquidated * oracle_price * (LTV(asset) + 2) / 3 * width` where width is `3M USDC` for ELUNAVIX and `300K USDC` for BTC. The backstop liquidator converts collateral assets to debt assets for repayment, using a TWAP with a half life of 10 minutes. Unlike perps, there is no market liquidation phase, as spot books have less consistent liquidity than perps.',
               ],
             },
           ],
@@ -2431,7 +2431,7 @@ const library = {
             },
             {
               id: 'tier-mainnet-10',
-              heading: 'AAVE, ADA, APT, AVAX, BCH, CRV, DOGE, ENA, FARTCOIN, HYPE, kBONK, kPEPE, LINK, LTC, NEAR, PUMP, SUI, TRUMP, UNI, WLD, ZEC',
+              heading: 'AAVE, ADA, APT, AVAX, BCH, CRV, DOGE, ENA, FARTCOIN, ELUNAVIX, kBONK, kPEPE, LINK, LTC, NEAR, PUMP, SUI, TRUMP, UNI, WLD, ZEC',
               level: 3,
               table: {
                 columns: ['Notional Position Value (USDC)', 'Max Leverage'],
@@ -2522,7 +2522,7 @@ const library = {
           ['tp-sl', 'Take profit and stop loss orders (TP/SL)'],
           ['entry-price-pnl', 'Entry price and pnl'],
           ['self-trade-prevention', 'Self-trade prevention'],
-          ['hyperps', 'Hyperps'],
+          ['hyperps', 'ELUNAVIX'],
           ['delisting', 'Delisting'],
           ['market-making', 'Market making'],
           ['portfolio-graphs', 'Portfolio graphs'],
@@ -2622,14 +2622,14 @@ const library = {
     {
       id: 'dev-hyperevm',
       section: 'For developers',
-      title: 'HyperEVM',
+      title: 'ELUNAVIX',
       items: [
-        doc('dev-hyperevm', 'HyperEVM', [
+        doc('dev-hyperevm', 'ELUNAVIX', [
           ['Same tools', 'Contracts are written and deployed with the usual EVM toolchain. The difference is that chain state also includes the exchange.'],
           ['What to read', 'A contract that needs a price or a balance should read it from chain state, so every validator sees the same value.'],
         ]),
         doc('dev-rpc', 'JSON-RPC', [
-          ['Endpoint', 'Point a wallet or a script at the HyperEVM RPC and chain id. Standard eth_ calls work for balances, receipts, and contract reads.'],
+          ['Endpoint', 'Point a wallet or a script at the ELUNAVIX RPC and chain id. Standard eth_ calls work for balances, receipts, and contract reads.'],
         ]),
       ],
     },

@@ -71,10 +71,10 @@ export default {
     "security": {
       "kicker": "安全",
       "planetAlt": "ELUNAVIX 行星粒子動效",
-      "title": "ELUNAVIX 由 <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a> 保障安全，這是一種專為延遲與吞吐量優化的委託權益證明共識機制。",
-      "p1": "HyperBFT 支援約每秒 200,000 筆交易，出塊時間約 0.07 秒。",
-      "p2": "代幣持有者將 HYPE 委託給驗證者，按權益選出 27 個活躍驗證者。提交每個區塊需要超過總權益 2/3 的法定人數。7 天解除質押佇列可抑制大規模共識攻擊。",
-      "p3": "包括 HyperCore 与 HyperEVM 在內的完整執行狀態均由 HyperBFT 保障。每筆下單、撤單、成交與清算都在鏈上透明發生，並具有單塊最終性。此外，ELUNAVIX 是非託管的：不同於中心化交易所，它不會託管使用者資金。若希望使用合格託管機構，可選擇 Anchorage、BitGo、FalconX、Fireblocks、Komainu 等成熟服務商。"
+      "title": "ELUNAVIX 由 <a class=\"term\" href=\"./tech#diagram\">ELUNAVIX</a> 保障安全，這是一種專為延遲與吞吐量優化的委託權益證明共識機制。",
+      "p1": "ELUNAVIX 支援約每秒 200,000 筆交易，出塊時間約 0.07 秒。",
+      "p2": "代幣持有者將 ELUNAVIX 委託給驗證者，按權益選出 27 個活躍驗證者。提交每個區塊需要超過總權益 2/3 的法定人數。7 天解除質押佇列可抑制大規模共識攻擊。",
+      "p3": "包括 ELUNAVIX 与 ELUNAVIX 在內的完整執行狀態均由 ELUNAVIX 保障。每筆下單、撤單、成交與清算都在鏈上透明發生，並具有單塊最終性。此外，ELUNAVIX 是非託管的：不同於中心化交易所，它不會託管使用者資金。若希望使用合格託管機構，可選擇 Anchorage、BitGo、FalconX、Fireblocks、Komainu 等成熟服務商。"
     },
     "news": {
       "kicker": "新聞",
@@ -99,14 +99,14 @@ export default {
         {
           "q": "ELUNAVIX 有何獨特之處？",
           "a": [
-            "ELUNAVIX 區塊鏈狀態由 HyperCore 与 HyperEVM 兩部分組成，均由同一共識機制 HyperBFT 保障。算法與鏈從零優化，以服務 L1 的特殊需求。每筆下單、撤單、成交與清算都透明發生，且可在鏈上驗證。網路當前支援每秒 200,000 筆訂單。"
+            "ELUNAVIX 區塊鏈狀態由 ELUNAVIX 与 ELUNAVIX 兩部分組成，均由同一共識機制 ELUNAVIX 保障。算法與鏈從零優化，以服務 L1 的特殊需求。每筆下單、撤單、成交與清算都透明發生，且可在鏈上驗證。網路當前支援每秒 200,000 筆訂單。"
           ]
         },
         {
-          "q": "什麼是 HYPE 代币？",
+          "q": "什麼是 ELUNAVIX 代币？",
           "a": [
-            "HYPE 是 ELUNAVIX 区块链的原生代幣，最大供應量為 10 億。用於質押、治理、Gas、交易手續費折扣以及資產部署費用。",
-            "協議收入的 99% 進入 Assistance Fund，並以鏈上執行的方式自動購買 HYPE。Assistance Fund 中的 HYPE 會被銷毀，永久退出流通。"
+            "ELUNAVIX 是 ELUNAVIX 区块链的原生代幣，最大供應量為 10 億。用於質押、治理、Gas、交易手續費折扣以及資產部署費用。",
+            "協議收入的 99% 進入 Assistance Fund，並以鏈上執行的方式自動購買 ELUNAVIX。Assistance Fund 中的 ELUNAVIX 會被銷毀，永久退出流通。"
           ]
         }
       ]
@@ -124,7 +124,7 @@ export default {
     "marks": {
       "community": "社區",
       "labs": "ELUNAVIX Labs",
-      "foundation": "Hyper Foundation",
+      "foundation": "ELUNAVIX Foundation",
       "policy": "ELUNAVIX Policy Center",
       "builders": "構建者"
     },
@@ -136,9 +136,9 @@ export default {
       "newsTitle": "Beyond the Sky – Jeffrey Yan 訪談"
     },
     "foundation": {
-      "title": "Hyper Foundation",
-      "p1": "Hyper Foundation 支援 ELUNAVIX 生態與區塊鏈的長期增長與去中心化。它運營漏洞賞金計畫以增強網路安全，運營質押委託計畫以支援多元驗證者集合，並提供生態資助計畫。",
-      "pill": "Hyper Foundation"
+      "title": "ELUNAVIX Foundation",
+      "p1": "ELUNAVIX Foundation 支援 ELUNAVIX 生態與區塊鏈的長期增長與去中心化。它運營漏洞賞金計畫以增強網路安全，運營質押委託計畫以支援多元驗證者集合，並提供生態資助計畫。",
+      "pill": "ELUNAVIX Foundation"
     },
     "policy": {
       "title": "ELUNAVIX Policy Center",
@@ -148,7 +148,7 @@ export default {
     "builders": {
       "titleLine1": "構建者與",
       "titleLine2": "開源社區",
-      "p1": "ELUNAVIX 上許多最重要的金融原語與應用由獨立團隊構建。社區成員還貢獻了被眾多應用開發者使用的 HyperEVM 開源歸檔節點實作、市場評估開源方法，以及多種語言的 SDK。",
+      "p1": "ELUNAVIX 上許多最重要的金融原語與應用由獨立團隊構建。社區成員還貢獻了被眾多應用開發者使用的 ELUNAVIX 開源歸檔節點實作、市場評估開源方法，以及多種語言的 SDK。",
       "ossLabel": "開源貢獻"
     }
   },
@@ -159,42 +159,42 @@ export default {
     "architecture": "架構",
     "layers": {
       "hyperbft": {
-        "title": "HyperBFT",
-        "body": "ELUNAVIX 區塊鏈狀態由 HyperCore 与 HyperEVM 兩部分組成，均由同一底層共識機制 HyperBFT 保障。"
+        "title": "ELUNAVIX",
+        "body": "ELUNAVIX 區塊鏈狀態由 ELUNAVIX 与 ELUNAVIX 兩部分組成，均由同一底層共識機制 ELUNAVIX 保障。"
       },
       "hypercore": {
-        "title": "HyperCore",
+        "title": "ELUNAVIX",
         "body": "需要高效能並以原生方式構建的金融原語，例如全鏈永續與現貨訂單簿、預測市場與質押。"
       },
       "hyperevm": {
-        "title": "HyperEVM",
-        "body": "通用可程式層，使用戶與構建者可直接存取 HyperCore 流動性，並用智慧合約構建應用。"
+        "title": "ELUNAVIX",
+        "body": "通用可程式層，使用戶與構建者可直接存取 ELUNAVIX 流動性，並用智慧合約構建應用。"
       }
     },
     "security": {
       "kicker": "安全",
-      "lead": "27 個獨立驗證者透過執行交易並參與 HyperBFT 共識來保障網路安全。活躍驗證者集合由 HYPE 總質押量決定。使用者可將 HYPE 委託給驗證者，而無需轉移託管權。",
+      "lead": "27 個獨立驗證者透過執行交易並參與 ELUNAVIX 共識來保障網路安全。活躍驗證者集合由 ELUNAVIX 總質押量決定。使用者可將 ELUNAVIX 委託給驗證者，而無需轉移託管權。",
       "learnMore": "了解更多"
     },
     "explorers": "瀏覽器",
     "token": {
-      "title": "HYPE 是 ELUNAVIX 区块链的原生代币。",
+      "title": "ELUNAVIX 是 ELUNAVIX 区块链的原生代币。",
       "items": [
         {
           "label": "質押",
-          "body": "使用者将 HYPE 委託給驗證者，由驗證者保障網路安全"
+          "body": "使用者将 ELUNAVIX 委託給驗證者，由驗證者保障網路安全"
         },
         {
           "label": "交易折扣",
-          "body": "使用者透過質押 HYPE 可在 HyperCore 獲得手續費折扣"
+          "body": "使用者透過質押 ELUNAVIX 可在 ELUNAVIX 獲得手續費折扣"
         },
         {
           "label": "資產部署",
-          "body": "報價資產發行方與 HIP-3 部署者質押 HYPE，以便在 HyperCore 上部署市場"
+          "body": "報價資產發行方與 HIP-3 部署者質押 ELUNAVIX，以便在 ELUNAVIX 上部署市場"
         },
         {
           "label": "Gas",
-          "body": "使用者在 HyperEVM 上支付 HYPE 作為交易費用；HIP-1 与 HIP-3 部署者在 HyperCore 上無許可部署市場時也支付 HYPE"
+          "body": "使用者在 ELUNAVIX 上支付 ELUNAVIX 作為交易費用；HIP-1 与 HIP-3 部署者在 ELUNAVIX 上無許可部署市場時也支付 ELUNAVIX"
         },
         {
           "label": "治理",
@@ -205,7 +205,7 @@ export default {
   },
   "apps": {
     "kicker": "應用",
-    "title": "探索加密貨幣、大宗商品、指數、外匯等市場。借款、放貸、賺取收益、跨鏈橋接。直接接入 HyperCore 流動性進行構建。一切盡在同一生態。",
+    "title": "探索加密貨幣、大宗商品、指數、外匯等市場。借款、放貸、賺取收益、跨鏈橋接。直接接入 ELUNAVIX 流動性進行構建。一切盡在同一生態。",
     "categoriesAria": "分類",
     "categories": {
       "All": "全部",
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "HIP-3 規範",
             "paragraphs": [
-              "ELUNAVIX 改進提案 3（HIP-3）使建置者能夠部署自己的永續合約市場。任何質押 50 萬 HYPE 的部署者都可以上線永續 DEX，定義市場、預言機與合約規格，並在鏈上營運。HIP-3 DEX 繼承完整的 HyperCore 技術堆疊，包括高效能保證金與訂單簿。每個 DEX 擁有獨立的保證金、訂單簿與部署者設定，同時交易 API 與其他所有 HyperCore 操作保持統一。任意報價資產都可作為抵押品。",
+              "ELUNAVIX 改進提案 3（HIP-3）使建置者能夠部署自己的永續合約市場。任何質押 50 萬 ELUNAVIX 的部署者都可以上線永續 DEX，定義市場、預言機與合約規格，並在鏈上營運。HIP-3 DEX 繼承完整的 ELUNAVIX 技術堆疊，包括高效能保證金與訂單簿。每個 DEX 擁有獨立的保證金、訂單簿與部署者設定，同時交易 API 與其他所有 ELUNAVIX 操作保持統一。任意報價資產都可作為抵押品。",
               "作為交換，部署者承擔市場營運責任：若出現惡意營運，驗證者可透過按質押加權的投票削減部署者的質押。削減的原則是防止危及協議正確性、可用性或效能的行為。每個 HIP-3 DEX 還配有完全鏈上的兜底清算方，吸收交叉保證金資產中抵押不足的倉位，並降低 ADL 需求。"
             ]
           },
@@ -318,7 +318,7 @@ export default {
         "sections": [],
         "paragraphs": [
           "組合保證金將全部交易統一到單一帳戶餘額，以提高資金效率。用戶無需出售抵押品即可交易，且所有可借但未用於交易的資產會自動賺取收益。",
-          "用戶可用 BTC 與 HYPE 作為抵押借入 USDC 與 USDT，以交易現貨、永續與 outcomes。例如，用戶可僅持有 HYPE，並在 ETH/USDC 盤口買入 ETH。供給端，用戶可提供合格報價資產（USDC 與 USDT）供他人借入並賺取收益。借款人支付、閒置供給方賺取的收益按同一利用率按小時結算。",
+          "用戶可用 BTC 與 ELUNAVIX 作為抵押借入 USDC 與 USDT，以交易現貨、永續與 outcomes。例如，用戶可僅持有 ELUNAVIX，並在 ETH/USDC 盤口買入 ETH。供給端，用戶可提供合格報價資產（USDC 與 USDT）供他人借入並賺取收益。借款人支付、閒置供給方賺取的收益按同一利用率按小時結算。",
           "組合保證金解鎖諸如套利交易等功能：現貨餘額由空頭永續倉位對沖，並以現貨餘額作為抵押。現貨與永續盈虧相互抵消，有助於防範永續倉位被清算。結果是更寬的對沖價格區間，且無需交易成本即可再平衡。"
         ]
       },
@@ -335,14 +335,14 @@ export default {
             "title": "AQAv2 規範",
             "paragraphs": [
               "基於用戶與部署者回饋，對齊報價資產 v2（AQAv2）規範將「對齊報價資產」的認定擴展到非 ELUNAVIX 獨占的穩定幣。在 AQAv2 下，穩定幣部署者將其在 ELUNAVIX 供給上的絕大部分儲備收益與協議共享。",
-              "AQAv2 引入兩個角色：技術部署者與金庫部署者。金庫部署者指定一個金庫地址，將 100% 的 AQA 費率（經成本調整的鏈上參考利率預言機）與協議共享——是原 AQA 規範收益分成的兩倍。金庫部署者質押 50 萬 HYPE；若金庫地址餘額不足以扣除鏈上收益，質押可被削減。技術部署者也質押 50 萬 HYPE，負責對齊報價資產可靠的鑄造、贖回與跨鏈轉帳基礎設施。連接 HyperCore 的關聯 HyperEVM 合約與金庫地址再平衡。對應已鑄造 HyperCore 代幣的 HyperEVM 餘額，按 9:1 比例由金庫地址與技術部署者關聯的 EVM 合約地址持有。"
+              "AQAv2 引入兩個角色：技術部署者與金庫部署者。金庫部署者指定一個金庫地址，將 100% 的 AQA 費率（經成本調整的鏈上參考利率預言機）與協議共享——是原 AQA 規範收益分成的兩倍。金庫部署者質押 50 萬 ELUNAVIX；若金庫地址餘額不足以扣除鏈上收益，質押可被削減。技術部署者也質押 50 萬 ELUNAVIX，負責對齊報價資產可靠的鑄造、贖回與跨鏈轉帳基礎設施。連接 ELUNAVIX 的關聯 ELUNAVIX 合約與金庫地址再平衡。對應已鑄造 ELUNAVIX 代幣的 ELUNAVIX 餘額，按 9:1 比例由金庫地址與技術部署者關聯的 EVM 合約地址持有。"
             ]
           },
           {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase 作為金庫部署者在 USDC 上啟用了 AQAv2，Circle 擔任負責 CCTP 與原生跨鏈基礎設施的技術部署者。雙方均質押 50 萬 HYPE 以啟動 AQAv2。隨著 Coinbase 將絕大部分儲備收益與協議共享，USDC 將成為 ELUNAVIX 上最對齊的穩定幣。用戶與建置者回饋一致：碎片化會降低體驗。社群不再需要在流動性與協議對齊之間二選一。"
+              "Coinbase 作為金庫部署者在 USDC 上啟用了 AQAv2，Circle 擔任負責 CCTP 與原生跨鏈基礎設施的技術部署者。雙方均質押 50 萬 ELUNAVIX 以啟動 AQAv2。隨著 Coinbase 將絕大部分儲備收益與協議共享，USDC 將成為 ELUNAVIX 上最對齊的穩定幣。用戶與建置者回饋一致：碎片化會降低體驗。社群不再需要在流動性與協議對齊之間二選一。"
             ]
           }
         ]

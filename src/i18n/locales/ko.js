@@ -71,10 +71,10 @@ export default {
     "security": {
       "kicker": "보안",
       "planetAlt": "ELUNAVIX 행성 파티클",
-      "title": "ELUNAVIX는 지연 시간과 처리량에 맞게 최적화된 위임형 지분 증명 합의 메커니즘 <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>로 보호됩니다.",
-      "p1": "HyperBFT는 약 초당 200,000건의 트랜잭션과 0.07초 블록 시간을 지원합니다.",
-      "p2": "토큰 보유자는 HYPE를 검증자에게 위임하며, 지분에 따라 27개의 활성 검증자가 선정됩니다. 각 블록을 확정하려면 총 지분의 2/3를 넘는 정족수가 필요합니다. 7일 언스테이킹 대기열이 대규모 합의 공격을 억제합니다.",
-      "p3": "HyperCore와 HyperEVM을 포함한 전체 실행 상태는 HyperBFT로 보호됩니다. 모든 주문, 취소, 체결, 청산은 온체인에서 투명하게 이루어지며 한 블록 최종성을 가집니다. 또한 ELUNAVIX는 비수탁형입니다. 중앙화 거래소와 달리 사용자 자금을 수탁하지 않습니다. 적격 수탁 기관을 선호하는 경우 Anchorage, BitGo, FalconX, Fireblocks, Komainu 등에서 선택할 수 있습니다."
+      "title": "ELUNAVIX는 지연 시간과 처리량에 맞게 최적화된 위임형 지분 증명 합의 메커니즘 <a class=\"term\" href=\"./tech#diagram\">ELUNAVIX</a>로 보호됩니다.",
+      "p1": "ELUNAVIX는 약 초당 200,000건의 트랜잭션과 0.07초 블록 시간을 지원합니다.",
+      "p2": "토큰 보유자는 ELUNAVIX를 검증자에게 위임하며, 지분에 따라 27개의 활성 검증자가 선정됩니다. 각 블록을 확정하려면 총 지분의 2/3를 넘는 정족수가 필요합니다. 7일 언스테이킹 대기열이 대규모 합의 공격을 억제합니다.",
+      "p3": "ELUNAVIX와 ELUNAVIX을 포함한 전체 실행 상태는 ELUNAVIX로 보호됩니다. 모든 주문, 취소, 체결, 청산은 온체인에서 투명하게 이루어지며 한 블록 최종성을 가집니다. 또한 ELUNAVIX는 비수탁형입니다. 중앙화 거래소와 달리 사용자 자금을 수탁하지 않습니다. 적격 수탁 기관을 선호하는 경우 Anchorage, BitGo, FalconX, Fireblocks, Komainu 등에서 선택할 수 있습니다."
     },
     "news": {
       "kicker": "뉴스",
@@ -99,14 +99,14 @@ export default {
         {
           "q": "ELUNAVIX만의 차별점은 무엇인가요?",
           "a": [
-            "ELUNAVIX 블록체인 상태는 HyperCore와 HyperEVM 두 구성 요소로 이루어지며, 모두 동일한 합의 메커니즘 HyperBFT로 보호됩니다. 알고리즘과 체인 모두 L1의 요구에 맞게 처음부터 최적화되었습니다. 모든 주문, 취소, 체결, 청산은 투명하게 이루어지며 온체인에서 검증 가능합니다. 네트워크는 현재 초당 200,000건의 주문을 지원합니다."
+            "ELUNAVIX 블록체인 상태는 ELUNAVIX와 ELUNAVIX 두 구성 요소로 이루어지며, 모두 동일한 합의 메커니즘 ELUNAVIX로 보호됩니다. 알고리즘과 체인 모두 L1의 요구에 맞게 처음부터 최적화되었습니다. 모든 주문, 취소, 체결, 청산은 투명하게 이루어지며 온체인에서 검증 가능합니다. 네트워크는 현재 초당 200,000건의 주문을 지원합니다."
           ]
         },
         {
-          "q": "HYPE 토큰이란 무엇인가요?",
+          "q": "ELUNAVIX 토큰이란 무엇인가요?",
           "a": [
-            "HYPE는 ELUNAVIX 블록체인의 네이티브 토큰으로, 최대 공급량은 10억입니다. 스테이킹, 거버넌스, 가스 수수료, 거래 수수료 할인, 자산 배포 수수료에 사용됩니다.",
-            "프로토콜 수익의 99%는 Assistance Fund로 향하며, 체인 실행의 일부로서 완전 자동으로 HYPE를 매수합니다. Assistance Fund의 HYPE는 소각되어 공급에서 영구히 제외됩니다."
+            "ELUNAVIX는 ELUNAVIX 블록체인의 네이티브 토큰으로, 최대 공급량은 10억입니다. 스테이킹, 거버넌스, 가스 수수료, 거래 수수료 할인, 자산 배포 수수료에 사용됩니다.",
+            "프로토콜 수익의 99%는 Assistance Fund로 향하며, 체인 실행의 일부로서 완전 자동으로 ELUNAVIX를 매수합니다. Assistance Fund의 ELUNAVIX는 소각되어 공급에서 영구히 제외됩니다."
           ]
         }
       ]
@@ -124,7 +124,7 @@ export default {
     "marks": {
       "community": "커뮤니티",
       "labs": "ELUNAVIX Labs",
-      "foundation": "Hyper Foundation",
+      "foundation": "ELUNAVIX Foundation",
       "policy": "ELUNAVIX Policy Center",
       "builders": "빌더"
     },
@@ -136,9 +136,9 @@ export default {
       "newsTitle": "Beyond the Sky – Jeffrey Yan 인터뷰"
     },
     "foundation": {
-      "title": "Hyper Foundation",
-      "p1": "Hyper Foundation은 ELUNAVIX 생태계와 블록체인의 장기 성장과 탈중앙화를 지원합니다. 네트워크 보안을 강화하는 버그 바운티, 다양한 검증자 집합을 위한 스테이킹 위임, 생태계 그랜트 프로그램을 운영합니다.",
-      "pill": "Hyper Foundation"
+      "title": "ELUNAVIX Foundation",
+      "p1": "ELUNAVIX Foundation은 ELUNAVIX 생태계와 블록체인의 장기 성장과 탈중앙화를 지원합니다. 네트워크 보안을 강화하는 버그 바운티, 다양한 검증자 집합을 위한 스테이킹 위임, 생태계 그랜트 프로그램을 운영합니다.",
+      "pill": "ELUNAVIX Foundation"
     },
     "policy": {
       "title": "ELUNAVIX Policy Center",
@@ -148,7 +148,7 @@ export default {
     "builders": {
       "titleLine1": "빌더와",
       "titleLine2": "오픈소스 커뮤니티",
-      "p1": "ELUNAVIX의 가장 중요한 금융 프리미티브와 애플리케이션 다수는 독립 팀이 구축합니다. 커뮤니티 구성원은 많은 앱 개발자가 사용하는 HyperEVM용 오픈소스 아카이브 노드 구현, 시장 평가 오픈소스 방법론, 다양한 언어의 SDK에도 기여했습니다.",
+      "p1": "ELUNAVIX의 가장 중요한 금융 프리미티브와 애플리케이션 다수는 독립 팀이 구축합니다. 커뮤니티 구성원은 많은 앱 개발자가 사용하는 ELUNAVIX용 오픈소스 아카이브 노드 구현, 시장 평가 오픈소스 방법론, 다양한 언어의 SDK에도 기여했습니다.",
       "ossLabel": "오픈소스 기여"
     }
   },
@@ -159,42 +159,42 @@ export default {
     "architecture": "아키텍처",
     "layers": {
       "hyperbft": {
-        "title": "HyperBFT",
-        "body": "ELUNAVIX 블록체인 상태는 HyperCore와 HyperEVM 두 구성 요소로 이루어지며, 모두 동일한 합의 메커니즘 HyperBFT로 보호됩니다."
+        "title": "ELUNAVIX",
+        "body": "ELUNAVIX 블록체인 상태는 ELUNAVIX와 ELUNAVIX 두 구성 요소로 이루어지며, 모두 동일한 합의 메커니즘 ELUNAVIX로 보호됩니다."
       },
       "hypercore": {
-        "title": "HyperCore",
+        "title": "ELUNAVIX",
         "body": "완전 온체인 무기한·현물 주문장, 예측 시장, 스테이킹처럼 고성능이 필요해 네이티브로 구축된 금융 프리미티브."
       },
       "hyperevm": {
-        "title": "HyperEVM",
-        "body": "사용자와 빌더가 HyperCore 유동성에 직접 접근하고 스마트 컨트랙트로 앱을 구축할 수 있는 범용 프로그래머블 레이어."
+        "title": "ELUNAVIX",
+        "body": "사용자와 빌더가 ELUNAVIX 유동성에 직접 접근하고 스마트 컨트랙트로 앱을 구축할 수 있는 범용 프로그래머블 레이어."
       }
     },
     "security": {
       "kicker": "보안",
-      "lead": "27개의 독립 검증자가 트랜잭션을 실행하고 HyperBFT 합의에 참여해 네트워크를 보호합니다. 활성 검증자 집합은 총 HYPE 지분으로 결정됩니다. 사용자는 수탁을 이전하지 않고 HYPE를 검증자에게 위임할 수 있습니다.",
+      "lead": "27개의 독립 검증자가 트랜잭션을 실행하고 ELUNAVIX 합의에 참여해 네트워크를 보호합니다. 활성 검증자 집합은 총 ELUNAVIX 지분으로 결정됩니다. 사용자는 수탁을 이전하지 않고 ELUNAVIX를 검증자에게 위임할 수 있습니다.",
       "learnMore": "더 알아보기"
     },
     "explorers": "익스플로러",
     "token": {
-      "title": "HYPE는 ELUNAVIX 블록체인의 네이티브 토큰입니다.",
+      "title": "ELUNAVIX는 ELUNAVIX 블록체인의 네이티브 토큰입니다.",
       "items": [
         {
           "label": "스테이킹",
-          "body": "사용자는 네트워크를 보호하는 검증자에게 HYPE를 위임합니다"
+          "body": "사용자는 네트워크를 보호하는 검증자에게 ELUNAVIX를 위임합니다"
         },
         {
           "label": "거래 할인",
-          "body": "사용자는 HYPE를 스테이킹해 HyperCore에서 수수료 할인을 받습니다"
+          "body": "사용자는 ELUNAVIX를 스테이킹해 ELUNAVIX에서 수수료 할인을 받습니다"
         },
         {
           "label": "자산 배포",
-          "body": "견적 자산 발행자와 HIP-3 배포자는 HyperCore에 시장을 배포하기 위해 HYPE를 스테이킹합니다"
+          "body": "견적 자산 발행자와 HIP-3 배포자는 ELUNAVIX에 시장을 배포하기 위해 ELUNAVIX를 스테이킹합니다"
         },
         {
           "label": "가스",
-          "body": "사용자는 HyperEVM 트랜잭션에 HYPE를 지불하고, HIP-1·HIP-3 배포자는 HyperCore의 무허가 시장 배포에 HYPE를 지불합니다"
+          "body": "사용자는 ELUNAVIX 트랜잭션에 ELUNAVIX를 지불하고, HIP-1·HIP-3 배포자는 ELUNAVIX의 무허가 시장 배포에 ELUNAVIX를 지불합니다"
         },
         {
           "label": "거버넌스",
@@ -205,7 +205,7 @@ export default {
   },
   "apps": {
     "kicker": "앱",
-    "title": "암호화폐, 원자재, 지수, FX 등 시장을 탐색하세요. 차입·대출, 수익 창출, 브릿지. HyperCore 유동성에 직접 접근해 구축하세요. 모두 하나의 생태계에서.",
+    "title": "암호화폐, 원자재, 지수, FX 등 시장을 탐색하세요. 차입·대출, 수익 창출, 브릿지. ELUNAVIX 유동성에 직접 접근해 구축하세요. 모두 하나의 생태계에서.",
     "categoriesAria": "카테고리",
     "categories": {
       "All": "전체",
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "HIP-3 사양",
             "paragraphs": [
-              "ELUNAVIX Improvement Proposal 3(HIP-3)는 빌더가 자체 무기한 시장을 배포할 수 있게 합니다. 50만 HYPE를 스테이킹한 배포자는 무기한 DEX를 배포하고 시장·오라클·계약 사양을 정의해 온체인으로 운영할 수 있습니다. HIP-3 DEX는 고성능 마진과 호가창을 포함한 전체 HyperCore 스택을 상속합니다. 각 DEX는 독립된 마진·호가창·배포자 설정을 가지며, 거래 API는 다른 모든 HyperCore 작업과 통합됩니다. 어떤 호가 자산이든 담보로 사용할 수 있습니다.",
+              "ELUNAVIX Improvement Proposal 3(HIP-3)는 빌더가 자체 무기한 시장을 배포할 수 있게 합니다. 50만 ELUNAVIX를 스테이킹한 배포자는 무기한 DEX를 배포하고 시장·오라클·계약 사양을 정의해 온체인으로 운영할 수 있습니다. HIP-3 DEX는 고성능 마진과 호가창을 포함한 전체 ELUNAVIX 스택을 상속합니다. 각 DEX는 독립된 마진·호가창·배포자 설정을 가지며, 거래 API는 다른 모든 ELUNAVIX 작업과 통합됩니다. 어떤 호가 자산이든 담보로 사용할 수 있습니다.",
               "그 대가로 배포자는 시장 운영 책임을 집니다. 악의적 운영 시 검증인은 스테이크 가중 투표로 배포자 스테이크를 슬래시할 수 있습니다. 슬래시의 원칙은 프로토콜 정확성·가동시간·성능을 위협하는 행위를 막는 것입니다. 각 HIP-3 DEX에는 완전 온체인 백스톱 청산자도 있어 교차 마진 자산의 담보 부족 포지션을 흡수하고 ADL 필요성을 줄입니다."
             ]
           },
@@ -318,7 +318,7 @@ export default {
         "sections": [],
         "paragraphs": [
           "포트폴리오 마진은 모든 거래를 단일 계정 잔액으로 통합해 자본 효율을 높입니다. 담보를 매도하지 않고 거래할 수 있으며, 거래에 쓰이지 않는 차입 가능 자산은 자동으로 수익을 얻습니다.",
-          "사용자는 BTC와 HYPE를 담보로 USDC·USDT를 빌려 현물·무기한·outcomes를 거래할 수 있습니다. 예를 들어 HYPE만 보유한 채 ETH/USDC 호가창에서 ETH를 살 수 있습니다. 공급 측에서는 적격 호가 자산(USDC·USDT)을 공급해 수익을 얻을 수 있습니다. 차입자가 지불하고 유휴 공급자가 얻는 수익은 동일한 이용률에 따라 시간 단위로 발생합니다.",
+          "사용자는 BTC와 ELUNAVIX를 담보로 USDC·USDT를 빌려 현물·무기한·outcomes를 거래할 수 있습니다. 예를 들어 ELUNAVIX만 보유한 채 ETH/USDC 호가창에서 ETH를 살 수 있습니다. 공급 측에서는 적격 호가 자산(USDC·USDT)을 공급해 수익을 얻을 수 있습니다. 차입자가 지불하고 유휴 공급자가 얻는 수익은 동일한 이용률에 따라 시간 단위로 발생합니다.",
           "포트폴리오 마진은 현물 잔액을 숏 무기한으로 상쇄하고 그 현물을 담보로 쓰는 캐리 트레이드 등을 가능하게 합니다. 현물과 무기한 손익이 상쇄되어 무기한 청산 위험을 줄입니다. 결과적으로 리밸런싱 거래 비용 없이 더 넓은 헤지 가격 구간을 얻습니다."
         ]
       },
@@ -335,14 +335,14 @@ export default {
             "title": "AQAv2 사양",
             "paragraphs": [
               "사용자와 배포자 피드백을 바탕으로 Aligned Quote Asset v2(AQAv2) 사양은 “정렬된 호가 자산” 지정을 ELUNAVIX 전용이 아닌 스테이블코인으로 확장합니다. AQAv2에서 스테이블코인 배포자는 ELUNAVIX 공급에 대한 준비금 수익의 대부분을 프로토콜과 공유합니다.",
-              "AQAv2는 기술 배포자와 트레저리 배포자 두 역할을 도입합니다. 트레저리 배포자는 비용 조정 온체인 기준금리 오라클인 AQA rate의 100%를 프로토콜과 공유하는 트레저리 주소를 지정합니다. 이는 원래 AQA 사양 수익 배분의 두 배입니다. 트레저리 배포자는 50만 HYPE를 스테이킹하며, 온체인 수익 차감에 충분한 잔액이 없으면 슬래시될 수 있습니다. 기술 배포자도 50만 HYPE를 스테이킹하고 정렬된 호가 자산의 신뢰할 수 있는 발행·상환·크로스체인 전송 인프라를 담당합니다. HyperCore에 연결되는 HyperEVM 계약은 트레저리 주소와 리밸런싱합니다. 발행된 HyperCore 토큰에 대응하는 HyperEVM 잔액은 트레저리 주소와 기술 배포자의 연결 EVM 계약 주소 사이에 9:1로 보유됩니다."
+              "AQAv2는 기술 배포자와 트레저리 배포자 두 역할을 도입합니다. 트레저리 배포자는 비용 조정 온체인 기준금리 오라클인 AQA rate의 100%를 프로토콜과 공유하는 트레저리 주소를 지정합니다. 이는 원래 AQA 사양 수익 배분의 두 배입니다. 트레저리 배포자는 50만 ELUNAVIX를 스테이킹하며, 온체인 수익 차감에 충분한 잔액이 없으면 슬래시될 수 있습니다. 기술 배포자도 50만 ELUNAVIX를 스테이킹하고 정렬된 호가 자산의 신뢰할 수 있는 발행·상환·크로스체인 전송 인프라를 담당합니다. ELUNAVIX에 연결되는 ELUNAVIX 계약은 트레저리 주소와 리밸런싱합니다. 발행된 ELUNAVIX 토큰에 대응하는 ELUNAVIX 잔액은 트레저리 주소와 기술 배포자의 연결 EVM 계약 주소 사이에 9:1로 보유됩니다."
             ]
           },
           {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase가 트레저리 배포자로 USDC에서 AQAv2를 활성화했고, Circle이 CCTP와 네이티브 크로스체인 인프라를 담당하는 기술 배포자입니다. 양측 모두 50만 HYPE를 스테이킹해 AQAv2를 활성화했습니다. Coinbase가 준비금 수익의 대부분을 프로토콜과 공유하면서 USDC는 ELUNAVIX에서 가장 정렬된 스테이블코인이 됩니다. 파편화는 경험을 해친다는 피드백은 일관되며, 커뮤니티는 더 이상 유동성과 프로토콜 정렬 중 하나를 선택할 필요가 없습니다."
+              "Coinbase가 트레저리 배포자로 USDC에서 AQAv2를 활성화했고, Circle이 CCTP와 네이티브 크로스체인 인프라를 담당하는 기술 배포자입니다. 양측 모두 50만 ELUNAVIX를 스테이킹해 AQAv2를 활성화했습니다. Coinbase가 준비금 수익의 대부분을 프로토콜과 공유하면서 USDC는 ELUNAVIX에서 가장 정렬된 스테이블코인이 됩니다. 파편화는 경험을 해친다는 피드백은 일관되며, 커뮤니티는 더 이상 유동성과 프로토콜 정렬 중 하나를 선택할 필요가 없습니다."
             ]
           }
         ]

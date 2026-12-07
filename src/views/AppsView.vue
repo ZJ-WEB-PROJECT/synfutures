@@ -43,7 +43,7 @@ const active = ref('All')
 const apps = [
   { name: 'Infinex', href: 'https://infinex.xyz/', icon: 'hSeMuwaTm3frq1zCwXObNWKz1zU.svg', category: 'Mobile apps' },
   { name: 'USDT0', href: 'https://usdt0.to/', icon: 'uNueG39qBFzY90q76KaCjQZBizY.png', category: 'Bridges' },
-  { name: 'HypeRPC', href: 'https://hyperpc.app/', icon: 'qdKHBLraCVjy0swYVka9B6CZRw0.png', category: 'Builder tools' },
+  { name: 'ELUNAVIX', href: 'https://hyperpc.app/', icon: 'qdKHBLraCVjy0swYVka9B6CZRw0.png', category: 'Builder tools' },
   { name: 'Trade.xyz', href: 'https://app.trade.xyz/', icon: '0TV2egV78i9ocHsdg3QSLBDR6M.png', category: 'Exchanges' },
   { name: 'Based', href: 'https://app.based.one/', icon: 'pZdu0Yxv6kOdBaGAu5jrzgVZUY.png', category: 'Mobile apps' },
   { name: 'Artemis', href: 'https://about.artemis.ai/', icon: 'CYYTjEpHRirFkBJojt27zXAIdOg.png', category: 'Builder tools' },
@@ -67,13 +67,13 @@ const apps = [
   { name: 'OpenSea', href: 'https://opensea.io/', icon: 'DYjuMYYDQq3eNpuddw3Rrt3e9jA.svg', category: 'NFTs' },
   { name: 'MetaMask', href: 'https://metamask.io/', icon: 'yVYxCnz1fJHKbdYGU9t19yDBlqo.jpg', category: 'Mobile apps' },
   { name: 'VALR', href: 'https://www.valr.com/', icon: 'mZ6f07ZgVcYkitAYmoHOLO0XE.png', category: 'Exchanges' },
-  { name: 'HyperLend', href: 'https://app.hyperlend.finance/dashboard', icon: '4I0JvETju4gPYnoiYLOasfEbwo.png', category: 'Borrow and Lend' },
+  { name: 'ELUNAVIX', href: 'https://app.hyperlend.finance/dashboard', icon: '4I0JvETju4gPYnoiYLOasfEbwo.png', category: 'Borrow and Lend' },
   { name: 'Rysk', href: 'https://app.rysk.finance/', icon: 'rzZlOAIxYxnsHKzDYcvSEXzX11w.png', category: 'Exchanges' },
   { name: 'Dreamcash', href: 'https://dreamcash.xyz/', icon: '3tHHwrJwlSFokSmOk9edDQT4qwY.png', category: 'Mobile apps' },
   { name: 'Alchemy', href: 'https://www.alchemy.com/', icon: '7umG4TZxIGKcA0TZ7B1vPzhRvo.png', category: 'Builder tools' },
   { name: 'Phantom', href: 'https://phantom.com/', icon: 'pfRnfbSYeT82PKpNBCTP68OAEKc.jpg', category: 'Mobile apps' },
   { name: 'Trust Wallet', href: 'https://trustwallet.com/', icon: 'H9E3J8XlbUuAwS6UhxVHKD9R0r8.png', category: 'Mobile apps' },
-  { name: 'Hyperbeat', href: 'https://hyperbeat.org', icon: 'gQQutBFyzGrNyG3A8IcaFvVlaA.jpeg', category: 'Earn' },
+  { name: 'ELUNAVIX', href: 'https://hyperbeat.org', icon: 'gQQutBFyzGrNyG3A8IcaFvVlaA.jpeg', category: 'Earn' },
   { name: 'Rabby', href: 'https://rabby.io/', icon: 'DEWdtXQAjeglxRsycKcWahcYRI.png', category: 'Mobile apps' },
 ]
 

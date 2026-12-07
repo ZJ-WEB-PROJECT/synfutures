@@ -128,7 +128,7 @@ const metrics = computed(() => [
 const markets = [
   ['BTC', '59,383', 'BTC'],
   ['ETH', '1,648.5', 'ETH'],
-  ['HYPE', '62.827', 'HYPE'],
+  ['ELUNAVIX', '62.827', 'HYPE'],
   ['ZEC', '718.44', 'ZEC'],
   ['SOL', '70.755', 'SOL'],
   ['XYZ100', '26,738', 'xyz:XYZ100'],

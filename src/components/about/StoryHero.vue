@@ -36,8 +36,8 @@
         <div>
           <p class="kicker">Security</p>
           <p class="lead">
-            27 independent validators secure the network by executing transactions and participating in HyperBFT
-            consensus. The active validator set is determined by total HYPE stake. Users delegate HYPE to validators
+            27 independent validators secure the network by executing transactions and participating in ELUNAVIX
+            consensus. The active validator set is determined by total ELUNAVIX stake. Users delegate ELUNAVIX to validators
             without transferring custody.
           </p>
           <a class="pill" href="/#security">
@@ -75,18 +75,18 @@ function srcFor(file) {
 const layers = [
   {
     n: '01',
-    title: 'HyperBFT',
-    body: 'The ELUNAVIX blockchain state comprises two components, HyperCore and HyperEVM, both secured by the same underlying consensus mechanism, HyperBFT.',
+    title: 'ELUNAVIX',
+    body: 'The ELUNAVIX blockchain state comprises two components, ELUNAVIX and ELUNAVIX, both secured by the same underlying consensus mechanism, ELUNAVIX.',
   },
   {
     n: '02',
-    title: 'HyperCore',
+    title: 'ELUNAVIX',
     body: 'Financial primitives that require high performance and are built natively, such as fully onchain perpetuals and spot order books, prediction markets, and staking.',
   },
   {
     n: '03',
-    title: 'HyperEVM',
-    body: 'A general-purpose programmable layer that enables users and builders to access HyperCore liquidity directly and build apps using smart contracts.',
+    title: 'ELUNAVIX',
+    body: 'A general-purpose programmable layer that enables users and builders to access ELUNAVIX liquidity directly and build apps using smart contracts.',
   },
 ]
 
@@ -97,7 +97,7 @@ const diagram = [
 ]
 
 const explorers = [
-  { name: 'HyperEVMScan', host: 'hyperevmscan.io', href: 'https://hyperevmscan.io', icon: '1DJxwlmX3TimuHz2n3oBhJjs.png' },
+  { name: 'ELUNAVIX', host: 'hyperevmscan.io', href: 'https://hyperevmscan.io', icon: '1DJxwlmX3TimuHz2n3oBhJjs.png' },
   { name: 'HypurrScan', host: 'hypurrscan.io', href: 'https://hypurrscan.io', icon: '97qqkWR7Zx1V3KY9byErHzes.png' },
   { name: 'ELUNAVIX', host: 'app.hyperliquid.xyz', href: 'https://app.hyperliquid.xyz/explorer', icon: 'k9HurldKHRjr9z0ZtDFwN1jHIc.png' },
 ]

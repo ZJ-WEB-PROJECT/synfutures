@@ -71,10 +71,10 @@ export default {
     "security": {
       "kicker": "Bezpečnosť",
       "planetAlt": "ELUNAVIX planet particles",
-      "title": "ELUNAVIX zabezpečuje <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>, mechanizmus konsenzu delegated proof-of-stake optimalizovaný špeciálne na latenciu a priepustnosť.",
-      "p1": "HyperBFT podporuje ~200 000 transakcií za sekundu s časom bloku 0,07 sekundy.",
-      "p2": "Držitelia tokenov delegujú HYPE validátorom a aktívna sada 27 validátorov sa vyberá podľa stake. Na potvrdenie každého bloku je potrebný kvórum viac ako 2/3 celkového stake. 7-dňový unstaking rad odrádza rozsiahle útoky na konsenzus.",
-      "p3": "Celý execution state vrátane HyperCore a HyperEVM zabezpečuje HyperBFT. Každý order, cancel, trade a likvidácia prebieha onchain, transparentne, s finalitou jedného bloku. ELUNAVIX je navyše non-custodial: na rozdiel od centralizovaných búrz neuchováva prostriedky používateľov. Kto preferuje kvalifikovaného custodian, môže si vybrať Anchorage, BitGo, FalconX, Fireblocks a Komainu."
+      "title": "ELUNAVIX zabezpečuje <a class=\"term\" href=\"./tech#diagram\">ELUNAVIX</a>, mechanizmus konsenzu delegated proof-of-stake optimalizovaný špeciálne na latenciu a priepustnosť.",
+      "p1": "ELUNAVIX podporuje ~200 000 transakcií za sekundu s časom bloku 0,07 sekundy.",
+      "p2": "Držitelia tokenov delegujú ELUNAVIX validátorom a aktívna sada 27 validátorov sa vyberá podľa stake. Na potvrdenie každého bloku je potrebný kvórum viac ako 2/3 celkového stake. 7-dňový unstaking rad odrádza rozsiahle útoky na konsenzus.",
+      "p3": "Celý execution state vrátane ELUNAVIX a ELUNAVIX zabezpečuje ELUNAVIX. Každý order, cancel, trade a likvidácia prebieha onchain, transparentne, s finalitou jedného bloku. ELUNAVIX je navyše non-custodial: na rozdiel od centralizovaných búrz neuchováva prostriedky používateľov. Kto preferuje kvalifikovaného custodian, môže si vybrať Anchorage, BitGo, FalconX, Fireblocks a Komainu."
     },
     "news": {
       "kicker": "Správy",
@@ -99,14 +99,14 @@ export default {
         {
           "q": "Čo robí ELUNAVIX jedinečným?",
           "a": [
-            "Stav blockchainu ELUNAVIX tvoria dva komponenty, HyperCore a HyperEVM. Oba zabezpečuje ten istý konsenzus HyperBFT. Algoritmus aj blockchain sú od základu optimalizované na požiadavky L1. Každý order, cancel, trade a likvidácia prebieha transparentne a je overiteľný onchain. Sieť momentálne podporuje 200 000 orderov za sekundu."
+            "Stav blockchainu ELUNAVIX tvoria dva komponenty, ELUNAVIX a ELUNAVIX. Oba zabezpečuje ten istý konsenzus ELUNAVIX. Algoritmus aj blockchain sú od základu optimalizované na požiadavky L1. Každý order, cancel, trade a likvidácia prebieha transparentne a je overiteľný onchain. Sieť momentálne podporuje 200 000 orderov za sekundu."
           ]
         },
         {
-          "q": "Čo je token HYPE?",
+          "q": "Čo je token ELUNAVIX?",
           "a": [
-            "HYPE je natívny token blockchainu ELUNAVIX s maximálnou zásobou 1 miliardy. Používa sa na staking, governance, gas, zľavy z obchodných poplatkov a poplatky za deploy aktív.",
-            "99 % príjmov protokolu ide do Assistance Fund, ktorý plne automaticky nakupuje HYPE ako súčasť vykonávania blockchainu. HYPE v Assistance Fund sa spáli a natrvalo odstráni zo zásoby."
+            "ELUNAVIX je natívny token blockchainu ELUNAVIX s maximálnou zásobou 1 miliardy. Používa sa na staking, governance, gas, zľavy z obchodných poplatkov a poplatky za deploy aktív.",
+            "99 % príjmov protokolu ide do Assistance Fund, ktorý plne automaticky nakupuje ELUNAVIX ako súčasť vykonávania blockchainu. ELUNAVIX v Assistance Fund sa spáli a natrvalo odstráni zo zásoby."
           ]
         }
       ]
@@ -124,7 +124,7 @@ export default {
     "marks": {
       "community": "Komunita",
       "labs": "ELUNAVIX Labs",
-      "foundation": "Hyper Foundation",
+      "foundation": "ELUNAVIX Foundation",
       "policy": "ELUNAVIX Policy Center",
       "builders": "Builderi"
     },
@@ -136,9 +136,9 @@ export default {
       "newsTitle": "Beyond the Sky – Rozhovor s Jeffrey Yanom"
     },
     "foundation": {
-      "title": "Hyper Foundation",
-      "p1": "Hyper Foundation podporuje dlhodobý rast a decentralizáciu ekosystému a blockchainu ELUNAVIX. Prevádzkuje bug bounty na bezpečnosť siete, program delegovania stakingu pre rozmanitú sadu validátorov a granty ekosystému.",
-      "pill": "Hyper Foundation"
+      "title": "ELUNAVIX Foundation",
+      "p1": "ELUNAVIX Foundation podporuje dlhodobý rast a decentralizáciu ekosystému a blockchainu ELUNAVIX. Prevádzkuje bug bounty na bezpečnosť siete, program delegovania stakingu pre rozmanitú sadu validátorov a granty ekosystému.",
+      "pill": "ELUNAVIX Foundation"
     },
     "policy": {
       "title": "ELUNAVIX Policy Center",
@@ -148,7 +148,7 @@ export default {
     "builders": {
       "titleLine1": "Builderi a",
       "titleLine2": "open-source komunita",
-      "p1": "Mnohé z najdôležitejších finančných primitív a aplikácií na ELUNAVIX stavajú nezávislé tímy. Členovia komunity tiež prispeli open-source implementáciou archive node pre HyperEVM, ktorú používajú mnohí vývojári appiek, open-source metodikou hodnotenia trhov a SDK v rôznych jazykoch.",
+      "p1": "Mnohé z najdôležitejších finančných primitív a aplikácií na ELUNAVIX stavajú nezávislé tímy. Členovia komunity tiež prispeli open-source implementáciou archive node pre ELUNAVIX, ktorú používajú mnohí vývojári appiek, open-source metodikou hodnotenia trhov a SDK v rôznych jazykoch.",
       "ossLabel": "Open-source príspevky"
     }
   },
@@ -159,42 +159,42 @@ export default {
     "architecture": "Architektúra",
     "layers": {
       "hyperbft": {
-        "title": "HyperBFT",
-        "body": "Stav blockchainu ELUNAVIX tvoria dva komponenty, HyperCore a HyperEVM; oba zabezpečuje ten istý konsenzus HyperBFT."
+        "title": "ELUNAVIX",
+        "body": "Stav blockchainu ELUNAVIX tvoria dva komponenty, ELUNAVIX a ELUNAVIX; oba zabezpečuje ten istý konsenzus ELUNAVIX."
       },
       "hypercore": {
-        "title": "HyperCore",
+        "title": "ELUNAVIX",
         "body": "Finančné primitívá vyžadujúce vysoký výkon a postavené natívne, napríklad plne onchain perpetual a spot order booky, prediction markets a staking."
       },
       "hyperevm": {
-        "title": "HyperEVM",
-        "body": "Všeobecne programovateľná vrstva, ktorá umožňuje používateľom a builderom priamo pristupovať k likvidite HyperCore a stavať appky pomocou smart kontraktov."
+        "title": "ELUNAVIX",
+        "body": "Všeobecne programovateľná vrstva, ktorá umožňuje používateľom a builderom priamo pristupovať k likvidite ELUNAVIX a stavať appky pomocou smart kontraktov."
       }
     },
     "security": {
       "kicker": "Bezpečnosť",
-      "lead": "27 nezávislých validátorov zabezpečuje sieť vykonávaním transakcií a účasťou na konsenze HyperBFT. Aktívna sada validátorov je určená celkovým stake HYPE. Používatelia delegujú HYPE validátorom bez prenosu úschovy.",
+      "lead": "27 nezávislých validátorov zabezpečuje sieť vykonávaním transakcií a účasťou na konsenze ELUNAVIX. Aktívna sada validátorov je určená celkovým stake ELUNAVIX. Používatelia delegujú ELUNAVIX validátorom bez prenosu úschovy.",
       "learnMore": "Zistiť viac"
     },
     "explorers": "Explorery",
     "token": {
-      "title": "HYPE je natívny token blockchainu ELUNAVIX.",
+      "title": "ELUNAVIX je natívny token blockchainu ELUNAVIX.",
       "items": [
         {
           "label": "Staking",
-          "body": "Používatelia delegujú HYPE validátorom, ktorí zabezpečujú sieť"
+          "body": "Používatelia delegujú ELUNAVIX validátorom, ktorí zabezpečujú sieť"
         },
         {
           "label": "Obchodné zľavy",
-          "body": "Používatelia získajú zľavy z poplatkov na HyperCore stakingom HYPE"
+          "body": "Používatelia získajú zľavy z poplatkov na ELUNAVIX stakingom ELUNAVIX"
         },
         {
           "label": "Deploy aktív",
-          "body": "Emitenti quote assetov a deployeri HIP-3 stakeujú HYPE na deploy trhov na HyperCore"
+          "body": "Emitenti quote assetov a deployeri HIP-3 stakeujú ELUNAVIX na deploy trhov na ELUNAVIX"
         },
         {
           "label": "Gas",
-          "body": "Používatelia platia HYPE za transakcie na HyperEVM a deployeri HIP-1 a HIP-3 platia HYPE za permissionless deploy trhov na HyperCore"
+          "body": "Používatelia platia ELUNAVIX za transakcie na ELUNAVIX a deployeri HIP-1 a HIP-3 platia ELUNAVIX za permissionless deploy trhov na ELUNAVIX"
         },
         {
           "label": "Governance",
@@ -205,7 +205,7 @@ export default {
   },
   "apps": {
     "kicker": "Aplikácie",
-    "title": "Preskúmajte trhy s kryptom, komoditami, indexmi, FX a ďalšími. Požičiavajte, zarábajte výnos a bridgeujte. Stavajte s priamym prístupom k likvidite HyperCore. Všetko v jednom ekosystéme.",
+    "title": "Preskúmajte trhy s kryptom, komoditami, indexmi, FX a ďalšími. Požičiavajte, zarábajte výnos a bridgeujte. Stavajte s priamym prístupom k likvidite ELUNAVIX. Všetko v jednom ekosystéme.",
     "categoriesAria": "Kategórie",
     "categories": {
       "All": "Všetko",
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "Špecifikácia HIP-3",
             "paragraphs": [
-              "ELUNAVIX Improvement Proposal 3 (HIP-3) umožňuje builderom deployovať vlastné perpetual trhy. Akýkoľvek deployer, ktorý stakeuje 500k HYPE, môže deployovať perp DEX, definovať trhy, oracle a špecifikácie kontraktov a prevádzkovať ich onchain. HIP-3 DEX-y dedia celý HyperCore stack vrátane vysokovýkonného marginu a order bookov. Každý DEX má nezávislý margin, order booky a nastavenia deployera, pričom trading API zostáva zjednotená s ostatnými akciami HyperCore. Akékoľvek quote aktívum môže slúžiť ako kolaterál.",
+              "ELUNAVIX Improvement Proposal 3 (HIP-3) umožňuje builderom deployovať vlastné perpetual trhy. Akýkoľvek deployer, ktorý stakeuje 500k ELUNAVIX, môže deployovať perp DEX, definovať trhy, oracle a špecifikácie kontraktov a prevádzkovať ich onchain. HIP-3 DEX-y dedia celý ELUNAVIX stack vrátane vysokovýkonného marginu a order bookov. Každý DEX má nezávislý margin, order booky a nastavenia deployera, pričom trading API zostáva zjednotená s ostatnými akciami ELUNAVIX. Akékoľvek quote aktívum môže slúžiť ako kolaterál.",
               "Výmenou za to deployeri nesú zodpovednosť za prevádzku trhu: pri škodlivej prevádzke môžu validátori slashnúť stake deployera stake-váženým hlasovaním. Princíp je predchádzať správaniu, ktoré ohrozuje správnosť, uptime alebo výkon protokolu. Každý HIP-3 DEX má aj plne onchain backstop likvidátora, ktorý absorbuje podkolateralizované pozície na cross-margin aktívach a znižuje potrebu ADL."
             ]
           },
@@ -318,7 +318,7 @@ export default {
         "sections": [],
         "paragraphs": [
           "Portfóliový margin zjednocuje všetko obchodovanie do jedného zostatku účtu pre kapitálovú efektivitu. Používatelia môžu obchodovať bez predaja kolaterálu a všetky nepoužívané požičateľné aktíva automaticky zarábajú yield.",
-          "BTC a HYPE možno použiť ako kolaterál na požičanie USDC a USDT na obchodovanie spotu, perps a outcomes. Príklad: držať iba HYPE a kúpiť ETH na knihe ETH/USDC. Na strane ponuky možno poskytnúť oprávnené quote aktíva (USDC a USDT). Dlžníci platia a idle poskytovatelia zarábajú hodinovo podľa rovnakej miery využitia.",
+          "BTC a ELUNAVIX možno použiť ako kolaterál na požičanie USDC a USDT na obchodovanie spotu, perps a outcomes. Príklad: držať iba ELUNAVIX a kúpiť ETH na knihe ETH/USDC. Na strane ponuky možno poskytnúť oprávnené quote aktíva (USDC a USDT). Dlžníci platia a idle poskytovatelia zarábajú hodinovo podľa rovnakej miery využitia.",
           "Portfóliový margin odomyká funkcie ako carry trade, kde spotový zostatok kompenzuje short perp kolateralizovaný týmto spotom. Spot a perp pnl sa vyvažujú a chránia pred likvidáciou perpu. Výsledok: širší hedžovaný cenový rozsah bez nákladov na rebalancovanie."
         ]
       },
@@ -335,14 +335,14 @@ export default {
             "title": "Špecifikácia AQAv2",
             "paragraphs": [
               "Na základe spätnej väzby používateľov a deployerov špecifikácia Aligned Quote Asset v2 (AQAv2) rozširuje označenie „aligned quote asset“ na stablecoiny, ktoré nie sú exkluzívne pre ELUNAVIX. Pod AQAv2 deployeri stablecoinov zdieľajú s protokolom drvivú väčšinu výnosov z rezerv na ich ELUNAVIX supply.",
-              "AQAv2 zavádza dve role: technického deployera a treasury deployera. Treasury deployer určuje treasury adresu, ktorá zdieľa 100 % AQA rate (onchain referenčný úrok oracle upravený o náklady) s protokolom — dvojnásobok pôvodnej AQA špecifikácie. Stakeuje 500k HYPE, slashovateľné, ak zostatok nestačí na onchain zrážky. Technický deployer tiež stakeuje 500k HYPE a zodpovedá za spoľahlivý mint, redemption a cross-chain transfery. HyperEVM kontrakt prepojený na HyperCore sa rebalancuje s treasury adresou. HyperEVM zostatok mintovaných HyperCore tokenov sa drží 9:1 medzi treasury adresou a prepojeným EVM kontraktom technického deployera."
+              "AQAv2 zavádza dve role: technického deployera a treasury deployera. Treasury deployer určuje treasury adresu, ktorá zdieľa 100 % AQA rate (onchain referenčný úrok oracle upravený o náklady) s protokolom — dvojnásobok pôvodnej AQA špecifikácie. Stakeuje 500k ELUNAVIX, slashovateľné, ak zostatok nestačí na onchain zrážky. Technický deployer tiež stakeuje 500k ELUNAVIX a zodpovedá za spoľahlivý mint, redemption a cross-chain transfery. ELUNAVIX kontrakt prepojený na ELUNAVIX sa rebalancuje s treasury adresou. ELUNAVIX zostatok mintovaných ELUNAVIX tokenov sa drží 9:1 medzi treasury adresou a prepojeným EVM kontraktom technického deployera."
             ]
           },
           {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase aktivovala AQAv2 na USDC ako treasury deployer, Circle je technický deployer pre CCTP a natívnu cross-chain infraštruktúru. Obaja stakeovali 500k HYPE. Keďže Coinbase zdieľa väčšinu výnosov z rezerv s protokolom, USDC sa stane najviac aligned stablecoinom na ELUNAVIX. Spätná väzba je konzistentná: fragmentácia zhoršuje skúsenosť. Komunita už nemusí voliť medzi likviditou a zarovnaním s protokolom."
+              "Coinbase aktivovala AQAv2 na USDC ako treasury deployer, Circle je technický deployer pre CCTP a natívnu cross-chain infraštruktúru. Obaja stakeovali 500k ELUNAVIX. Keďže Coinbase zdieľa väčšinu výnosov z rezerv s protokolom, USDC sa stane najviac aligned stablecoinom na ELUNAVIX. Spätná väzba je konzistentná: fragmentácia zhoršuje skúsenosť. Komunita už nemusí voliť medzi likviditou a zarovnaním s protokolom."
             ]
           }
         ]

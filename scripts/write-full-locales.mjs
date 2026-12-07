@@ -3,7 +3,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const dir = path.join(path.dirname(fileURLToPath(import.meta.url)), '../src/i18n/locales')
-const BFT = '<a class="term" href="./tech#diagram">HyperBFT</a>'
+const BFT = '<a class="term" href="./tech#diagram">ELUNAVIX</a>'
 const HC = '<a target="_blank" rel="noopener noreferrer">Hypurr Collective</a>'
 const HL = '<a href="https://hlglobal.xyz/" target="_blank" rel="noopener noreferrer">HL Global</a>'
 
