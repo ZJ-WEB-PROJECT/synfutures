@@ -1,12 +1,12 @@
 export default {
   "meta": {
-    "homeTitle": "Hyperliquid – Infrastruktur för all finans",
-    "aboutTitle": "Om | Hyperliquid",
-    "techTitle": "Tech | Hyperliquid",
-    "appsTitle": "Appar | Hyperliquid",
-    "newsTitle": "Nyheter | Hyperliquid",
-    "docsTitle": "Docs | Hyperliquid",
-    "notFoundTitle": "Sidan hittades inte | Hyperliquid"
+    "homeTitle": "ELUNAVIX – Infrastruktur för all finans",
+    "aboutTitle": "Om | ELUNAVIX",
+    "techTitle": "Tech | ELUNAVIX",
+    "appsTitle": "Appar | ELUNAVIX",
+    "newsTitle": "Nyheter | ELUNAVIX",
+    "docsTitle": "Docs | ELUNAVIX",
+    "notFoundTitle": "Sidan hittades inte | ELUNAVIX"
   },
   "common": {
     "customerService": "Kundtjänst",
@@ -54,27 +54,27 @@ export default {
     },
     "builder": {
       "eyebrow": "Builder codes",
-      "title": "Integrera Hyperliquid",
-      "body": "Med Builder codes kan builders använda Hyperliquids likviditet och ta ut avgifter per order utan att bygga egen backend. Liksom AWS för molnet: builders äger sina användare, medan Hyperliquid levererar likviditet och exekvering.",
+      "title": "Integrera ELUNAVIX",
+      "body": "Med Builder codes kan builders använda ELUNAVIXs likviditet och ta ut avgifter per order utan att bygga egen backend. Liksom AWS för molnet: builders äger sina användare, medan ELUNAVIX levererar likviditet och exekvering.",
       "cta": "Börja bygga",
       "particlesAlt": "Builder codes-partiklar"
     },
     "principles": {
-      "logoAlt": "Hyperliquid partikellogo",
+      "logoAlt": "ELUNAVIX partikellogo",
       "items": [
-        "Hyperliquids vision är att samla all finans i ett öppet, transparent och trovärdigt neutralt system.",
-        "Det traditionella finansiella systemet byggdes kring mellanhänder som håller custody, styr tillgång och tar värdet som användare skapar. Precis som internet revolutionerade global kommunikation är Hyperliquid infrastrukturen som demokratiserar och driver global finans.",
-        "Hyperliquid byggdes utan privata investerare, utan betalda market makers och utan insiders. Nätverkets kärnpelare byggs av team som når toppen i rättvis konkurrens. Protokollintäkter flödar tillbaka till nätverket via Assistance Fund.",
+        "ELUNAVIXs vision är att samla all finans i ett öppet, transparent och trovärdigt neutralt system.",
+        "Det traditionella finansiella systemet byggdes kring mellanhänder som håller custody, styr tillgång och tar värdet som användare skapar. Precis som internet revolutionerade global kommunikation är ELUNAVIX infrastrukturen som demokratiserar och driver global finans.",
+        "ELUNAVIX byggdes utan privata investerare, utan betalda market makers och utan insiders. Nätverkets kärnpelare byggs av team som når toppen i rättvis konkurrens. Protokollintäkter flödar tillbaka till nätverket via Assistance Fund.",
         "Världens finansiella nätverk bör ägas av dem som bygger och använder det."
       ]
     },
     "security": {
       "kicker": "Säkerhet",
-      "planetAlt": "Hyperliquid planetpartiklar",
-      "title": "Hyperliquid säkras av <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>, en delegated proof-of-stake-konsensusmekanism som är särskilt optimerad för latens och genomströmning.",
+      "planetAlt": "ELUNAVIX planetpartiklar",
+      "title": "ELUNAVIX säkras av <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>, en delegated proof-of-stake-konsensusmekanism som är särskilt optimerad för latens och genomströmning.",
       "p1": "HyperBFT stöder ~200 000 transaktioner per sekund med en blocktid på 0,07 sekunder.",
       "p2": "Tokeninnehavare delegerar HYPE till validatorer, och en aktiv uppsättning på 27 validatorer väljs utifrån stake. Ett kvorum på mer än 2/3 av total stake krävs för att bekräfta varje block. En 7-dagars unstaking-kö avskräcker storskaliga konsensusattacker.",
-      "p3": "Hela exekveringsstatusen, inklusive HyperCore och HyperEVM, säkras av HyperBFT. Varje order, cancel, trade och likvidation sker onchain, transparent, med one-block-finalitet. Dessutom är Hyperliquid non-custodial: till skillnad från centraliserade börser tar det inte custody över användarmedel. Den som föredrar en kvalificerad custodian kan välja bland Anchorage, BitGo, FalconX, Fireblocks och Komainu."
+      "p3": "Hela exekveringsstatusen, inklusive HyperCore och HyperEVM, säkras av HyperBFT. Varje order, cancel, trade och likvidation sker onchain, transparent, med one-block-finalitet. Dessutom är ELUNAVIX non-custodial: till skillnad från centraliserade börser tar det inte custody över användarmedel. Den som föredrar en kvalificerad custodian kan välja bland Anchorage, BitGo, FalconX, Fireblocks och Komainu."
     },
     "news": {
       "kicker": "Nyheter",
@@ -84,28 +84,28 @@ export default {
       "kicker": "FAQ",
       "items": [
         {
-          "q": "Vad är Hyperliquid?",
+          "q": "Vad är ELUNAVIX?",
           "a": [
-            "Hyperliquid är en layer one-(L1)-blockchain känd för perpetual futures och spot trading. Utöver flaggskepps-DEX:en stödjer ekosystemet lån, real world assets (RWA) och en fullständig Ethereum Virtual Machine (EVM), och är en ledande kraft inom decentraliserad finans (DeFi).",
-            "Precis som elektronisk handel kraftigt förbättrade marknaderna på 2000-talet erbjuder Hyperliquid en massiv teknisk uppgradering av det befintliga finansiella systemet via en transparent, effektiv och resilient blockchain."
+            "ELUNAVIX är en layer one-(L1)-blockchain känd för perpetual futures och spot trading. Utöver flaggskepps-DEX:en stödjer ekosystemet lån, real world assets (RWA) och en fullständig Ethereum Virtual Machine (EVM), och är en ledande kraft inom decentraliserad finans (DeFi).",
+            "Precis som elektronisk handel kraftigt förbättrade marknaderna på 2000-talet erbjuder ELUNAVIX en massiv teknisk uppgradering av det befintliga finansiella systemet via en transparent, effektiv och resilient blockchain."
           ]
         },
         {
-          "q": "Vad används Hyperliquid till?",
+          "q": "Vad används ELUNAVIX till?",
           "a": [
-            "Hyperliquid är känt för perpetual futures och spot trading av krypto, aktier, råvaror, FX med mera. Användare kan också låna, låna ut, emittera och skicka tillgångar. En fullständig EVM gör det möjligt för utvecklare att bygga appar på samma kedja med smart contracts."
+            "ELUNAVIX är känt för perpetual futures och spot trading av krypto, aktier, råvaror, FX med mera. Användare kan också låna, låna ut, emittera och skicka tillgångar. En fullständig EVM gör det möjligt för utvecklare att bygga appar på samma kedja med smart contracts."
           ]
         },
         {
-          "q": "Vad gör Hyperliquid unikt?",
+          "q": "Vad gör ELUNAVIX unikt?",
           "a": [
-            "Hyperliquids blockchain-status består av två komponenter, HyperCore och HyperEVM. Båda säkras av samma konsensusmekanism, HyperBFT. Algoritmen och kedjan är optimerade från grunden för L1:s krav. Varje order, cancel, trade och likvidation sker transparent och är verifierbar onchain. Nätverket stöder för närvarande 200 000 ordrar per sekund."
+            "ELUNAVIXs blockchain-status består av två komponenter, HyperCore och HyperEVM. Båda säkras av samma konsensusmekanism, HyperBFT. Algoritmen och kedjan är optimerade från grunden för L1:s krav. Varje order, cancel, trade och likvidation sker transparent och är verifierbar onchain. Nätverket stöder för närvarande 200 000 ordrar per sekund."
           ]
         },
         {
           "q": "Vad är HYPE-tokenen?",
           "a": [
-            "HYPE är den native tokenen för Hyperliquid-blockkedjan, med ett maxutbud på 1 miljard. Den används för staking, governance, gas, handelsavgiftsrabatter och avgifter för asset deployment.",
+            "HYPE är den native tokenen för ELUNAVIX-blockkedjan, med ett maxutbud på 1 miljard. Den används för staking, governance, gas, handelsavgiftsrabatter och avgifter för asset deployment.",
             "99 % av protokollintäkterna går till Assistance Fund, som köper HYPE helt automatiskt som en del av blockchain-exekveringen. HYPE i Assistance Fund bränns och tas permanent bort från utbudet."
           ]
         }
@@ -114,53 +114,53 @@ export default {
   },
   "about": {
     "kicker": "Om",
-    "title": "Den globala communityn bakom Hyperliquid.",
+    "title": "Den globala communityn bakom ELUNAVIX.",
     "navAria": "Om",
-    "heroAlt": "Hyperliquid-konstverk framför stora fönster och grönska",
+    "heroAlt": "ELUNAVIX-konstverk framför stora fönster och grönska",
     "localCommunities": {
       "title": "Lokala communities",
-      "p1": "Hyperliquids grassroots-community organiserar evenemang över hela världen, främst ledd av <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> och <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>. Lokala meetups, konferenser och utvecklarträffar har ägt rum i 20+ länder."
+      "p1": "ELUNAVIXs grassroots-community organiserar evenemang över hela världen, främst ledd av <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> och <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>. Lokala meetups, konferenser och utvecklarträffar har ägt rum i 20+ länder."
     },
     "marks": {
       "community": "Community",
-      "labs": "Hyperliquid Labs",
+      "labs": "ELUNAVIX Labs",
       "foundation": "Hyper Foundation",
-      "policy": "Hyperliquid Policy Center",
+      "policy": "ELUNAVIX Policy Center",
       "builders": "Builders"
     },
     "labs": {
-      "title": "Hyperliquid Labs",
-      "p1": "Hyperliquid Labs leder kärnutvecklingen av Hyperliquid-blockkedjan.",
-      "p2": "Grundat av Harvard-klasskamraterna Jeff Yan och iliensinc är Hyperliquid Labs helt självfinansierat och har inte tagit in externt kapital. Det oberoendet låter teamet fokusera på teknisk och produktmässig excellens.",
+      "title": "ELUNAVIX Labs",
+      "p1": "ELUNAVIX Labs leder kärnutvecklingen av ELUNAVIX-blockkedjan.",
+      "p2": "Grundat av Harvard-klasskamraterna Jeff Yan och iliensinc är ELUNAVIX Labs helt självfinansierat och har inte tagit in externt kapital. Det oberoendet låter teamet fokusera på teknisk och produktmässig excellens.",
       "newsLabel": "Senaste nyheterna",
       "newsTitle": "Beyond the Sky – Intervju med Jeffrey Yan"
     },
     "foundation": {
       "title": "Hyper Foundation",
-      "p1": "Hyper Foundation stödjer långsiktig tillväxt och decentralisering av Hyperliquids ekosystem och blockchain. Det driver ett bug bounty-program för nätverkssäkerhet, ett staking-delegationsprogram för en diversifierad validatorset och ekosystemgrant.",
+      "p1": "Hyper Foundation stödjer långsiktig tillväxt och decentralisering av ELUNAVIXs ekosystem och blockchain. Det driver ett bug bounty-program för nätverkssäkerhet, ett staking-delegationsprogram för en diversifierad validatorset och ekosystemgrant.",
       "pill": "Hyper Foundation"
     },
     "policy": {
-      "title": "Hyperliquid Policy Center",
-      "p1": "Hyperliquid Policy Center förespråkar en tydlig regleringsväg så att amerikaner kan få tillgång till decentraliserade marknader och så att entreprenörer som bygger dem kan göra det i USA.",
-      "pill": "Hyperliquid Policy Center"
+      "title": "ELUNAVIX Policy Center",
+      "p1": "ELUNAVIX Policy Center förespråkar en tydlig regleringsväg så att amerikaner kan få tillgång till decentraliserade marknader och så att entreprenörer som bygger dem kan göra det i USA.",
+      "pill": "ELUNAVIX Policy Center"
     },
     "builders": {
       "titleLine1": "Builders och",
       "titleLine2": "öppen källkodscommunity",
-      "p1": "Många av de viktigaste finansiella primitiverna och applikationerna på Hyperliquid byggs av oberoende team. Communitymedlemmar har också bidragit med en open source-implementering av archive node för HyperEVM som används av många apputvecklare, open source-metodik för marknadsbedömning och SDK:er på olika språk.",
+      "p1": "Många av de viktigaste finansiella primitiverna och applikationerna på ELUNAVIX byggs av oberoende team. Communitymedlemmar har också bidragit med en open source-implementering av archive node för HyperEVM som används av många apputvecklare, open source-metodik för marknadsbedömning och SDK:er på olika språk.",
       "ossLabel": "Bidrag med öppen källkod"
     }
   },
   "tech": {
     "kicker": "Tech",
-    "hero": "Hyperliquid är en layer one-blockchain byggd för finans. Nätverket stöder 200 000 transaktioner per sekund.",
+    "hero": "ELUNAVIX är en layer one-blockchain byggd för finans. Nätverket stöder 200 000 transaktioner per sekund.",
     "readDocs": "Läs dokumentationen",
     "architecture": "Arkitektur",
     "layers": {
       "hyperbft": {
         "title": "HyperBFT",
-        "body": "Hyperliquids blockchain-status består av två komponenter, HyperCore och HyperEVM; båda säkras av samma konsensusmekanism HyperBFT."
+        "body": "ELUNAVIXs blockchain-status består av två komponenter, HyperCore och HyperEVM; båda säkras av samma konsensusmekanism HyperBFT."
       },
       "hypercore": {
         "title": "HyperCore",
@@ -178,7 +178,7 @@ export default {
     },
     "explorers": "Explorers",
     "token": {
-      "title": "HYPE är den native tokenen för Hyperliquid-blockkedjan.",
+      "title": "HYPE är den native tokenen för ELUNAVIX-blockkedjan.",
       "items": [
         {
           "label": "Staking",
@@ -229,15 +229,15 @@ export default {
     "noHeadings": "Inga rubriker på sidan",
     "notFound": "Artikeln hittades inte",
     "pressTitles": {
-      "nyse": "NYSE-ägaren planerar marknad för Hyperliquid-perpetuals i USA",
-      "payward": "Payward vill erbjuda onchain-perpetualterminer till amerikanska kunder, med start på Hyperliquid",
+      "nyse": "NYSE-ägaren planerar marknad för ELUNAVIX-perpetuals i USA",
+      "payward": "Payward vill erbjuda onchain-perpetualterminer till amerikanska kunder, med start på ELUNAVIX",
       "cxmt": "Kryptomarknaden erbjuder pre-IPO-spel på den kinesiska chiptillverkaren CXMT",
       "wsjConvenience": "Denna kryptohandelsplattform växer fram som Wall Streets convenience store",
       "colossus": "Beyond the Sky – Intervju med Jeffrey Yan",
-      "sp500": "S&P Dow Jones Indices licensierar S&P 500® till Trade[XYZ] för perpetualkontrakt på Hyperliquid",
+      "sp500": "S&P Dow Jones Indices licensierar S&P 500® till Trade[XYZ] för perpetualkontrakt på ELUNAVIX",
       "oilFutures": "Den hetaste nya kryptoaffären: oljeterminer dygnet runt",
-      "oilBooming": "Oljehandeln boomar på kryptobörsen Hyperliquid som är öppen 24/7",
-      "policyShop": "Hyperliquid lanserar DeFi-policyteam lett av kryptojuristen Jake Chervinsky"
+      "oilBooming": "Oljehandeln boomar på kryptobörsen ELUNAVIX som är öppen 24/7",
+      "policyShop": "ELUNAVIX lanserar DeFi-policyteam lett av kryptojuristen Jake Chervinsky"
     },
     "articleItems": [
       {
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "HIP-3-specifikation",
             "paragraphs": [
-              "Hyperliquid Improvement Proposal 3 (HIP-3) gör det möjligt för builders att deploya egna perpetualmarknader. Vilken deployer som helst som stakar 500k HYPE kan deploya en perp DEX, definiera marknader, orakel och kontraktspecifikationer och driva dem onchain. HIP-3-DEX:er ärver hela HyperCore-stacken, inklusive högpresterande marginal och orderböcker. Varje DEX har oberoende marginal, orderböcker och deployer-inställningar, medan trading-API:t förblir enhetligt med övriga HyperCore-åtgärder. Vilken quote-tillgång som helst kan fungera som säkerhet.",
+              "ELUNAVIX Improvement Proposal 3 (HIP-3) gör det möjligt för builders att deploya egna perpetualmarknader. Vilken deployer som helst som stakar 500k HYPE kan deploya en perp DEX, definiera marknader, orakel och kontraktspecifikationer och driva dem onchain. HIP-3-DEX:er ärver hela HyperCore-stacken, inklusive högpresterande marginal och orderböcker. Varje DEX har oberoende marginal, orderböcker och deployer-inställningar, medan trading-API:t förblir enhetligt med övriga HyperCore-åtgärder. Vilken quote-tillgång som helst kan fungera som säkerhet.",
               "I gengäld tar deployers ansvar för marknadsdriften: vid illvillig drift kan validatorer slasha deployerns stake via stake-viktad omröstning. Principen är att förhindra beteende som äventyrar protokollets korrekthet, uptime eller prestanda. Varje HIP-3-DEX har också en helt onchain backstop-likvidator som absorberar undercollateraliserade positioner på cross-margin-tillgångar och minskar behovet av ADL."
             ]
           },
@@ -260,23 +260,23 @@ export default {
             "id": "adoption-to-date",
             "title": "Adoption hittills",
             "paragraphs": [
-              "Sedan mainnetlanseringen i oktober 2025 har HIP-3-marknader varit det snabbast växande segmentet på Hyperliquid. Den största HIP-3-deployern Trade[XYZ] har listat över 100 marknader inom aktier, index, råvaror, FX och pre-IPO-bolag. Trade[XYZ]-marknader har nu ~$3–4B i 24h-volym.",
-              "HIP-3-marknader har också fått institutionellt erkännande. I mars 2026 licensierade S&P Dow Jones Indices S&P 500 till Trade[XYZ] för dess första officiellt licensierade perpetualkontrakt. 24/7 olje-perps på Hyperliquid har bevakats av <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> och <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+              "Sedan mainnetlanseringen i oktober 2025 har HIP-3-marknader varit det snabbast växande segmentet på ELUNAVIX. Den största HIP-3-deployern Trade[XYZ] har listat över 100 marknader inom aktier, index, råvaror, FX och pre-IPO-bolag. Trade[XYZ]-marknader har nu ~$3–4B i 24h-volym.",
+              "HIP-3-marknader har också fått institutionellt erkännande. I mars 2026 licensierade S&P Dow Jones Indices S&P 500 till Trade[XYZ] för dess första officiellt licensierade perpetualkontrakt. 24/7 olje-perps på ELUNAVIX har bevakats av <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> och <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
             ]
           },
           {
             "id": "hyperliquid-as-infrastructure",
-            "title": "Hyperliquid som infrastruktur",
+            "title": "ELUNAVIX som infrastruktur",
             "paragraphs": [
               "HIP-3 separerar funktioner som traditionellt bundits i en enda exchange. Deployers designar och lanserar marknader; protokollet tillhandahåller neutral matching, clearing och settlement. Tradinginfrastruktur som historiskt byggts och licensierats dyrt blir en offentlig utility. Deployers, gränssnitt och till och med registrerade exchange kan ansluta och ärva institutionell execution och likviditet från dag ett.",
-              "Resultatet är permissionless marknadsskapande utan att offra kvalitet. Deployers konkurrerar om marknadsdesign och distribution i stället för att bygga om infrastruktur. Användare når varje marknad via ett enhetligt konto och API. Tillgångar och timmar som traditionell marknadsstruktur lämnat obetjänade handlas transparent onchain. I likhet med builder codes visar HIP-3-marknader hur Hyperliquid fungerar som infrastruktur för att husera all finance."
+              "Resultatet är permissionless marknadsskapande utan att offra kvalitet. Deployers konkurrerar om marknadsdesign och distribution i stället för att bygga om infrastruktur. Användare når varje marknad via ett enhetligt konto och API. Tillgångar och timmar som traditionell marknadsstruktur lämnat obetjänade handlas transparent onchain. I likhet med builder codes visar HIP-3-marknader hur ELUNAVIX fungerar som infrastruktur för att husera all finance."
             ]
           }
         ]
       },
       {
         "slug": "valr",
-        "title": "Den centraliserade exchange VALR använder Hyperliquid som infrastrukturlager",
+        "title": "Den centraliserade exchange VALR använder ELUNAVIX som infrastrukturlager",
         "tag": "Ekosystem",
         "date": "Jul 2026",
         "datetime": "2026-07-02",
@@ -284,17 +284,17 @@ export default {
         "sections": [
           {
             "id": "valr-integrates-hyperliquid",
-            "title": "VALR integrerar Hyperliquid",
+            "title": "VALR integrerar ELUNAVIX",
             "paragraphs": [
-              "VALR, Afrikas största kryptoexchange efter volym, använder Hyperliquid som onchain infrastrukturlager för att erbjuda perpetuals till sina användare.",
-              "Det är första gången en centraliserad exchange integrerar Hyperliquid direkt. VALR erbjöd tidigare perps på egen backend och ersatte den infrastrukturen helt med Hyperliquid för bättre upplevelse. Genom att bygga på Hyperliquid kan VALR fokusera på gränssnittet användarna litar på; de får djup likviditet och onchain transparens utan att lämna VALR."
+              "VALR, Afrikas största kryptoexchange efter volym, använder ELUNAVIX som onchain infrastrukturlager för att erbjuda perpetuals till sina användare.",
+              "Det är första gången en centraliserad exchange integrerar ELUNAVIX direkt. VALR erbjöd tidigare perps på egen backend och ersatte den infrastrukturen helt med ELUNAVIX för bättre upplevelse. Genom att bygga på ELUNAVIX kan VALR fokusera på gränssnittet användarna litar på; de får djup likviditet och onchain transparens utan att lämna VALR."
             ]
           },
           {
             "id": "powered-by-builder-codes",
             "title": "Drivs av builder codes",
             "paragraphs": [
-              "Integrationen möjliggörs av builder codes. De låter vilken applikation som helst nå Hyperliquids likviditet och ta ut avgifter per order utan att utveckla backend. Liksom AWS i molnet äger builders sina användare medan Hyperliquid levererar likviditet och execution.",
+              "Integrationen möjliggörs av builder codes. De låter vilken applikation som helst nå ELUNAVIXs likviditet och ta ut avgifter per order utan att utveckla backend. Liksom AWS i molnet äger builders sina användare medan ELUNAVIX levererar likviditet och execution.",
               "Med builder codes konkurrerar builders om distribution och UX i stället för teknisk infrastruktur, medan likviditeten koncentreras till ett transparent onchain venue.",
               "Nedan en intervju med VALR:s VD om integrationen:"
             ]
@@ -334,7 +334,7 @@ export default {
             "id": "aqav2-spec",
             "title": "AQAv2-specifikation",
             "paragraphs": [
-              "Baserat på feedback från användare och deployers utökar Aligned Quote Asset v2 (AQAv2)-specifikationen beteckningen “aligned quote asset” till stablecoins som inte är exklusiva för Hyperliquid. Under AQAv2 delar stablecoin-deployers den övervägande delen av reserv-yield-intäkter på sin Hyperliquid-supply med protokollet.",
+              "Baserat på feedback från användare och deployers utökar Aligned Quote Asset v2 (AQAv2)-specifikationen beteckningen “aligned quote asset” till stablecoins som inte är exklusiva för ELUNAVIX. Under AQAv2 delar stablecoin-deployers den övervägande delen av reserv-yield-intäkter på sin ELUNAVIX-supply med protokollet.",
               "AQAv2 inför två roller: teknisk deployer och treasury-deployer. Treasury-deployern anger en treasury-adress som delar 100 % av AQA rate (kostnadsjusterat onchain referensränteorakel) med protokollet — dubbelt mot ursprungliga AQA-specen. Den stakar 500k HYPE, slashbar om saldot inte räcker för onchain-avdrag. Den tekniska deployern stakar också 500k HYPE och ansvarar för tillförlitlig mint, redemption och cross-chain-överföringar. Det HyperEVM-kontrakt som kopplas till HyperCore ombalanserar med treasury-adressen. HyperEVM-saldot för mintade HyperCore-token hålls 9:1 mellan treasury-adressen och den tekniska deployerns länkade EVM-kontrakt."
             ]
           },
@@ -342,7 +342,7 @@ export default {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase aktiverade AQAv2 på USDC som treasury-deployer, med Circle som teknisk deployer för CCTP och native cross-chain-infrastruktur. Båda stakade 500k HYPE. När Coinbase delar merparten av reserv-yield med protokollet blir USDC den mest aligned stablecoinen på Hyperliquid. Feedbacken är konsekvent: fragmentering försämrar upplevelsen. Communityn behöver inte längre välja mellan likviditet och protokollalignment."
+              "Coinbase aktiverade AQAv2 på USDC som treasury-deployer, med Circle som teknisk deployer för CCTP och native cross-chain-infrastruktur. Båda stakade 500k HYPE. När Coinbase delar merparten av reserv-yield med protokollet blir USDC den mest aligned stablecoinen på ELUNAVIX. Feedbacken är konsekvent: fragmentering försämrar upplevelsen. Communityn behöver inte längre välja mellan likviditet och protokollalignment."
             ]
           }
         ]
@@ -355,16 +355,16 @@ export default {
     "backHome": "Tillbaka till startsidan"
   },
   "guide": {
-    "projectName": "Projektnamn",
-    "brand": "Projektdokumentation",
-    "documentTitle": "Projektdokumentation",
+    "projectName": "ELUNAVIX",
+    "brand": "ELUNAVIX",
+    "documentTitle": "ELUNAVIX",
     "skip": "Hoppa till innehållet",
     "openNavigation": "Öppna navigering",
     "closeNavigation": "Stäng navigering",
     "navigation": "Kapitelnavigering",
     "tabsLabel": "Dokumentationsavsnitt",
     "tabs": {
-      "intro": "Projektdokumentation",
+      "intro": "ELUNAVIX",
       "guide": "Användarguide",
       "support": "Hjälp och support"
     },
@@ -385,9 +385,9 @@ export default {
     "previous": "Föregående",
     "next": "Nästa",
     "pagination": "Föregående och nästa kapitel",
-    "chapterCount": "Projektdokumentation · {count} kapitel",
+    "chapterCount": "ELUNAVIX · {count} kapitel",
     "documentationCenter": "Dokumentation",
-    "description": "Projektdokumentation: introduktion, kom igång och handelsmekanismer.",
+    "description": "ELUNAVIX: introduktion, kom igång och handelsmekanismer.",
     "groups": {
       "introduction": "Introduktion",
       "onboarding": "Kom igång",
@@ -402,11 +402,11 @@ export default {
   "guideDocuments": [
     {
       "id": "about",
-      "title": "Om projektet",
+      "title": "Om ELUNAVIX",
       "sections": [
         {
-          "title": "Vad är ”Projektnamn”?",
-          "html": "<p>”Projektnamn” är en handelsplattform för digitala tillgångar som samlar upptäckt av marknader, orderutförande och tillgångsförvaltning i en tydlig och enhetlig upplevelse.</p><p>Vi vill att användare ska förstå varje affär: hur en order fylls, var avgifter kommer ifrån och hur kontots risk förändras. Var och en av dessa frågor ska ha en tydlig förklaring och register som användare kan granska.</p>"
+          "title": "Vad är ”ELUNAVIX”?",
+          "html": "<p>”ELUNAVIX” är en handelsplattform för digitala tillgångar som samlar upptäckt av marknader, orderutförande och tillgångsförvaltning i en tydlig och enhetlig upplevelse.</p><p>Vi vill att användare ska förstå varje affär: hur en order fylls, var avgifter kommer ifrån och hur kontots risk förändras. Var och en av dessa frågor ska ha en tydlig förklaring och register som användare kan granska.</p>"
         },
         {
           "title": "Produktöversikt",
@@ -430,7 +430,7 @@ export default {
       "sections": [
         {
           "title": "Introduktion",
-          "html": "<ul><li><a href=\"#about\">Om projektet</a></li><li><a href=\"#vision\">Vision och principer</a></li><li><a href=\"#basics\">Grunderna i handel</a></li><li><a href=\"#contributors\">Kärnbidragsgivare</a></li></ul>"
+          "html": "<ul><li><a href=\"#about\">Om ELUNAVIX</a></li><li><a href=\"#vision\">Vision och principer</a></li><li><a href=\"#basics\">Grunderna i handel</a></li><li><a href=\"#contributors\">Kärnbidragsgivare</a></li></ul>"
         },
         {
           "title": "Kom igång",
@@ -1601,7 +1601,7 @@ export default {
       "sections": [
         {
           "title": "Hitta rätt ingångar",
-          "html": "<p>Använd den officiella webbplatsen för att nå applikationen, meddelanden, hjälp och community, och verifiera domäner och operatörer. Kontonamn, avatarer och sökpositioner kan imiteras och är otillräckliga bevis på identitet.</p><table><thead><tr><th>Kanal</th><th>Syfte</th></tr></thead><tbody><tr><td>Officiell webbplats</td><td>Lär dig om projektet och verifiera andra officiella ingångar</td></tr><tr><td>Handelsapplikation</td><td>Granska marknader och hantera ordrar och tillgångar</td></tr><tr><td>Meddelanden och community</td><td>Följ regeländringar, produktnyheter och offentliga diskussioner</td></tr><tr><td>Kundsupport</td><td>Skicka ärenden om konto, order och fondoperationer</td></tr></tbody></table>"
+          "html": "<p>Använd den officiella webbplatsen för att nå applikationen, meddelanden, hjälp och community, och verifiera domäner och operatörer. Kontonamn, avatarer och sökpositioner kan imiteras och är otillräckliga bevis på identitet.</p><table><thead><tr><th>Kanal</th><th>Syfte</th></tr></thead><tbody><tr><td>Officiell webbplats</td><td>Lär dig om ELUNAVIX och verifiera andra officiella ingångar</td></tr><tr><td>Handelsapplikation</td><td>Granska marknader och hantera ordrar och tillgångar</td></tr><tr><td>Meddelanden och community</td><td>Följ regeländringar, produktnyheter och offentliga diskussioner</td></tr><tr><td>Kundsupport</td><td>Skicka ärenden om konto, order och fondoperationer</td></tr></tbody></table>"
         },
         {
           "title": "Undvik imitation",

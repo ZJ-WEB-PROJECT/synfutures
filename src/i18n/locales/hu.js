@@ -1,12 +1,12 @@
 export default {
   "meta": {
-    "homeTitle": "Hyperliquid – Infrastruktúra az összes pénzügyhez",
-    "aboutTitle": "Rólunk | Hyperliquid",
-    "techTitle": "Tech | Hyperliquid",
-    "appsTitle": "Appok | Hyperliquid",
-    "newsTitle": "Hírek | Hyperliquid",
-    "docsTitle": "Docs | Hyperliquid",
-    "notFoundTitle": "Az oldal nem található | Hyperliquid"
+    "homeTitle": "ELUNAVIX – Infrastruktúra az összes pénzügyhez",
+    "aboutTitle": "Rólunk | ELUNAVIX",
+    "techTitle": "Tech | ELUNAVIX",
+    "appsTitle": "Appok | ELUNAVIX",
+    "newsTitle": "Hírek | ELUNAVIX",
+    "docsTitle": "Docs | ELUNAVIX",
+    "notFoundTitle": "Az oldal nem található | ELUNAVIX"
   },
   "common": {
     "customerService": "Ügyfélszolgálat",
@@ -54,27 +54,27 @@ export default {
     },
     "builder": {
       "eyebrow": "Builder codes",
-      "title": "Hyperliquid integrálása",
-      "body": "A Builder codes lehetővé teszi, hogy a builderek a Hyperliquid likviditásához csatlakozzanak, és rendelésenkénti díjat számítsanak fel saját backend nélkül. Az AWS-hez hasonlóan a felhőben: a builderek birtokolják a felhasználóikat, a Hyperliquid biztosítja a likviditást és a végrehajtást.",
+      "title": "ELUNAVIX integrálása",
+      "body": "A Builder codes lehetővé teszi, hogy a builderek a ELUNAVIX likviditásához csatlakozzanak, és rendelésenkénti díjat számítsanak fel saját backend nélkül. Az AWS-hez hasonlóan a felhőben: a builderek birtokolják a felhasználóikat, a ELUNAVIX biztosítja a likviditást és a végrehajtást.",
       "cta": "Kezdj építeni",
       "particlesAlt": "Builder codes részecskék"
     },
     "principles": {
-      "logoAlt": "Hyperliquid részecske logó",
+      "logoAlt": "ELUNAVIX részecske logó",
       "items": [
-        "A Hyperliquid víziója, hogy az összes pénzügyet egy nyílt, átlátható és hitelesen semleges rendszerben helyezze el.",
-        "A hagyományos pénzügyi rendszer közvetítők köré épült, akik letétet tartanak, kapuznak és elvonják a felhasználók által teremtett értéket. Ahogy az internet forradalmasította a globális kommunikációt, a Hyperliquid a globális pénzügyeket demokratizáló és működtető infrastruktúra.",
-        "A Hyperliquid magánbefektetők, fizetett market makerek és bennfentesek nélkül épült. A hálózat alaposzlopait a tisztességes versenyben a csúcsra jutó csapatok építik. A protokollbevételek az Assistance Fundon keresztül térnek vissza a hálózatba.",
+        "A ELUNAVIX víziója, hogy az összes pénzügyet egy nyílt, átlátható és hitelesen semleges rendszerben helyezze el.",
+        "A hagyományos pénzügyi rendszer közvetítők köré épült, akik letétet tartanak, kapuznak és elvonják a felhasználók által teremtett értéket. Ahogy az internet forradalmasította a globális kommunikációt, a ELUNAVIX a globális pénzügyeket demokratizáló és működtető infrastruktúra.",
+        "A ELUNAVIX magánbefektetők, fizetett market makerek és bennfentesek nélkül épült. A hálózat alaposzlopait a tisztességes versenyben a csúcsra jutó csapatok építik. A protokollbevételek az Assistance Fundon keresztül térnek vissza a hálózatba.",
         "A világ pénzügyi hálózata azoké kell legyen, akik építik és használják."
       ]
     },
     "security": {
       "kicker": "Biztonság",
-      "planetAlt": "Hyperliquid bolygó részecskék",
-      "title": "A Hyperliquidet a <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a> biztosítja – egy késleltetésre és áteresztőképességre optimalizált delegated proof-of-stake konszenzusmechanizmus.",
+      "planetAlt": "ELUNAVIX bolygó részecskék",
+      "title": "A ELUNAVIXet a <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a> biztosítja – egy késleltetésre és áteresztőképességre optimalizált delegated proof-of-stake konszenzusmechanizmus.",
       "p1": "A HyperBFT körülbelül 200 000 tranzakciót támogat másodpercenként, 0,07 másodperces blokkidővel.",
       "p2": "A tokentulajdonosok HYPE-ot delegálnak a validátoroknak, és a stake alapján 27 aktív validátor kerül kiválasztásra. Minden blokk véglegesítéséhez a teljes stake több mint 2/3-ának kvóruma szükséges. A 7 napos unstaking sor visszariasztja a nagyszabású konszenzustámadásokat.",
-      "p3": "A teljes végrehajtási állapot – beleértve a HyperCore-t és a HyperEVM-et – a HyperBFT által védett. Minden megbízás, törlés, trade és likvidálás onchain történik, átláthatóan, egyblokkos véglegességgel. Emellett a Hyperliquid non-custodial: a központosított tőzsdéktől eltérően nem őrzi a felhasználói pénzeket. Aki minősített letétkezelőt szeretne, választhat az Anchorage, BitGo, FalconX, Fireblocks és Komainu közül."
+      "p3": "A teljes végrehajtási állapot – beleértve a HyperCore-t és a HyperEVM-et – a HyperBFT által védett. Minden megbízás, törlés, trade és likvidálás onchain történik, átláthatóan, egyblokkos véglegességgel. Emellett a ELUNAVIX non-custodial: a központosított tőzsdéktől eltérően nem őrzi a felhasználói pénzeket. Aki minősített letétkezelőt szeretne, választhat az Anchorage, BitGo, FalconX, Fireblocks és Komainu közül."
     },
     "news": {
       "kicker": "Hírek",
@@ -84,28 +84,28 @@ export default {
       "kicker": "GYIK",
       "items": [
         {
-          "q": "Mi a Hyperliquid?",
+          "q": "Mi a ELUNAVIX?",
           "a": [
-            "A Hyperliquid egy layer one (L1) blokklánc, amely perpetual futures-ről és spot kereskedésről ismert. A zászlóshajó DEX mellett az ökoszisztéma támogatja a hitelfelvételt és -nyújtást, a real world asseteket (RWA), valamint egy teljes Ethereum Virtual Machine-t (EVM), és vezető erő a decentralizált pénzügyekben (DeFi).",
-            "Ahogy az elektronikus kereskedés a 2000-es években jelentősen javította a piacokat, a Hyperliquid hatalmas technikai frissítést kínál a meglévő pénzügyi rendszerhez egy átlátható, hatékony és ellenálló blokkláncon keresztül."
+            "A ELUNAVIX egy layer one (L1) blokklánc, amely perpetual futures-ről és spot kereskedésről ismert. A zászlóshajó DEX mellett az ökoszisztéma támogatja a hitelfelvételt és -nyújtást, a real world asseteket (RWA), valamint egy teljes Ethereum Virtual Machine-t (EVM), és vezető erő a decentralizált pénzügyekben (DeFi).",
+            "Ahogy az elektronikus kereskedés a 2000-es években jelentősen javította a piacokat, a ELUNAVIX hatalmas technikai frissítést kínál a meglévő pénzügyi rendszerhez egy átlátható, hatékony és ellenálló blokkláncon keresztül."
           ]
         },
         {
-          "q": "Mire használható a Hyperliquid?",
+          "q": "Mire használható a ELUNAVIX?",
           "a": [
-            "A Hyperliquid kripto, részvény, árucikk, FX és más eszközök perpetual és spot kereskedéséről ismert. A felhasználók kölcsönözhetnek, kölcsönadhatnak, kibocsáthatnak és küldhetnek eszközöket. A teljes EVM lehetővé teszi, hogy a fejlesztők smart contractokkal ugyanazon a láncon építsenek appokat."
+            "A ELUNAVIX kripto, részvény, árucikk, FX és más eszközök perpetual és spot kereskedéséről ismert. A felhasználók kölcsönözhetnek, kölcsönadhatnak, kibocsáthatnak és küldhetnek eszközöket. A teljes EVM lehetővé teszi, hogy a fejlesztők smart contractokkal ugyanazon a láncon építsenek appokat."
           ]
         },
         {
-          "q": "Mi teszi egyedivé a Hyperliquidet?",
+          "q": "Mi teszi egyedivé a ELUNAVIXet?",
           "a": [
-            "A Hyperliquid blokklánc-állapota két komponensből áll: HyperCore és HyperEVM. Mindkettőt ugyanaz a konszenzusmechanizmus, a HyperBFT biztosítja. Az algoritmus és a lánc az L1 igényeire van alapból optimalizálva. Minden megbízás, törlés, trade és likvidálás átláthatóan zajlik, és onchain ellenőrizhető. A hálózat jelenleg másodpercenként 200 000 megbízást támogat."
+            "A ELUNAVIX blokklánc-állapota két komponensből áll: HyperCore és HyperEVM. Mindkettőt ugyanaz a konszenzusmechanizmus, a HyperBFT biztosítja. Az algoritmus és a lánc az L1 igényeire van alapból optimalizálva. Minden megbízás, törlés, trade és likvidálás átláthatóan zajlik, és onchain ellenőrizhető. A hálózat jelenleg másodpercenként 200 000 megbízást támogat."
           ]
         },
         {
           "q": "Mi a HYPE token?",
           "a": [
-            "A HYPE a Hyperliquid blokklánc natív tokenje, maximális kínálata 1 milliárd. Stakingre, kormányzásra, gasra, kereskedési díjkedvezményekre és eszközdeploy díjakra használják.",
+            "A HYPE a ELUNAVIX blokklánc natív tokenje, maximális kínálata 1 milliárd. Stakingre, kormányzásra, gasra, kereskedési díjkedvezményekre és eszközdeploy díjakra használják.",
             "A protokollbevétel 99%-a az Assistance Fundba kerül, amely a blokklánc-végrehajtás részeként teljesen automatikusan vásárol HYPE-ot. Az Assistance Fund HYPE-ja elégetésre kerül, végleg kikerül a kínálatból."
           ]
         }
@@ -114,53 +114,53 @@ export default {
   },
   "about": {
     "kicker": "Rólunk",
-    "title": "A Hyperliquid mögötti globális közösség.",
+    "title": "A ELUNAVIX mögötti globális közösség.",
     "navAria": "Rólunk",
-    "heroAlt": "Hyperliquid műalkotás nagy ablakok és zöld előtt",
+    "heroAlt": "ELUNAVIX műalkotás nagy ablakok és zöld előtt",
     "localCommunities": {
       "title": "Helyi közösségek",
-      "p1": "A Hyperliquid alulról szerveződő közössége világszerte rendezvényeket szervez, elsősorban a <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> és a <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a> vezetésével. Helyi meetupok, konferenciák és fejlesztői találkozók 20+ országban zajlottak."
+      "p1": "A ELUNAVIX alulról szerveződő közössége világszerte rendezvényeket szervez, elsősorban a <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> és a <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a> vezetésével. Helyi meetupok, konferenciák és fejlesztői találkozók 20+ országban zajlottak."
     },
     "marks": {
       "community": "Közösség",
-      "labs": "Hyperliquid Labs",
+      "labs": "ELUNAVIX Labs",
       "foundation": "Hyper Foundation",
-      "policy": "Hyperliquid Policy Center",
+      "policy": "ELUNAVIX Policy Center",
       "builders": "Builderek"
     },
     "labs": {
-      "title": "Hyperliquid Labs",
-      "p1": "A Hyperliquid Labs vezeti a Hyperliquid blokklánc core fejlesztését.",
-      "p2": "A Harvard-évfolyamtársak Jeff Yan és iliensinc alapították; a Hyperliquid Labs teljesen önfinanszírozott, és nem fogadott el külső tőkét. Ez a függetlenség lehetővé teszi a technikai és termékkiválóságra fókuszálást.",
+      "title": "ELUNAVIX Labs",
+      "p1": "A ELUNAVIX Labs vezeti a ELUNAVIX blokklánc core fejlesztését.",
+      "p2": "A Harvard-évfolyamtársak Jeff Yan és iliensinc alapították; a ELUNAVIX Labs teljesen önfinanszírozott, és nem fogadott el külső tőkét. Ez a függetlenség lehetővé teszi a technikai és termékkiválóságra fókuszálást.",
       "newsLabel": "Friss hírek",
       "newsTitle": "Beyond the Sky – Interjú Jeffrey Yannal"
     },
     "foundation": {
       "title": "Hyper Foundation",
-      "p1": "A Hyper Foundation támogatja a Hyperliquid ökoszisztéma és blokklánc hosszú távú növekedését és decentralizációját. Bug bounty programot futtat a hálózatbiztonságért, staking-delegációs programot a sokszínű validátorkészlethez, valamint ökoszisztéma-grantokat.",
+      "p1": "A Hyper Foundation támogatja a ELUNAVIX ökoszisztéma és blokklánc hosszú távú növekedését és decentralizációját. Bug bounty programot futtat a hálózatbiztonságért, staking-delegációs programot a sokszínű validátorkészlethez, valamint ökoszisztéma-grantokat.",
       "pill": "Hyper Foundation"
     },
     "policy": {
-      "title": "Hyperliquid Policy Center",
-      "p1": "A Hyperliquid Policy Center egyértelmű szabályozási utat szorgalmaz, hogy az amerikaiak hozzáférjenek a decentralizált piacokhoz, és hogy az ezeket építő vállalkozók az Egyesült Államokban tehessék ezt.",
-      "pill": "Hyperliquid Policy Center"
+      "title": "ELUNAVIX Policy Center",
+      "p1": "A ELUNAVIX Policy Center egyértelmű szabályozási utat szorgalmaz, hogy az amerikaiak hozzáférjenek a decentralizált piacokhoz, és hogy az ezeket építő vállalkozók az Egyesült Államokban tehessék ezt.",
+      "pill": "ELUNAVIX Policy Center"
     },
     "builders": {
       "titleLine1": "Builderek és",
       "titleLine2": "nyílt forráskódú közösség",
-      "p1": "A Hyperliquid legfontosabb pénzügyi primitíveinek és alkalmazásainak nagy részét független csapatok építik. A közösség tagjai emellett hozzájárultak a HyperEVM sok appfejlesztő által használt nyílt forráskódú archive node implementációjához, piacértékelési módszertanhoz és több nyelvű SDK-khoz.",
+      "p1": "A ELUNAVIX legfontosabb pénzügyi primitíveinek és alkalmazásainak nagy részét független csapatok építik. A közösség tagjai emellett hozzájárultak a HyperEVM sok appfejlesztő által használt nyílt forráskódú archive node implementációjához, piacértékelési módszertanhoz és több nyelvű SDK-khoz.",
       "ossLabel": "Nyílt forráskódú hozzájárulások"
     }
   },
   "tech": {
     "kicker": "Tech",
-    "hero": "A Hyperliquid a pénzügyekre tervezett layer one blokklánc. A hálózat másodpercenként 200 000 tranzakciót támogat.",
+    "hero": "A ELUNAVIX a pénzügyekre tervezett layer one blokklánc. A hálózat másodpercenként 200 000 tranzakciót támogat.",
     "readDocs": "Dokumentáció",
     "architecture": "Architektúra",
     "layers": {
       "hyperbft": {
         "title": "HyperBFT",
-        "body": "A Hyperliquid blokklánc-állapota két komponensből áll, HyperCore és HyperEVM; mindkettőt ugyanaz a konszenzusmechanizmus, a HyperBFT biztosítja."
+        "body": "A ELUNAVIX blokklánc-állapota két komponensből áll, HyperCore és HyperEVM; mindkettőt ugyanaz a konszenzusmechanizmus, a HyperBFT biztosítja."
       },
       "hypercore": {
         "title": "HyperCore",
@@ -178,7 +178,7 @@ export default {
     },
     "explorers": "Explorerek",
     "token": {
-      "title": "A HYPE a Hyperliquid blokklánc natív tokenje.",
+      "title": "A HYPE a ELUNAVIX blokklánc natív tokenje.",
       "items": [
         {
           "label": "Staking",
@@ -229,15 +229,15 @@ export default {
     "noHeadings": "Nincs cím az oldalon",
     "notFound": "Cikk nem található",
     "pressTitles": {
-      "nyse": "A NYSE tulajdonosa Hyperliquid perpetual piacot tervez az USA-ban",
-      "payward": "A Payward onchain perpetual határidősökkel lépne be az amerikai ügyfelekhez, Hyperliquiden kezdve",
+      "nyse": "A NYSE tulajdonosa ELUNAVIX perpetual piacot tervez az USA-ban",
+      "payward": "A Payward onchain perpetual határidősökkel lépne be az amerikai ügyfelekhez, ELUNAVIXen kezdve",
       "cxmt": "A kriptopiac pre-IPO fogadásokat kínál a kínai chipgyártó CXMT-re",
       "wsjConvenience": "Ez a kriptokereskedési platform a Wall Street convenience store-jává válik",
       "colossus": "Beyond the Sky – Interjú Jeffrey Yannal",
-      "sp500": "Az S&P Dow Jones Indices S&P 500® licencet ad a Trade[XYZ]-nek Hyperliquid perpetual szerződésekhez",
+      "sp500": "Az S&P Dow Jones Indices S&P 500® licencet ad a Trade[XYZ]-nek ELUNAVIX perpetual szerződésekhez",
       "oilFutures": "A legforróbb új kriptoügylet: 24/7 olajhatáridősök",
-      "oilBooming": "Az olajkereskedés robban a 24/7 kriptotőzsdén, a Hyperliquiden",
-      "policyShop": "A Hyperliquid DeFi szakpolitikai csapatot indít Jake Chervinsky kriptoügyvéd vezetésével"
+      "oilBooming": "Az olajkereskedés robban a 24/7 kriptotőzsdén, a ELUNAVIXen",
+      "policyShop": "A ELUNAVIX DeFi szakpolitikai csapatot indít Jake Chervinsky kriptoügyvéd vezetésével"
     },
     "articleItems": [
       {
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "HIP-3 specifikáció",
             "paragraphs": [
-              "A Hyperliquid Improvement Proposal 3 (HIP-3) lehetővé teszi, hogy a builderek saját perpetual piacokat deployoljanak. Bármely deployer, aki 500k HYPE-ot stakeel, deployolhat egy perp DEX-et, meghatározhatja a piacokat, oracle-öket és szerződés-specifikációkat, és onchain üzemeltetheti őket. A HIP-3 DEX-ek öröklik a teljes HyperCore stacket, beleértve a nagy teljesítményű margint és order bookokat. Minden DEX független marginnel, order bookokkal és deployer-beállításokkal rendelkezik, miközben a trading API egységes marad a többi HyperCore-művelettel. Bármely quote eszköz fedezetként szolgálhat.",
+              "A ELUNAVIX Improvement Proposal 3 (HIP-3) lehetővé teszi, hogy a builderek saját perpetual piacokat deployoljanak. Bármely deployer, aki 500k HYPE-ot stakeel, deployolhat egy perp DEX-et, meghatározhatja a piacokat, oracle-öket és szerződés-specifikációkat, és onchain üzemeltetheti őket. A HIP-3 DEX-ek öröklik a teljes HyperCore stacket, beleértve a nagy teljesítményű margint és order bookokat. Minden DEX független marginnel, order bookokkal és deployer-beállításokkal rendelkezik, miközben a trading API egységes marad a többi HyperCore-művelettel. Bármely quote eszköz fedezetként szolgálhat.",
               "Cserébe a deployerek felelnek a piacüzemeltetésért: rosszindulatú működés esetén a validátorok stake-súlyozott szavazással slasholhatják a deployer stakejét. Az elv az, hogy megakadályozzák a protokoll helyességét, uptime-ját vagy teljesítményét veszélyeztető viselkedést. Minden HIP-3 DEX-nek van teljesen onchain backstop likvidátora is, amely elnyeli az alulfedezett pozíciókat cross-margin eszközökön, és csökkenti az ADL szükségét."
             ]
           },
@@ -260,23 +260,23 @@ export default {
             "id": "adoption-to-date",
             "title": "Eddigi elfogadás",
             "paragraphs": [
-              "A 2025. októberi mainnet indulás óta a HIP-3 piacok a Hyperliquid leggyorsabban növekvő szegmense. A legnagyobb HIP-3 deployer, a Trade[XYZ], több mint 100 piacot listázott részvények, indexek, árucikkek, FX és pre-IPO cégek körében. A Trade[XYZ] piacok jelenlegi 24 órás volumene ~$3–4B.",
-              "A HIP-3 piacok intézményi elismerést is szereztek. 2026 márciusában az S&P Dow Jones Indices az S&P 500-at licencelte a Trade[XYZ]-nek az első hivatalosan licencelt perpetual szerződéséhez. A Hyperliquid 24/7 olaj-perp kereskedését a <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> és a <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> is tárgyalta."
+              "A 2025. októberi mainnet indulás óta a HIP-3 piacok a ELUNAVIX leggyorsabban növekvő szegmense. A legnagyobb HIP-3 deployer, a Trade[XYZ], több mint 100 piacot listázott részvények, indexek, árucikkek, FX és pre-IPO cégek körében. A Trade[XYZ] piacok jelenlegi 24 órás volumene ~$3–4B.",
+              "A HIP-3 piacok intézményi elismerést is szereztek. 2026 márciusában az S&P Dow Jones Indices az S&P 500-at licencelte a Trade[XYZ]-nek az első hivatalosan licencelt perpetual szerződéséhez. A ELUNAVIX 24/7 olaj-perp kereskedését a <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> és a <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> is tárgyalta."
             ]
           },
           {
             "id": "hyperliquid-as-infrastructure",
-            "title": "Hyperliquid mint infrastruktúra",
+            "title": "ELUNAVIX mint infrastruktúra",
             "paragraphs": [
               "A HIP-3 szétválasztja azokat a funkciókat, amelyeket hagyományosan egyetlen tőzsdébe csomagoltak. A deployerek tervezik és indítják a piacokat; a protokoll semleges matchinget, clearinget és settlementet nyújt. A történelmileg drágán épített és licencelt kereskedési infrastruktúra közüzemi jellegűvé válik. Deployerek, felületek és akár regisztrált tőzsdék is csatlakozhatnak, és az első naptól intézményi szintű végrehajtást és likviditást örökölnek.",
-              "Az eredmény permissionless piaclétrehozás minőségfeláldozás nélkül. A deployerek a piacdizájnon és a disztribúción versenyeznek, nem az infrastruktúra újraépítésén. A felhasználók minden piachoz egy egységes számlán és API-n férnek hozzá. Azok az eszközök és órák, amelyeket a hagyományos piacszerkezet nem szolgált ki, átláthatóan forognak onchain. A builder codes-hoz hasonlóan a HIP-3 piacok megmutatják, hogyan szolgál a Hyperliquid a teljes pénzügyi világ befogadó infrastruktúrájaként."
+              "Az eredmény permissionless piaclétrehozás minőségfeláldozás nélkül. A deployerek a piacdizájnon és a disztribúción versenyeznek, nem az infrastruktúra újraépítésén. A felhasználók minden piachoz egy egységes számlán és API-n férnek hozzá. Azok az eszközök és órák, amelyeket a hagyományos piacszerkezet nem szolgált ki, átláthatóan forognak onchain. A builder codes-hoz hasonlóan a HIP-3 piacok megmutatják, hogyan szolgál a ELUNAVIX a teljes pénzügyi világ befogadó infrastruktúrájaként."
             ]
           }
         ]
       },
       {
         "slug": "valr",
-        "title": "A központosított VALR tőzsde a Hyperliquidet infrastruktúra-rétegként használja",
+        "title": "A központosított VALR tőzsde a ELUNAVIXet infrastruktúra-rétegként használja",
         "tag": "Ökoszisztéma",
         "date": "Jul 2026",
         "datetime": "2026-07-02",
@@ -284,17 +284,17 @@ export default {
         "sections": [
           {
             "id": "valr-integrates-hyperliquid",
-            "title": "A VALR integrálja a Hyperliquidet",
+            "title": "A VALR integrálja a ELUNAVIXet",
             "paragraphs": [
-              "A VALR, Afrika legnagyobb kriptotőzsdéje forgalom alapján, a Hyperliquidet onchain infrastruktúra-rétegként használja, hogy perpetualokat vigyen a felhasználóihoz.",
-              "Ez az első alkalom, hogy egy központosított tőzsde közvetlenül integrálja a Hyperliquidet. A VALR korábban saját backendjén kínált perps-kereskedést, és a jobb élmény érdekében azt teljesen Hyperliquidre cserélte. A Hyperliquidre építve a VALR a felhasználók által megbízott felületre koncentrálhat; ők a VALR elhagyása nélkül kapnak mély likviditást és onchain átláthatóságot."
+              "A VALR, Afrika legnagyobb kriptotőzsdéje forgalom alapján, a ELUNAVIXet onchain infrastruktúra-rétegként használja, hogy perpetualokat vigyen a felhasználóihoz.",
+              "Ez az első alkalom, hogy egy központosított tőzsde közvetlenül integrálja a ELUNAVIXet. A VALR korábban saját backendjén kínált perps-kereskedést, és a jobb élmény érdekében azt teljesen ELUNAVIXre cserélte. A ELUNAVIXre építve a VALR a felhasználók által megbízott felületre koncentrálhat; ők a VALR elhagyása nélkül kapnak mély likviditást és onchain átláthatóságot."
             ]
           },
           {
             "id": "powered-by-builder-codes",
             "title": "Builder codes által támogatva",
             "paragraphs": [
-              "Az integrációt a builder codes teszi lehetővé. Ezekkel bármely alkalmazás elérheti a Hyperliquid likviditását, és rendelésenkénti díjat számíthat fel backend fejlesztése nélkül. Mint az AWS a felhőben, a builderek birtokolják a felhasználóikat, a Hyperliquid pedig a likviditást és a végrehajtást adja.",
+              "Az integrációt a builder codes teszi lehetővé. Ezekkel bármely alkalmazás elérheti a ELUNAVIX likviditását, és rendelésenkénti díjat számíthat fel backend fejlesztése nélkül. Mint az AWS a felhőben, a builderek birtokolják a felhasználóikat, a ELUNAVIX pedig a likviditást és a végrehajtást adja.",
               "Builder codes mellett a builderek a disztribúción és UX-en versenyeznek a technikai infrastruktúra helyett, miközben a likviditás egy átlátható onchain helyszínre koncentrálódik.",
               "Alább a VALR CEO-jának interjúja az integrációról:"
             ]
@@ -334,7 +334,7 @@ export default {
             "id": "aqav2-spec",
             "title": "AQAv2 specifikáció",
             "paragraphs": [
-              "Felhasználói és deployer visszajelzések alapján az Aligned Quote Asset v2 (AQAv2) specifikáció kiterjeszti az „aligned quote asset” megjelölést a Hyperliquidre nem kizárólagos stablecoinokra. Az AQAv2 alatt a stablecoin-deployerek a Hyperliquid-supplyjuk tartalékhozam-bevételének túlnyomó részét megosztják a protokollal.",
+              "Felhasználói és deployer visszajelzések alapján az Aligned Quote Asset v2 (AQAv2) specifikáció kiterjeszti az „aligned quote asset” megjelölést a ELUNAVIXre nem kizárólagos stablecoinokra. Az AQAv2 alatt a stablecoin-deployerek a ELUNAVIX-supplyjuk tartalékhozam-bevételének túlnyomó részét megosztják a protokollal.",
               "Az AQAv2 két szerepet vezet be: technikai deployert és treasury deployert. A treasury deployer olyan treasury címet jelöl ki, amely az AQA rate (költségkorrigált onchain referencia-kamat oracle) 100%-át megosztja a protokollal — kétszerese az eredeti AQA specifikáció bevételmegosztásának. 500k HYPE-ot stakeel, slasholható, ha az egyenleg nem elegendő az onchain levonásokhoz. A technikai deployer szintén 500k HYPE-ot stakeel, és a megbízható mint, redemption és cross-chain átutalás infrastruktúrájáért felel. A HyperCore-hoz kapcsolt HyperEVM szerződés a treasury címmel rebalanceol. A mintelt HyperCore tokenekhez tartozó HyperEVM egyenleg 9:1 arányban van a treasury cím és a technikai deployer kapcsolt EVM szerződése között."
             ]
           },
@@ -342,7 +342,7 @@ export default {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "A Coinbase treasury deployerként aktiválta az AQAv2-t USDC-n, a Circle a CCTP és a natív cross-chain infrastruktúra technikai deployere. Mindketten 500k HYPE-ot stakeeltek. A Coinbase a tartalékhozam nagy részét a protokollal megosztva az USDC lesz a leginkább aligned stablecoin a Hyperliquiden. A visszajelzés konzisztens: a széttagoltság rontja az élményt. A közösségnek többé nem kell a likviditás és a protokoll-illeszkedés között választania."
+              "A Coinbase treasury deployerként aktiválta az AQAv2-t USDC-n, a Circle a CCTP és a natív cross-chain infrastruktúra technikai deployere. Mindketten 500k HYPE-ot stakeeltek. A Coinbase a tartalékhozam nagy részét a protokollal megosztva az USDC lesz a leginkább aligned stablecoin a ELUNAVIXen. A visszajelzés konzisztens: a széttagoltság rontja az élményt. A közösségnek többé nem kell a likviditás és a protokoll-illeszkedés között választania."
             ]
           }
         ]
@@ -355,16 +355,16 @@ export default {
     "backHome": "Vissza a kezdőlapra"
   },
   "guide": {
-    "projectName": "Projekt neve",
-    "brand": "Projektdokumentáció",
-    "documentTitle": "Projektdokumentáció",
+    "projectName": "ELUNAVIX",
+    "brand": "ELUNAVIX",
+    "documentTitle": "ELUNAVIX",
     "skip": "Ugrás a tartalomra",
     "openNavigation": "Navigáció megnyitása",
     "closeNavigation": "Navigáció bezárása",
     "navigation": "Fejezetnavigáció",
     "tabsLabel": "Dokumentációs szakaszok",
     "tabs": {
-      "intro": "Projektdokumentáció",
+      "intro": "ELUNAVIX",
       "guide": "Használati útmutató",
       "support": "Súgó és támogatás"
     },
@@ -385,9 +385,9 @@ export default {
     "previous": "Előző",
     "next": "Következő",
     "pagination": "Előző és következő fejezet",
-    "chapterCount": "Projektdokumentáció · {count} fejezet",
+    "chapterCount": "ELUNAVIX · {count} fejezet",
     "documentationCenter": "Dokumentáció",
-    "description": "Projektdokumentáció: bemutatás, kezdés és kereskedési mechanizmusok.",
+    "description": "ELUNAVIX: bemutatás, kezdés és kereskedési mechanizmusok.",
     "groups": {
       "introduction": "Bemutatás",
       "onboarding": "Kezdés",
@@ -402,11 +402,11 @@ export default {
   "guideDocuments": [
     {
       "id": "about",
-      "title": "A projektről",
+      "title": "Az ELUNAVIX-ről",
       "sections": [
         {
-          "title": "Mi a „Projekt neve”?",
-          "html": "<p>A „Projekt neve” digitáliseszköz-kereskedési platform, amely a piacfeltárást, az ügyletvégrehajtást és az eszközkezelést egyetlen világos, következetes élménybe foglalja.</p><p>Azt szeretnénk, hogy a felhasználók minden ügyletet megértsenek: hogyan teljesül egy megbízás, honnan származnak a díjak, és hogyan változik a számla kockázata. Ezekre a kérdésekre világos magyarázatnak és a felhasználók által áttekinthető nyilvántartásoknak kell rendelkezésre állniuk.</p>"
+          "title": "Mi a „ELUNAVIX”?",
+          "html": "<p>A „ELUNAVIX” digitáliseszköz-kereskedési platform, amely a piacfeltárást, az ügyletvégrehajtást és az eszközkezelést egyetlen világos, következetes élménybe foglalja.</p><p>Azt szeretnénk, hogy a felhasználók minden ügyletet megértsenek: hogyan teljesül egy megbízás, honnan származnak a díjak, és hogyan változik a számla kockázata. Ezekre a kérdésekre világos magyarázatnak és a felhasználók által áttekinthető nyilvántartásoknak kell rendelkezésre állniuk.</p>"
         },
         {
           "title": "Termékáttekintés",
@@ -430,7 +430,7 @@ export default {
       "sections": [
         {
           "title": "Bevezetés",
-          "html": "<ul><li><a href=\"#about\">A projektről</a></li><li><a href=\"#vision\">Jövőkép és alapelvek</a></li><li><a href=\"#basics\">Kereskedési alapok</a></li><li><a href=\"#contributors\">Fő közreműködők</a></li></ul>"
+          "html": "<ul><li><a href=\"#about\">Az ELUNAVIX-ről</a></li><li><a href=\"#vision\">Jövőkép és alapelvek</a></li><li><a href=\"#basics\">Kereskedési alapok</a></li><li><a href=\"#contributors\">Fő közreműködők</a></li></ul>"
         },
         {
           "title": "Kezdő lépések",
@@ -1601,7 +1601,7 @@ export default {
       "sections": [
         {
           "title": "A helyes belépési pontok megtalálása",
-          "html": "<p>A hivatalos webhelyet használja az alkalmazás, a közlemények, a súgó és a közösség eléréséhez, és ellenőrizze a tartományokat és az üzemeltetőket. A fióknevek, az avatarok és a keresési pozíciók utánozhatók, és nem elegendő bizonyítékok az identitásra.</p><table><thead><tr><th>Csatorna</th><th>Cél</th></tr></thead><tbody><tr><td>Hivatalos webhely</td><td>Ismerje meg a projektet, és ellenőrizze a többi hivatalos belépési pontot</td></tr><tr><td>Kereskedési alkalmazás</td><td>Tekintse át a piacokat, és kezelje a megbízásokat és az eszközöket</td></tr><tr><td>Közlemények és közösség</td><td>Kövesse a szabályváltozásokat, a termékhíreket és a nyilvános vitákat</td></tr><tr><td>Ügyféltámogatás</td><td>Küldjön be számla-, megbízás- és pénzmozgási problémákat</td></tr></tbody></table>"
+          "html": "<p>A hivatalos webhelyet használja az alkalmazás, a közlemények, a súgó és a közösség eléréséhez, és ellenőrizze a tartományokat és az üzemeltetőket. A fióknevek, az avatarok és a keresési pozíciók utánozhatók, és nem elegendő bizonyítékok az identitásra.</p><table><thead><tr><th>Csatorna</th><th>Cél</th></tr></thead><tbody><tr><td>Hivatalos webhely</td><td>Ismerje meg az ELUNAVIX-et, és ellenőrizze a többi hivatalos belépési pontot</td></tr><tr><td>Kereskedési alkalmazás</td><td>Tekintse át a piacokat, és kezelje a megbízásokat és az eszközöket</td></tr><tr><td>Közlemények és közösség</td><td>Kövesse a szabályváltozásokat, a termékhíreket és a nyilvános vitákat</td></tr><tr><td>Ügyféltámogatás</td><td>Küldjön be számla-, megbízás- és pénzmozgási problémákat</td></tr></tbody></table>"
         },
         {
           "title": "A megszemélyesítés elkerülése",

@@ -1,11 +1,11 @@
 [
   {
     "id": "about",
-    "title": "About the project",
+    "title": "About ELUNAVIX",
     "sections": [
       {
-        "title": "What is “Project Name”?",
-        "html": "<p>“Project Name” is a digital asset trading platform designed to bring market discovery, trade execution, and asset management into one clear, consistent experience.</p><p>We want users to understand every trade: how an order fills, where fees come from, and how account risk changes. Each of these questions should have a clear explanation and records users can review.</p>"
+        "title": "What is “ELUNAVIX”?",
+        "html": "<p>“ELUNAVIX” is a digital asset trading platform designed to bring market discovery, trade execution, and asset management into one clear, consistent experience.</p><p>We want users to understand every trade: how an order fills, where fees come from, and how account risk changes. Each of these questions should have a clear explanation and records users can review.</p>"
       },
       {
         "title": "Product overview",
@@ -29,7 +29,7 @@
     "sections": [
       {
         "title": "Introduction",
-        "html": "<ul><li><a href=\"#about\">About the project</a></li><li><a href=\"#vision\">Vision and principles</a></li><li><a href=\"#basics\">Trading basics</a></li><li><a href=\"#contributors\">Core contributors</a></li></ul>"
+        "html": "<ul><li><a href=\"#about\">About ELUNAVIX</a></li><li><a href=\"#vision\">Vision and principles</a></li><li><a href=\"#basics\">Trading basics</a></li><li><a href=\"#contributors\">Core contributors</a></li></ul>"
       },
       {
         "title": "Getting started",
@@ -1200,7 +1200,7 @@
     "sections": [
       {
         "title": "Find the correct entry points",
-        "html": "<p>Use the official website to reach the application, announcements, help, and community, and verify domains and operators. Account names, avatars, and search positions can be imitated and are insufficient proof of identity.</p><table><thead><tr><th>Channel</th><th>Purpose</th></tr></thead><tbody><tr><td>Official website</td><td>Learn about the project and verify other official entry points</td></tr><tr><td>Trading application</td><td>Review markets and manage orders and assets</td></tr><tr><td>Announcements and community</td><td>Follow rule changes, product news, and public discussions</td></tr><tr><td>Customer support</td><td>Submit account, order, and fund-operation issues</td></tr></tbody></table>"
+        "html": "<p>Use the official website to reach the application, announcements, help, and community, and verify domains and operators. Account names, avatars, and search positions can be imitated and are insufficient proof of identity.</p><table><thead><tr><th>Channel</th><th>Purpose</th></tr></thead><tbody><tr><td>Official website</td><td>Learn about ELUNAVIX and verify other official entry points</td></tr><tr><td>Trading application</td><td>Review markets and manage orders and assets</td></tr><tr><td>Announcements and community</td><td>Follow rule changes, product news, and public discussions</td></tr><tr><td>Customer support</td><td>Submit account, order, and fund-operation issues</td></tr></tbody></table>"
       },
       {
         "title": "Avoid impersonation",

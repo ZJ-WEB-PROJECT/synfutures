@@ -1,12 +1,12 @@
 export default {
   "meta": {
-    "homeTitle": "Hyperliquid – Tüm finansı barındıran altyapı",
-    "aboutTitle": "Hakkında | Hyperliquid",
-    "techTitle": "Teknoloji | Hyperliquid",
-    "appsTitle": "Uygulamalar | Hyperliquid",
-    "newsTitle": "Haberler | Hyperliquid",
-    "docsTitle": "Docs | Hyperliquid",
-    "notFoundTitle": "Sayfa bulunamadı | Hyperliquid"
+    "homeTitle": "ELUNAVIX – Tüm finansı barındıran altyapı",
+    "aboutTitle": "Hakkında | ELUNAVIX",
+    "techTitle": "Teknoloji | ELUNAVIX",
+    "appsTitle": "Uygulamalar | ELUNAVIX",
+    "newsTitle": "Haberler | ELUNAVIX",
+    "docsTitle": "Docs | ELUNAVIX",
+    "notFoundTitle": "Sayfa bulunamadı | ELUNAVIX"
   },
   "common": {
     "customerService": "Müşteri hizmetleri",
@@ -54,27 +54,27 @@ export default {
     },
     "builder": {
       "eyebrow": "Builder codes",
-      "title": "Hyperliquid’i entegre edin",
-      "body": "Builder codes, geliştiricilerin backend kurmadan Hyperliquid likiditesine erişmesini ve sipariş başına ücret almasını sağlar. Buluttaki AWS gibi: builder’lar kullanıcılarına sahip olur, Hyperliquid likidite ve yürütme sağlar.",
+      "title": "ELUNAVIX’i entegre edin",
+      "body": "Builder codes, geliştiricilerin backend kurmadan ELUNAVIX likiditesine erişmesini ve sipariş başına ücret almasını sağlar. Buluttaki AWS gibi: builder’lar kullanıcılarına sahip olur, ELUNAVIX likidite ve yürütme sağlar.",
       "cta": "İnşa etmeye başla",
       "particlesAlt": "Builder codes parçacıkları"
     },
     "principles": {
-      "logoAlt": "Hyperliquid parçacık logosu",
+      "logoAlt": "ELUNAVIX parçacık logosu",
       "items": [
-        "Hyperliquid’in vizyonu, tüm finansı açık, şeffaf ve güvenilir biçimde tarafsız tek bir sistemde barındırmaktır.",
-        "Geleneksel finans sistemi, saklama tutan, erişimi kısıtlayan ve kullanıcıların yarattığı değeri çeken aracılar etrafında kuruldu. İnternet küresel iletişimi nasıl dönüştürdüyse, Hyperliquid de küresel finansı demokratikleştirip güçlendirecek altyapıdır.",
-        "Hyperliquid özel yatırımcı, ücretli market maker ve insider olmadan inşa edildi. Ağın temel sütunları adil rekabette zirveye çıkan ekipler tarafından kurulur. Protokol geliri Assistance Fund aracılığıyla ağa geri döner.",
+        "ELUNAVIX’in vizyonu, tüm finansı açık, şeffaf ve güvenilir biçimde tarafsız tek bir sistemde barındırmaktır.",
+        "Geleneksel finans sistemi, saklama tutan, erişimi kısıtlayan ve kullanıcıların yarattığı değeri çeken aracılar etrafında kuruldu. İnternet küresel iletişimi nasıl dönüştürdüyse, ELUNAVIX de küresel finansı demokratikleştirip güçlendirecek altyapıdır.",
+        "ELUNAVIX özel yatırımcı, ücretli market maker ve insider olmadan inşa edildi. Ağın temel sütunları adil rekabette zirveye çıkan ekipler tarafından kurulur. Protokol geliri Assistance Fund aracılığıyla ağa geri döner.",
         "Dünyanın finans ağı, onu inşa eden ve kullananlara ait olmalıdır."
       ]
     },
     "security": {
       "kicker": "Güvenlik",
-      "planetAlt": "Hyperliquid gezegen parçacıkları",
-      "title": "Hyperliquid, gecikme ve verim için özel olarak optimize edilmiş yetkilendirilmiş hisse ispatı konsensüs mekanizması <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a> ile güvence altındadır.",
+      "planetAlt": "ELUNAVIX gezegen parçacıkları",
+      "title": "ELUNAVIX, gecikme ve verim için özel olarak optimize edilmiş yetkilendirilmiş hisse ispatı konsensüs mekanizması <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a> ile güvence altındadır.",
       "p1": "HyperBFT, 0,07 saniyelik blok süresiyle saniyede yaklaşık 200.000 işlemi destekler.",
       "p2": "Token sahipleri HYPE’ı doğrulayıcılara vekâlet eder; hisseye göre 27 aktif doğrulayıcı seçilir. Her bloğu onaylamak için toplam hissenin 2/3’ünden fazla çoğunluk gerekir. 7 günlük unstaking kuyruğu büyük ölçekli konsensüs saldırılarını caydırır.",
-      "p3": "HyperCore ve HyperEVM dahil tüm yürütme durumu HyperBFT ile güvence altındadır. Her emir, iptal, işlem ve tasfiye zincir üzerinde, şeffaf biçimde ve tek blok kesinliğiyle gerçekleşir. Ayrıca Hyperliquid saklamasızdır: merkezi borsalardan farklı olarak kullanıcı fonlarını saklamaz. Nitelikli saklama kurumu tercih edenler Anchorage, BitGo, FalconX, Fireblocks ve Komainu arasından seçebilir."
+      "p3": "HyperCore ve HyperEVM dahil tüm yürütme durumu HyperBFT ile güvence altındadır. Her emir, iptal, işlem ve tasfiye zincir üzerinde, şeffaf biçimde ve tek blok kesinliğiyle gerçekleşir. Ayrıca ELUNAVIX saklamasızdır: merkezi borsalardan farklı olarak kullanıcı fonlarını saklamaz. Nitelikli saklama kurumu tercih edenler Anchorage, BitGo, FalconX, Fireblocks ve Komainu arasından seçebilir."
     },
     "news": {
       "kicker": "Haberler",
@@ -84,28 +84,28 @@ export default {
       "kicker": "SSS",
       "items": [
         {
-          "q": "Hyperliquid nedir?",
+          "q": "ELUNAVIX nedir?",
           "a": [
-            "Hyperliquid, perpetual vadeli işlemler ve spot ticaret ile bilinen bir katman bir (L1) blokzincirdir. Bayrak gemisi DEX’in ötesinde ekosistem borç alma/verme, gerçek dünya varlıkları (RWA) ve tam bir Ethereum Sanal Makinesi (EVM) destekler; merkeziyetsiz finansta (DeFi) önde gelen güçlerden biridir.",
-            "Elektronik ticaret 2000’lerde piyasaları nasıl geliştirdiyse, Hyperliquid de şeffaf, verimli ve dayanıklı bir blokzincir üzerinden mevcut finans sistemine büyük bir teknik yükseltme sunar."
+            "ELUNAVIX, perpetual vadeli işlemler ve spot ticaret ile bilinen bir katman bir (L1) blokzincirdir. Bayrak gemisi DEX’in ötesinde ekosistem borç alma/verme, gerçek dünya varlıkları (RWA) ve tam bir Ethereum Sanal Makinesi (EVM) destekler; merkeziyetsiz finansta (DeFi) önde gelen güçlerden biridir.",
+            "Elektronik ticaret 2000’lerde piyasaları nasıl geliştirdiyse, ELUNAVIX de şeffaf, verimli ve dayanıklı bir blokzincir üzerinden mevcut finans sistemine büyük bir teknik yükseltme sunar."
           ]
         },
         {
-          "q": "Hyperliquid ne için kullanılır?",
+          "q": "ELUNAVIX ne için kullanılır?",
           "a": [
-            "Hyperliquid kripto, hisse, emtia, FX ve daha fazlasında perpetual ve spot ticaret ile bilinir. Kullanıcılar ayrıca borç alabilir, borç verebilir, varlık çıkarabilir ve gönderebilir. Tam EVM, geliştiricilerin akıllı sözleşmelerle aynı zincirde uygulama kurmasına olanak tanır."
+            "ELUNAVIX kripto, hisse, emtia, FX ve daha fazlasında perpetual ve spot ticaret ile bilinir. Kullanıcılar ayrıca borç alabilir, borç verebilir, varlık çıkarabilir ve gönderebilir. Tam EVM, geliştiricilerin akıllı sözleşmelerle aynı zincirde uygulama kurmasına olanak tanır."
           ]
         },
         {
-          "q": "Hyperliquid’i benzersiz kılan nedir?",
+          "q": "ELUNAVIX’i benzersiz kılan nedir?",
           "a": [
-            "Hyperliquid blokzincir durumu HyperCore ve HyperEVM olmak üzere iki bileşenden oluşur; ikisi de aynı konsensüs mekanizması HyperBFT ile güvence altındadır. Algoritma ve zincir, L1 gereksinimleri için sıfırdan optimize edilmiştir. Her emir, iptal, işlem ve tasfiye şeffaf gerçekleşir ve zincir üzerinde doğrulanabilir. Ağ şu anda saniyede 200.000 emri destekler."
+            "ELUNAVIX blokzincir durumu HyperCore ve HyperEVM olmak üzere iki bileşenden oluşur; ikisi de aynı konsensüs mekanizması HyperBFT ile güvence altındadır. Algoritma ve zincir, L1 gereksinimleri için sıfırdan optimize edilmiştir. Her emir, iptal, işlem ve tasfiye şeffaf gerçekleşir ve zincir üzerinde doğrulanabilir. Ağ şu anda saniyede 200.000 emri destekler."
           ]
         },
         {
           "q": "HYPE token nedir?",
           "a": [
-            "HYPE, Hyperliquid blokzincirinin yerel tokenidir; maksimum arzı 1 milyardır. Staking, yönetişim, gas, işlem ücreti indirimleri ve varlık dağıtım ücretleri için kullanılır.",
+            "HYPE, ELUNAVIX blokzincirinin yerel tokenidir; maksimum arzı 1 milyardır. Staking, yönetişim, gas, işlem ücreti indirimleri ve varlık dağıtım ücretleri için kullanılır.",
             "Protokol gelirinin %99’u Assistance Fund’a yönlendirilir; Fund, zincir yürütmesinin parçası olarak HYPE’ı tamamen otomatik satın alır. Assistance Fund’daki HYPE yakılarak arzdan kalıcı olarak çıkarılır."
           ]
         }
@@ -114,53 +114,53 @@ export default {
   },
   "about": {
     "kicker": "Hakkında",
-    "title": "Hyperliquid’in arkasındaki küresel topluluk.",
+    "title": "ELUNAVIX’in arkasındaki küresel topluluk.",
     "navAria": "Hakkında",
-    "heroAlt": "Büyük pencereler ve yeşillik önünde Hyperliquid sanat eseri",
+    "heroAlt": "Büyük pencereler ve yeşillik önünde ELUNAVIX sanat eseri",
     "localCommunities": {
       "title": "Yerel topluluklar",
-      "p1": "Hyperliquid’in taban topluluğu, başta <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> ve <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a> öncülüğünde dünya çapında etkinlikler düzenler. Yerel buluşmalar, konferanslar ve geliştirici toplantıları 20’den fazla ülkede gerçekleşmiştir."
+      "p1": "ELUNAVIX’in taban topluluğu, başta <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> ve <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a> öncülüğünde dünya çapında etkinlikler düzenler. Yerel buluşmalar, konferanslar ve geliştirici toplantıları 20’den fazla ülkede gerçekleşmiştir."
     },
     "marks": {
       "community": "Topluluk",
-      "labs": "Hyperliquid Labs",
+      "labs": "ELUNAVIX Labs",
       "foundation": "Hyper Foundation",
-      "policy": "Hyperliquid Policy Center",
+      "policy": "ELUNAVIX Policy Center",
       "builders": "Builder’lar"
     },
     "labs": {
-      "title": "Hyperliquid Labs",
-      "p1": "Hyperliquid Labs, Hyperliquid blokzincirinin çekirdek geliştirmesini yönetir.",
-      "p2": "Harvard sınıf arkadaşları Jeff Yan ve iliensinc tarafından kurulan Hyperliquid Labs tamamen öz sermayelidir ve dış sermaye almamıştır. Bu bağımsızlık ekibin teknik ve ürün mükemmelliğine odaklanmasını sağlar.",
+      "title": "ELUNAVIX Labs",
+      "p1": "ELUNAVIX Labs, ELUNAVIX blokzincirinin çekirdek geliştirmesini yönetir.",
+      "p2": "Harvard sınıf arkadaşları Jeff Yan ve iliensinc tarafından kurulan ELUNAVIX Labs tamamen öz sermayelidir ve dış sermaye almamıştır. Bu bağımsızlık ekibin teknik ve ürün mükemmelliğine odaklanmasını sağlar.",
       "newsLabel": "Son haberler",
       "newsTitle": "Beyond the Sky – Jeffrey Yan röportajı"
     },
     "foundation": {
       "title": "Hyper Foundation",
-      "p1": "Hyper Foundation, Hyperliquid ekosisteminin ve blokzincirinin uzun vadeli büyümesini ve merkeziyetsizleşmesini destekler. Ağ güvenliği için bug bounty, çeşitli doğrulayıcı kümesi için staking vekâlet programı ve ekosistem hibeleri yürütür.",
+      "p1": "Hyper Foundation, ELUNAVIX ekosisteminin ve blokzincirinin uzun vadeli büyümesini ve merkeziyetsizleşmesini destekler. Ağ güvenliği için bug bounty, çeşitli doğrulayıcı kümesi için staking vekâlet programı ve ekosistem hibeleri yürütür.",
       "pill": "Hyper Foundation"
     },
     "policy": {
-      "title": "Hyperliquid Policy Center",
-      "p1": "Hyperliquid Policy Center, Amerikalıların merkeziyetsiz piyasalara erişmesi ve bu piyasaları ABD’de inşa eden girişimcilerin bunu yapabilmesi için net bir düzenleyici yol savunur.",
-      "pill": "Hyperliquid Policy Center"
+      "title": "ELUNAVIX Policy Center",
+      "p1": "ELUNAVIX Policy Center, Amerikalıların merkeziyetsiz piyasalara erişmesi ve bu piyasaları ABD’de inşa eden girişimcilerin bunu yapabilmesi için net bir düzenleyici yol savunur.",
+      "pill": "ELUNAVIX Policy Center"
     },
     "builders": {
       "titleLine1": "Builder’lar ve",
       "titleLine2": "açık kaynak topluluğu",
-      "p1": "Hyperliquid üzerindeki en önemli finansal primitiflerin ve uygulamaların çoğu bağımsız ekipler tarafından inşa edilir. Topluluk üyeleri ayrıca birçok uygulama geliştiricisinin kullandığı HyperEVM için açık kaynak arşiv düğümü uygulamasına, piyasa değerlendirme metodolojisine ve çeşitli dillerde SDK’lara katkıda bulunmuştur.",
+      "p1": "ELUNAVIX üzerindeki en önemli finansal primitiflerin ve uygulamaların çoğu bağımsız ekipler tarafından inşa edilir. Topluluk üyeleri ayrıca birçok uygulama geliştiricisinin kullandığı HyperEVM için açık kaynak arşiv düğümü uygulamasına, piyasa değerlendirme metodolojisine ve çeşitli dillerde SDK’lara katkıda bulunmuştur.",
       "ossLabel": "Açık kaynak katkılar"
     }
   },
   "tech": {
     "kicker": "Teknoloji",
-    "hero": "Hyperliquid, finans için tasarlanmış bir katman bir blokzincirdir. Ağ saniyede 200.000 işlemi destekler.",
+    "hero": "ELUNAVIX, finans için tasarlanmış bir katman bir blokzincirdir. Ağ saniyede 200.000 işlemi destekler.",
     "readDocs": "Dokümanları oku",
     "architecture": "Mimari",
     "layers": {
       "hyperbft": {
         "title": "HyperBFT",
-        "body": "Hyperliquid blokzincir durumu HyperCore ve HyperEVM olmak üzere iki bileşenden oluşur; ikisi de aynı konsensüs mekanizması HyperBFT ile güvence altındadır."
+        "body": "ELUNAVIX blokzincir durumu HyperCore ve HyperEVM olmak üzere iki bileşenden oluşur; ikisi de aynı konsensüs mekanizması HyperBFT ile güvence altındadır."
       },
       "hypercore": {
         "title": "HyperCore",
@@ -178,7 +178,7 @@ export default {
     },
     "explorers": "Explorer’lar",
     "token": {
-      "title": "HYPE, Hyperliquid blokzincirinin yerel tokenidir.",
+      "title": "HYPE, ELUNAVIX blokzincirinin yerel tokenidir.",
       "items": [
         {
           "label": "Staking",
@@ -229,15 +229,15 @@ export default {
     "noHeadings": "Sayfada başlık yok",
     "notFound": "Makale bulunamadı",
     "pressTitles": {
-      "nyse": "NYSE sahibi, ABD’de Hyperliquid perpetual piyasası planlıyor",
-      "payward": "Payward, ABD’li müşterilere onchain perpetual vadeli işlemler getirmeyi planlıyor — önce Hyperliquid",
+      "nyse": "NYSE sahibi, ABD’de ELUNAVIX perpetual piyasası planlıyor",
+      "payward": "Payward, ABD’li müşterilere onchain perpetual vadeli işlemler getirmeyi planlıyor — önce ELUNAVIX",
       "cxmt": "Kripto piyasası, Çinli çip üreticisi CXMT için halka arz öncesi bahisler sunuyor",
       "wsjConvenience": "Bu kripto işlem platformu Wall Street’in convenience store’u oluyor",
       "colossus": "Beyond the Sky – Jeffrey Yan röportajı",
-      "sp500": "S&P Dow Jones Indices, Trade[XYZ]’ye Hyperliquid’de S&P 500® perpetual sözleşmeleri için lisans verdi",
+      "sp500": "S&P Dow Jones Indices, Trade[XYZ]’ye ELUNAVIX’de S&P 500® perpetual sözleşmeleri için lisans verdi",
       "oilFutures": "En sıcak yeni kripto işlemi: 7/24 petrol vadeli işlemleri",
-      "oilBooming": "7/24 kripto borsası Hyperliquid’de petrol işlemleri patlıyor",
-      "policyShop": "Hyperliquid, ünlü kripto avukatı Jake Chervinsky liderliğinde DeFi politika ekibi kuruyor"
+      "oilBooming": "7/24 kripto borsası ELUNAVIX’de petrol işlemleri patlıyor",
+      "policyShop": "ELUNAVIX, ünlü kripto avukatı Jake Chervinsky liderliğinde DeFi politika ekibi kuruyor"
     },
     "articleItems": [
       {
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "HIP-3 spesifikasyonu",
             "paragraphs": [
-              "Hyperliquid Improvement Proposal 3 (HIP-3), builder’ların kendi perpetual piyasalarını deploy etmesini sağlar. 500k HYPE stake eden herhangi bir deployer, bir perp DEX deploy edebilir; piyasaları, oracle’ları ve sözleşme spesifikasyonlarını tanımlayıp onchain işletebilir. HIP-3 DEX’leri, yüksek performanslı marjin ve emir defterleri dahil tüm HyperCore yığınını miras alır. Her DEX bağımsız marjin, emir defteri ve deployer ayarlarına sahiptir; trading API ise diğer tüm HyperCore işlemleriyle birleşik kalır. Herhangi bir quote varlık teminat olabilir.",
+              "ELUNAVIX Improvement Proposal 3 (HIP-3), builder’ların kendi perpetual piyasalarını deploy etmesini sağlar. 500k HYPE stake eden herhangi bir deployer, bir perp DEX deploy edebilir; piyasaları, oracle’ları ve sözleşme spesifikasyonlarını tanımlayıp onchain işletebilir. HIP-3 DEX’leri, yüksek performanslı marjin ve emir defterleri dahil tüm HyperCore yığınını miras alır. Her DEX bağımsız marjin, emir defteri ve deployer ayarlarına sahiptir; trading API ise diğer tüm HyperCore işlemleriyle birleşik kalır. Herhangi bir quote varlık teminat olabilir.",
               "Karşılığında deployer’lar piyasa işletiminden sorumludur: kötü niyetli işletimde validator’lar stake ağırlıklı oyla deployer stake’ini slash edebilir. İlkeler, protokol doğruluğunu, uptime’ı veya performansı tehlikeye atan davranışı önlemektir. Her HIP-3 DEX ayrıca çapraz marjinli varlıklardaki yetersiz teminatlı pozisyonları emen ve ADL ihtiyacını azaltan tamamen onchain bir backstop tasfiye ediciye sahiptir."
             ]
           },
@@ -260,23 +260,23 @@ export default {
             "id": "adoption-to-date",
             "title": "Bugüne kadarki benimsenme",
             "paragraphs": [
-              "Ekim 2025 mainnet lansmanından bu yana HIP-3 piyasaları Hyperliquid’in en hızlı büyüyen segmentidir. En büyük HIP-3 deployer’ı Trade[XYZ], hisse, endeks, emtia, FX ve halka arz öncesi şirketlerde 100’den fazla piyasa listeledi. Trade[XYZ] piyasaları şu an ~$3–4B 24s hacim ortalamasına sahip.",
-              "HIP-3 piyasaları kurumsal tanınırlık da kazandı. Mart 2026’da S&P Dow Jones Indices, Trade[XYZ]’ye ilk resmi lisanslı perpetual sözleşmesi için S&P 500 lisansı verdi. Hyperliquid’deki 7/24 petrol perps ticareti <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> ve <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> tarafından ele alındı."
+              "Ekim 2025 mainnet lansmanından bu yana HIP-3 piyasaları ELUNAVIX’in en hızlı büyüyen segmentidir. En büyük HIP-3 deployer’ı Trade[XYZ], hisse, endeks, emtia, FX ve halka arz öncesi şirketlerde 100’den fazla piyasa listeledi. Trade[XYZ] piyasaları şu an ~$3–4B 24s hacim ortalamasına sahip.",
+              "HIP-3 piyasaları kurumsal tanınırlık da kazandı. Mart 2026’da S&P Dow Jones Indices, Trade[XYZ]’ye ilk resmi lisanslı perpetual sözleşmesi için S&P 500 lisansı verdi. ELUNAVIX’deki 7/24 petrol perps ticareti <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> ve <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> tarafından ele alındı."
             ]
           },
           {
             "id": "hyperliquid-as-infrastructure",
-            "title": "Altyapı olarak Hyperliquid",
+            "title": "Altyapı olarak ELUNAVIX",
             "paragraphs": [
               "HIP-3, geleneksel olarak tek bir borsada birleştirilen işlevleri ayırır. Deployer’lar piyasaları tasarlar ve başlatır; protokol nötr eşleşme, takas ve settlement sağlar. Tarihsel olarak pahalı inşa edilip lisanslanan trading altyapısı kamusal bir utility olur. Deployer’lar, arayüzler ve hatta kayıtlı borsalar protokole bağlanıp ilk günden kurumsal düzeyde yürütme ve likiditeyi miras alabilir.",
-              "Sonuç, kaliteden ödün vermeden permissionless piyasa yaratımıdır. Deployer’lar altyapıyı yeniden kurmak yerine piyasa tasarımı ve dağıtımda rekabet eder. Kullanıcılar tüm piyasalara tek birleşik hesap ve API ile erişir. Geleneksel piyasa yapısının hizmet etmediği varlıklar ve saatler onchain şeffaf şekilde işlem görür. Builder codes gibi HIP-3 piyasaları, Hyperliquid’in tüm finansı barındıran altyapı olduğunu gösterir."
+              "Sonuç, kaliteden ödün vermeden permissionless piyasa yaratımıdır. Deployer’lar altyapıyı yeniden kurmak yerine piyasa tasarımı ve dağıtımda rekabet eder. Kullanıcılar tüm piyasalara tek birleşik hesap ve API ile erişir. Geleneksel piyasa yapısının hizmet etmediği varlıklar ve saatler onchain şeffaf şekilde işlem görür. Builder codes gibi HIP-3 piyasaları, ELUNAVIX’in tüm finansı barındıran altyapı olduğunu gösterir."
             ]
           }
         ]
       },
       {
         "slug": "valr",
-        "title": "Merkezi borsa VALR, Hyperliquid’i altyapı katmanı olarak kullanıyor",
+        "title": "Merkezi borsa VALR, ELUNAVIX’i altyapı katmanı olarak kullanıyor",
         "tag": "Ekosistem",
         "date": "Jul 2026",
         "datetime": "2026-07-02",
@@ -284,17 +284,17 @@ export default {
         "sections": [
           {
             "id": "valr-integrates-hyperliquid",
-            "title": "VALR Hyperliquid’i entegre ediyor",
+            "title": "VALR ELUNAVIX’i entegre ediyor",
             "paragraphs": [
-              "Hacme göre Afrika’nın en büyük kripto borsası VALR, kullanıcılarına perpetual sunmak için Hyperliquid’i onchain altyapı katmanı olarak kullanıyor.",
-              "Merkezi bir borsanın Hyperliquid’i doğrudan entegre etmesi ilk kez. VALR daha önce kendi backend’inde perps sunuyordu; daha iyi deneyim için o altyapıyı tamamen Hyperliquid ile değiştirdi. Hyperliquid üzerine inşa ederek VALR, kullanıcıların güvendiği arayüze odaklanabilir; kullanıcılar VALR’dan ayrılmadan derin likidite ve onchain şeffaflık elde eder."
+              "Hacme göre Afrika’nın en büyük kripto borsası VALR, kullanıcılarına perpetual sunmak için ELUNAVIX’i onchain altyapı katmanı olarak kullanıyor.",
+              "Merkezi bir borsanın ELUNAVIX’i doğrudan entegre etmesi ilk kez. VALR daha önce kendi backend’inde perps sunuyordu; daha iyi deneyim için o altyapıyı tamamen ELUNAVIX ile değiştirdi. ELUNAVIX üzerine inşa ederek VALR, kullanıcıların güvendiği arayüze odaklanabilir; kullanıcılar VALR’dan ayrılmadan derin likidite ve onchain şeffaflık elde eder."
             ]
           },
           {
             "id": "powered-by-builder-codes",
             "title": "Builder codes ile güçlendirildi",
             "paragraphs": [
-              "Entegrasyon builder codes sayesinde mümkün. Builder codes, herhangi bir uygulamanın backend geliştirmeden Hyperliquid likiditesine bağlanıp emir başına ücret almasını sağlar. Bulutta AWS gibi builder’lar kullanıcılarına sahip olurken Hyperliquid likidite ve yürütmeyi sağlar.",
+              "Entegrasyon builder codes sayesinde mümkün. Builder codes, herhangi bir uygulamanın backend geliştirmeden ELUNAVIX likiditesine bağlanıp emir başına ücret almasını sağlar. Bulutta AWS gibi builder’lar kullanıcılarına sahip olurken ELUNAVIX likidite ve yürütmeyi sağlar.",
               "Builder codes ile builder’lar teknik altyapı yerine dağıtım ve UX’te rekabet ederken likidite tek şeffaf onchain mekânda toplanır.",
               "Entegrasyon hakkında VALR CEO’su ile röportaj aşağıda:"
             ]
@@ -334,7 +334,7 @@ export default {
             "id": "aqav2-spec",
             "title": "AQAv2 spesifikasyonu",
             "paragraphs": [
-              "Kullanıcı ve deployer geri bildirimlerine dayanarak Aligned Quote Asset v2 (AQAv2) spesifikasyonu, “aligned quote asset” tanımını Hyperliquid’e özgü olmayan stablecoin’lere genişletir. AQAv2 altında stablecoin deployer’ları Hyperliquid arzları üzerindeki rezerv getirisi gelirinin büyük çoğunluğunu protokolle paylaşır.",
+              "Kullanıcı ve deployer geri bildirimlerine dayanarak Aligned Quote Asset v2 (AQAv2) spesifikasyonu, “aligned quote asset” tanımını ELUNAVIX’e özgü olmayan stablecoin’lere genişletir. AQAv2 altında stablecoin deployer’ları ELUNAVIX arzları üzerindeki rezerv getirisi gelirinin büyük çoğunluğunu protokolle paylaşır.",
               "AQAv2 iki rol getirir: teknik deployer ve hazine deployer’ı. Hazine deployer’ı, AQA rate’in (maliyet ayarlı onchain referans faiz oracle’ı) %100’ünü protokolle paylaşan bir hazine adresi belirler — orijinal AQA spesifikasyonunun iki katı gelir paylaşımı. 500k HYPE stake eder; onchain kesintiler için bakiye yetersizse slash edilebilir. Teknik deployer da 500k HYPE stake eder ve güvenilir mint, redemption ve zincirler arası transfer altyapısından sorumludur. HyperCore’a bağlı HyperEVM sözleşmesi hazine adresiyle rebalance olur. Mint edilen HyperCore token’larına karşılık gelen HyperEVM bakiyesi hazine adresi ile teknik deployer’ın bağlı EVM sözleşmesi arasında 9:1 tutulur."
             ]
           },
@@ -342,7 +342,7 @@ export default {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase, hazine deployer’ı olarak USDC’de AQAv2’yi etkinleştirdi; Circle CCTP ve native zincirler arası altyapı için teknik deployer. Her ikisi de 500k HYPE stake etti. Coinbase rezerv getirisi gelirinin büyük kısmını protokolle paylaştıkça USDC, Hyperliquid’deki en aligned stablecoin olacak. Geri bildirim tutarlı: parçalanma deneyimi bozar. Topluluk artık likidite ile protokol hizalaması arasında seçim yapmak zorunda değil."
+              "Coinbase, hazine deployer’ı olarak USDC’de AQAv2’yi etkinleştirdi; Circle CCTP ve native zincirler arası altyapı için teknik deployer. Her ikisi de 500k HYPE stake etti. Coinbase rezerv getirisi gelirinin büyük kısmını protokolle paylaştıkça USDC, ELUNAVIX’deki en aligned stablecoin olacak. Geri bildirim tutarlı: parçalanma deneyimi bozar. Topluluk artık likidite ile protokol hizalaması arasında seçim yapmak zorunda değil."
             ]
           }
         ]
@@ -355,16 +355,16 @@ export default {
     "backHome": "Ana sayfaya dön"
   },
   "guide": {
-    "projectName": "Proje Adı",
-    "brand": "Proje Belgeleri",
-    "documentTitle": "Proje belgeleri",
+    "projectName": "ELUNAVIX",
+    "brand": "ELUNAVIX",
+    "documentTitle": "ELUNAVIX",
     "skip": "İçeriğe geç",
     "openNavigation": "Gezinmeyi aç",
     "closeNavigation": "Gezinmeyi kapat",
     "navigation": "Bölüm gezinmesi",
     "tabsLabel": "Belge bölümleri",
     "tabs": {
-      "intro": "Proje Belgeleri",
+      "intro": "ELUNAVIX",
       "guide": "Kullanım kılavuzu",
       "support": "Yardım ve destek"
     },
@@ -385,9 +385,9 @@ export default {
     "previous": "Önceki",
     "next": "Sonraki",
     "pagination": "Önceki ve sonraki bölümler",
-    "chapterCount": "Proje Belgeleri · {count} bölüm",
+    "chapterCount": "ELUNAVIX · {count} bölüm",
     "documentationCenter": "Belgeler",
-    "description": "Proje belgeleri: tanıtım, başlangıç ve işlem mekanizmaları.",
+    "description": "ELUNAVIX: tanıtım, başlangıç ve işlem mekanizmaları.",
     "groups": {
       "introduction": "Tanıtım",
       "onboarding": "Başlangıç",
@@ -402,12 +402,12 @@ export default {
   "guideDocuments": [
     {
       "id": "about",
-      "title": "Proje hakkında",
+      "title": "ELUNAVIX hakkında",
       "group": "introduction",
       "sections": [
         {
-          "title": "“Proje Adı” nedir?",
-          "html": "<p>“Proje Adı”, piyasa keşfini, işlem gerçekleştirmeyi ve varlık yönetimini tek bir açık ve tutarlı deneyimde buluşturmak için tasarlanmış bir dijital varlık işlem platformudur.</p><p>Kullanıcıların her işlemi anlamasını istiyoruz: bir emrin nasıl gerçekleştiğini, ücretlerin nereden geldiğini ve hesap riskinin nasıl değiştiğini. Bu soruların her birinin açık bir açıklaması ve kullanıcıların inceleyebileceği kayıtları olmalıdır.</p>"
+          "title": "“ELUNAVIX” nedir?",
+          "html": "<p>“ELUNAVIX”, piyasa keşfini, işlem gerçekleştirmeyi ve varlık yönetimini tek bir açık ve tutarlı deneyimde buluşturmak için tasarlanmış bir dijital varlık işlem platformudur.</p><p>Kullanıcıların her işlemi anlamasını istiyoruz: bir emrin nasıl gerçekleştiğini, ücretlerin nereden geldiğini ve hesap riskinin nasıl değiştiğini. Bu soruların her birinin açık bir açıklaması ve kullanıcıların inceleyebileceği kayıtları olmalıdır.</p>"
         },
         {
           "title": "Ürün genel bakışı",
@@ -430,7 +430,7 @@ export default {
       "sections": [
         {
           "title": "Giriş",
-          "html": "<ul><li><a href=\"#about\">Proje hakkında</a></li><li><a href=\"#vision\">Vizyon ve ilkeler</a></li><li><a href=\"#basics\">İşlem temelleri</a></li><li><a href=\"#contributors\">Temel katkıda bulunanlar</a></li></ul>"
+          "html": "<ul><li><a href=\"#about\">ELUNAVIX hakkında</a></li><li><a href=\"#vision\">Vizyon ve ilkeler</a></li><li><a href=\"#basics\">İşlem temelleri</a></li><li><a href=\"#contributors\">Temel katkıda bulunanlar</a></li></ul>"
         },
         {
           "title": "Başlarken",
@@ -1602,7 +1602,7 @@ export default {
       "sections": [
         {
           "title": "Doğru giriş noktalarını bulun",
-          "html": "<p>Uygulamaya, duyurulara, yardıma ve topluluğa ulaşmak için resmi web sitesini kullanın ve etki alanları ile işletmecileri doğrulayın. Hesap adları, avatarlar ve arama konumları taklit edilebilir ve kimlik için yeterli kanıt değildir.</p><table><thead><tr><th>Kanal</th><th>Amaç</th></tr></thead><tbody><tr><td>Resmi web sitesi</td><td>Projeyi öğrenin ve diğer resmi giriş noktalarını doğrulayın</td></tr><tr><td>İşlem uygulaması</td><td>Piyasaları inceleyin ve emirleri ile varlıkları yönetin</td></tr><tr><td>Duyurular ve topluluk</td><td>Kural değişikliklerini, ürün haberlerini ve herkese açık tartışmaları izleyin</td></tr><tr><td>Müşteri desteği</td><td>Hesap, emir ve fon işlemi sorunlarını iletin</td></tr></tbody></table>"
+          "html": "<p>Uygulamaya, duyurulara, yardıma ve topluluğa ulaşmak için resmi web sitesini kullanın ve etki alanları ile işletmecileri doğrulayın. Hesap adları, avatarlar ve arama konumları taklit edilebilir ve kimlik için yeterli kanıt değildir.</p><table><thead><tr><th>Kanal</th><th>Amaç</th></tr></thead><tbody><tr><td>Resmi web sitesi</td><td>ELUNAVIX'i öğrenin ve diğer resmi giriş noktalarını doğrulayın</td></tr><tr><td>İşlem uygulaması</td><td>Piyasaları inceleyin ve emirleri ile varlıkları yönetin</td></tr><tr><td>Duyurular ve topluluk</td><td>Kural değişikliklerini, ürün haberlerini ve herkese açık tartışmaları izleyin</td></tr><tr><td>Müşteri desteği</td><td>Hesap, emir ve fon işlemi sorunlarını iletin</td></tr></tbody></table>"
         },
         {
           "title": "Taklitten kaçının",

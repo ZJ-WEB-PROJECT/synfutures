@@ -17,7 +17,7 @@ const tabs = [
     <div class="top">
       <button class="mobile-menu" :aria-label="t(menuOpen ? 'closeNavigation' : 'openNavigation')" :aria-expanded="menuOpen" aria-controls="chapter-sidebar" @click="emit('toggle-menu')">☰</button>
       <a class="brand" :href="guidePath(locale, 'about')">
-        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="2" y="8" width="9" height="17" rx="4" fill="currentColor"/><rect x="13" y="3" width="7" height="22" rx="3.5" fill="currentColor"/><rect x="22" y="12" width="8" height="13" rx="4" fill="currentColor"/></svg>
+        <img src="@/assets/images/logo_white.png" alt="ELUNAVIX" class="brand-logo">
         <span>{{ t('brand') }}</span>
       </a>
       <div class="header-actions">
@@ -28,3 +28,10 @@ const tabs = [
     <nav class="tabs" :aria-label="t('tabsLabel')"><a v-for="tab in tabs" :key="tab.id" :href="guidePath(locale, tab.page)" :class="{ selected: activeTab === tab.id }" :aria-current="activeTab === tab.id ? 'true' : undefined">{{ t(`tabs.${tab.id}`) }}</a></nav>
   </header>
 </template>
+
+
+<style scoped>
+.brand-logo{
+  width: 50px;
+}
+</style>

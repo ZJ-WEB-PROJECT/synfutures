@@ -1,12 +1,12 @@
 export default {
   "meta": {
-    "homeTitle": "Hyperliquid – Infrastruktuuri koko rahoitukselle",
-    "aboutTitle": "Tietoa | Hyperliquid",
-    "techTitle": "Tech | Hyperliquid",
-    "appsTitle": "Sovellukset | Hyperliquid",
-    "newsTitle": "Uutiset | Hyperliquid",
-    "docsTitle": "Docs | Hyperliquid",
-    "notFoundTitle": "Sivua ei löytynyt | Hyperliquid"
+    "homeTitle": "ELUNAVIX – Infrastruktuuri koko rahoitukselle",
+    "aboutTitle": "Tietoa | ELUNAVIX",
+    "techTitle": "Tech | ELUNAVIX",
+    "appsTitle": "Sovellukset | ELUNAVIX",
+    "newsTitle": "Uutiset | ELUNAVIX",
+    "docsTitle": "Docs | ELUNAVIX",
+    "notFoundTitle": "Sivua ei löytynyt | ELUNAVIX"
   },
   "common": {
     "customerService": "Asiakaspalvelu",
@@ -54,27 +54,27 @@ export default {
     },
     "builder": {
       "eyebrow": "Builder codes",
-      "title": "Integroi Hyperliquid",
-      "body": "Builder codes -koodeilla builderit voivat käyttää Hyperliquidin likviditeettiä ja periä palkkioita tilauskohtaisesti ilman omaa backendia. Kuten AWS pilvessä: builderit omistavat käyttäjänsä, Hyperliquid tarjoaa likviditeetin ja suorituksen.",
+      "title": "Integroi ELUNAVIX",
+      "body": "Builder codes -koodeilla builderit voivat käyttää ELUNAVIXin likviditeettiä ja periä palkkioita tilauskohtaisesti ilman omaa backendia. Kuten AWS pilvessä: builderit omistavat käyttäjänsä, ELUNAVIX tarjoaa likviditeetin ja suorituksen.",
       "cta": "Aloita rakentaminen",
       "particlesAlt": "Builder codes -partikkelit"
     },
     "principles": {
-      "logoAlt": "Hyperliquid-partikkelilogo",
+      "logoAlt": "ELUNAVIX-partikkelilogo",
       "items": [
-        "Hyperliquidin visio on koota koko rahoitus yhteen avoimeen, läpinäkyvään ja uskottavasti neutraaliin järjestelmään.",
-        "Perinteinen rahoitusjärjestelmä rakennettiin välikäsien ympärille, jotka pitävät säilytystä, rajoittavat pääsyä ja ottavat käyttäjien luoman arvon. Kuten internet mullisti maailmanlaajuisen viestinnän, Hyperliquid on infrastruktuuri, joka demokratisoi ja voimistaa globaalia rahoitusta.",
-        "Hyperliquid rakennettiin ilman yksityissijoittajia, ilman maksettuja market makereita ja ilman sisäpiiriläisiä. Verkon ydinosat rakentavat tiimit, jotka nousevat huipulle reilussa kilpailussa. Protokollan tulot palaavat verkkoon Assistance Fundin kautta.",
+        "ELUNAVIXin visio on koota koko rahoitus yhteen avoimeen, läpinäkyvään ja uskottavasti neutraaliin järjestelmään.",
+        "Perinteinen rahoitusjärjestelmä rakennettiin välikäsien ympärille, jotka pitävät säilytystä, rajoittavat pääsyä ja ottavat käyttäjien luoman arvon. Kuten internet mullisti maailmanlaajuisen viestinnän, ELUNAVIX on infrastruktuuri, joka demokratisoi ja voimistaa globaalia rahoitusta.",
+        "ELUNAVIX rakennettiin ilman yksityissijoittajia, ilman maksettuja market makereita ja ilman sisäpiiriläisiä. Verkon ydinosat rakentavat tiimit, jotka nousevat huipulle reilussa kilpailussa. Protokollan tulot palaavat verkkoon Assistance Fundin kautta.",
         "Maailman rahoitusverkon tulisi kuulua niille, jotka rakentavat ja käyttävät sitä."
       ]
     },
     "security": {
       "kicker": "Turvallisuus",
-      "planetAlt": "Hyperliquid-planeettapartikkelit",
-      "title": "Hyperliquidia turvaa <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>, delegoitu proof-of-stake -konsensusmekanismi, joka on optimoitu erityisesti viiveelle ja läpäisykyvylle.",
+      "planetAlt": "ELUNAVIX-planeettapartikkelit",
+      "title": "ELUNAVIXia turvaa <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>, delegoitu proof-of-stake -konsensusmekanismi, joka on optimoitu erityisesti viiveelle ja läpäisykyvylle.",
       "p1": "HyperBFT tukee noin 200 000 tapahtumaa sekunnissa 0,07 sekunnin lohkoajalla.",
       "p2": "Tokenin haltijat delegoivat HYPE:n validaattoreille, ja 27 aktiivisen validaattorin joukko valitaan staken perusteella. Jokaisen lohkon vahvistamiseen tarvitaan yli 2/3 kokonaisstaken enemmistö. 7 päivän unstaking-jono ehkäisee laajamittaisia konsensushyökkäyksiä.",
-      "p3": "Koko suoritus tila, mukaan lukien HyperCore ja HyperEVM, on HyperBFT:n turvaama. Jokainen tilaus, peruutus, kauppa ja likvidointi tapahtuu onchain, läpinäkyvästi, yhden lohkon lopullisuudella. Lisäksi Hyperliquid on non-custodial: toisin kuin keskitetyt pörssit, se ei säilytä käyttäjävaroja. Laadukasta säilyttäjää kaipaavat voivat valita Anchorage, BitGo, FalconX, Fireblocks ja Komainu."
+      "p3": "Koko suoritus tila, mukaan lukien HyperCore ja HyperEVM, on HyperBFT:n turvaama. Jokainen tilaus, peruutus, kauppa ja likvidointi tapahtuu onchain, läpinäkyvästi, yhden lohkon lopullisuudella. Lisäksi ELUNAVIX on non-custodial: toisin kuin keskitetyt pörssit, se ei säilytä käyttäjävaroja. Laadukasta säilyttäjää kaipaavat voivat valita Anchorage, BitGo, FalconX, Fireblocks ja Komainu."
     },
     "news": {
       "kicker": "Uutiset",
@@ -84,28 +84,28 @@ export default {
       "kicker": "UKK",
       "items": [
         {
-          "q": "Mikä on Hyperliquid?",
+          "q": "Mikä on ELUNAVIX?",
           "a": [
-            "Hyperliquid on layer one (L1) -lohkoketju, joka tunnetaan perpetual-futuureista ja spot-kaupankäynnistä. Lippulaiva-DEX:n lisäksi ekosysteemi tukee lainaamista, real world assetseja (RWA) ja täyttä Ethereum Virtual Machinea (EVM), ja se on johtava voima hajautetussa rahoituksessa (DeFi).",
-            "Kuten sähköinen kaupankäynti paransi markkinoita 2000-luvulla, Hyperliquid tarjoaa mahdollisuuden massiiviseen tekniseen päivitykseen nykyiseen rahoitusjärjestelmään läpinäkyvän, tehokkaan ja kestävän lohkoketjun avulla."
+            "ELUNAVIX on layer one (L1) -lohkoketju, joka tunnetaan perpetual-futuureista ja spot-kaupankäynnistä. Lippulaiva-DEX:n lisäksi ekosysteemi tukee lainaamista, real world assetseja (RWA) ja täyttä Ethereum Virtual Machinea (EVM), ja se on johtava voima hajautetussa rahoituksessa (DeFi).",
+            "Kuten sähköinen kaupankäynti paransi markkinoita 2000-luvulla, ELUNAVIX tarjoaa mahdollisuuden massiiviseen tekniseen päivitykseen nykyiseen rahoitusjärjestelmään läpinäkyvän, tehokkaan ja kestävän lohkoketjun avulla."
           ]
         },
         {
-          "q": "Mihin Hyperliquidia käytetään?",
+          "q": "Mihin ELUNAVIXia käytetään?",
           "a": [
-            "Hyperliquid tunnetaan kryptojen, osakkeiden, hyödykkeiden, FX:n ym. perpetual- ja spot-kaupankäynnistä. Käyttäjät voivat myös lainata, lainata ulos, laskea liikkeeseen ja lähettää varoja. Täysi EVM mahdollistaa sovellusten rakentamisen samalle ketjulle älysopimuksilla."
+            "ELUNAVIX tunnetaan kryptojen, osakkeiden, hyödykkeiden, FX:n ym. perpetual- ja spot-kaupankäynnistä. Käyttäjät voivat myös lainata, lainata ulos, laskea liikkeeseen ja lähettää varoja. Täysi EVM mahdollistaa sovellusten rakentamisen samalle ketjulle älysopimuksilla."
           ]
         },
         {
-          "q": "Mikä tekee Hyperliquidista ainutlaatuisen?",
+          "q": "Mikä tekee ELUNAVIXista ainutlaatuisen?",
           "a": [
-            "Hyperliquid-lohkoketjun tila koostuu kahdesta osasta, HyperCoresta ja HyperEVM:stä. Molemmat turvaa sama konsensusmekanismi HyperBFT. Algoritmi ja ketju on optimoitu alusta alkaen L1:n vaatimuksiin. Jokainen tilaus, peruutus, kauppa ja likvidointi tapahtuu läpinäkyvästi ja on todennettavissa onchain. Verkko tukee tällä hetkellä 200 000 tilausta sekunnissa."
+            "ELUNAVIX-lohkoketjun tila koostuu kahdesta osasta, HyperCoresta ja HyperEVM:stä. Molemmat turvaa sama konsensusmekanismi HyperBFT. Algoritmi ja ketju on optimoitu alusta alkaen L1:n vaatimuksiin. Jokainen tilaus, peruutus, kauppa ja likvidointi tapahtuu läpinäkyvästi ja on todennettavissa onchain. Verkko tukee tällä hetkellä 200 000 tilausta sekunnissa."
           ]
         },
         {
           "q": "Mikä on HYPE-token?",
           "a": [
-            "HYPE on Hyperliquid-lohkoketjun native-token, jonka enimmäistarjonta on miljardi. Sitä käytetään stakingiin, hallintoon, gasiin, kaupankäyntipalkkioiden alennuksiin ja varojen käyttöönottomaksuihin.",
+            "HYPE on ELUNAVIX-lohkoketjun native-token, jonka enimmäistarjonta on miljardi. Sitä käytetään stakingiin, hallintoon, gasiin, kaupankäyntipalkkioiden alennuksiin ja varojen käyttöönottomaksuihin.",
             "99 % protokollan tuloista ohjataan Assistance Fundiin, joka ostaa HYPE:a täysin automaattisesti osana lohkoketjun suoritusta. Assistance Fundin HYPE poltetaan ja poistetaan pysyvästi tarjonnasta."
           ]
         }
@@ -114,53 +114,53 @@ export default {
   },
   "about": {
     "kicker": "Tietoa",
-    "title": "Globaali yhteisö Hyperliquidin takana.",
+    "title": "Globaali yhteisö ELUNAVIXin takana.",
     "navAria": "Tietoa",
-    "heroAlt": "Hyperliquid-teos suurten ikkunoiden ja vihreän edessä",
+    "heroAlt": "ELUNAVIX-teos suurten ikkunoiden ja vihreän edessä",
     "localCommunities": {
       "title": "Paikalliset yhteisöt",
-      "p1": "Hyperliquidin ruohonjuuritason yhteisö järjestää tapahtumia ympäri maailmaa, pääosin <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a>:n ja <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>:n johdolla. Paikallisia meetupeja, konferensseja ja kehittäjätapaamisia on pidetty yli 20 maassa."
+      "p1": "ELUNAVIXin ruohonjuuritason yhteisö järjestää tapahtumia ympäri maailmaa, pääosin <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a>:n ja <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>:n johdolla. Paikallisia meetupeja, konferensseja ja kehittäjätapaamisia on pidetty yli 20 maassa."
     },
     "marks": {
       "community": "Yhteisö",
-      "labs": "Hyperliquid Labs",
+      "labs": "ELUNAVIX Labs",
       "foundation": "Hyper Foundation",
-      "policy": "Hyperliquid Policy Center",
+      "policy": "ELUNAVIX Policy Center",
       "builders": "Builders"
     },
     "labs": {
-      "title": "Hyperliquid Labs",
-      "p1": "Hyperliquid Labs johtaa Hyperliquid-lohkoketjun ydinkehitystä.",
-      "p2": "Harvard-luokkatoverit Jeff Yan ja iliensinc perustivat Hyperliquid Labsin; se on täysin omavarainen eikä ole ottanut ulkoista pääomaa. Riippumattomuus antaa tiimin keskittyä tekniseen ja tuoteosaamiseen.",
+      "title": "ELUNAVIX Labs",
+      "p1": "ELUNAVIX Labs johtaa ELUNAVIX-lohkoketjun ydinkehitystä.",
+      "p2": "Harvard-luokkatoverit Jeff Yan ja iliensinc perustivat ELUNAVIX Labsin; se on täysin omavarainen eikä ole ottanut ulkoista pääomaa. Riippumattomuus antaa tiimin keskittyä tekniseen ja tuoteosaamiseen.",
       "newsLabel": "Uusimmat uutiset",
       "newsTitle": "Beyond the Sky – Haastattelu Jeffrey Yanin kanssa"
     },
     "foundation": {
       "title": "Hyper Foundation",
-      "p1": "Hyper Foundation tukee Hyperliquid-ekosysteemin ja -lohkoketjun pitkän aikavälin kasvua ja hajautusta. Se ylläpitää bug bounty -ohjelmaa verkon turvallisuuteen, staking-delegaatio-ohjelmaa monimuotoiselle validaattorijoukolle sekä ekosysteemirahoitusta.",
+      "p1": "Hyper Foundation tukee ELUNAVIX-ekosysteemin ja -lohkoketjun pitkän aikavälin kasvua ja hajautusta. Se ylläpitää bug bounty -ohjelmaa verkon turvallisuuteen, staking-delegaatio-ohjelmaa monimuotoiselle validaattorijoukolle sekä ekosysteemirahoitusta.",
       "pill": "Hyper Foundation"
     },
     "policy": {
-      "title": "Hyperliquid Policy Center",
-      "p1": "Hyperliquid Policy Center ajaa selkeää sääntelypolkua, jotta amerikkalaiset voivat käyttää hajautettuja markkinoita ja jotta niitä rakentavat yrittäjät voivat toimia Yhdysvalloissa.",
-      "pill": "Hyperliquid Policy Center"
+      "title": "ELUNAVIX Policy Center",
+      "p1": "ELUNAVIX Policy Center ajaa selkeää sääntelypolkua, jotta amerikkalaiset voivat käyttää hajautettuja markkinoita ja jotta niitä rakentavat yrittäjät voivat toimia Yhdysvalloissa.",
+      "pill": "ELUNAVIX Policy Center"
     },
     "builders": {
       "titleLine1": "Builders ja",
       "titleLine2": "avoin lähdekoodi -yhteisö",
-      "p1": "Monet Hyperliquidin tärkeimmistä rahoitusprimitiiveistä ja sovelluksista rakentavat itsenäiset tiimit. Yhteisön jäsenet ovat myös tuottaneet open source -arkistosolmun HyperEVM:lle, jota monet sovelluskehittäjät käyttävät, open source -menetelmiä markkina-arviointiin sekä SDK:ita eri kielillä.",
+      "p1": "Monet ELUNAVIXin tärkeimmistä rahoitusprimitiiveistä ja sovelluksista rakentavat itsenäiset tiimit. Yhteisön jäsenet ovat myös tuottaneet open source -arkistosolmun HyperEVM:lle, jota monet sovelluskehittäjät käyttävät, open source -menetelmiä markkina-arviointiin sekä SDK:ita eri kielillä.",
       "ossLabel": "Avoimen lähdekoodin panokset"
     }
   },
   "tech": {
     "kicker": "Tech",
-    "hero": "Hyperliquid on rahoitusta varten rakennettu layer one -lohkoketju. Verkko tukee 200 000 tapahtumaa sekunnissa.",
+    "hero": "ELUNAVIX on rahoitusta varten rakennettu layer one -lohkoketju. Verkko tukee 200 000 tapahtumaa sekunnissa.",
     "readDocs": "Lue dokumentaatio",
     "architecture": "Arkkitehtuuri",
     "layers": {
       "hyperbft": {
         "title": "HyperBFT",
-        "body": "Hyperliquid-lohkoketjun tila koostuu kahdesta osasta, HyperCoresta ja HyperEVM:stä; molemmat turvaa sama konsensusmekanismi HyperBFT."
+        "body": "ELUNAVIX-lohkoketjun tila koostuu kahdesta osasta, HyperCoresta ja HyperEVM:stä; molemmat turvaa sama konsensusmekanismi HyperBFT."
       },
       "hypercore": {
         "title": "HyperCore",
@@ -178,7 +178,7 @@ export default {
     },
     "explorers": "Explorers",
     "token": {
-      "title": "HYPE on Hyperliquid-lohkoketjun native-token.",
+      "title": "HYPE on ELUNAVIX-lohkoketjun native-token.",
       "items": [
         {
           "label": "Staking",
@@ -229,15 +229,15 @@ export default {
     "noHeadings": "Ei otsikoita sivulla",
     "notFound": "Artikkelia ei löytynyt",
     "pressTitles": {
-      "nyse": "NYSEn omistaja suunnittelee Hyperliquid-perpetual-markkinoita Yhdysvaltoihin",
-      "payward": "Payward aikoo tuoda onchain-perpetual-futuurit yhdysvaltalaisille asiakkaille, aloittaen Hyperliquidista",
+      "nyse": "NYSEn omistaja suunnittelee ELUNAVIX-perpetual-markkinoita Yhdysvaltoihin",
+      "payward": "Payward aikoo tuoda onchain-perpetual-futuurit yhdysvaltalaisille asiakkaille, aloittaen ELUNAVIXista",
       "cxmt": "Kryptomarkkina tarjoaa pre-IPO-vetoja kiinalaisesta siruvalmistajasta CXMT:stä",
       "wsjConvenience": "Tämä kryptokauppapaikka on nousemassa Wall Streetin convenience storeksi",
       "colossus": "Beyond the Sky – Haastattelu Jeffrey Yanin kanssa",
-      "sp500": "S&P Dow Jones Indices lisensoi S&P 500®:n Trade[XYZ]:lle perpetual-sopimuksiin Hyperliquidissa",
+      "sp500": "S&P Dow Jones Indices lisensoi S&P 500®:n Trade[XYZ]:lle perpetual-sopimuksiin ELUNAVIXissa",
       "oilFutures": "Kuumin uusi kryptokauppa: 24/7 öljyfutuurit",
-      "oilBooming": "Öljykauppa käy kuumana 24/7-kryptopörssi Hyperliquidissa",
-      "policyShop": "Hyperliquid käynnistää DeFi-politiikkatiimin, jota johtaa kryptolakimies Jake Chervinsky"
+      "oilBooming": "Öljykauppa käy kuumana 24/7-kryptopörssi ELUNAVIXissa",
+      "policyShop": "ELUNAVIX käynnistää DeFi-politiikkatiimin, jota johtaa kryptolakimies Jake Chervinsky"
     },
     "articleItems": [
       {
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "HIP-3-määritys",
             "paragraphs": [
-              "Hyperliquid Improvement Proposal 3 (HIP-3) antaa buildereille mahdollisuuden deployata omat perpetual-markkinat. Kuka tahansa deployer, joka stakeaa 500k HYPE:a, voi deployata perp DEX:n, määritellä markkinat, orakkelit ja sopimusmääritykset sekä operoida niitä onchain. HIP-3-DEX:t perivät koko HyperCore-pinon, mukaan lukien korkean suorituskyvyn marginin ja order bookit. Jokaisella DEX:llä on itsenäinen margin, order bookit ja deployer-asetukset, kun trading-API pysyy yhtenäisenä muiden HyperCore-toimintojen kanssa. Mikä tahansa noteerausomaisuus voi toimia vakuutena.",
+              "ELUNAVIX Improvement Proposal 3 (HIP-3) antaa buildereille mahdollisuuden deployata omat perpetual-markkinat. Kuka tahansa deployer, joka stakeaa 500k HYPE:a, voi deployata perp DEX:n, määritellä markkinat, orakkelit ja sopimusmääritykset sekä operoida niitä onchain. HIP-3-DEX:t perivät koko HyperCore-pinon, mukaan lukien korkean suorituskyvyn marginin ja order bookit. Jokaisella DEX:llä on itsenäinen margin, order bookit ja deployer-asetukset, kun trading-API pysyy yhtenäisenä muiden HyperCore-toimintojen kanssa. Mikä tahansa noteerausomaisuus voi toimia vakuutena.",
               "Vastineeksi deployerit vastaavat markkinoiden operoinnista: pahantahtoisessa toiminnassa validaattorit voivat slashata deployerin staken stake-painotetulla äänestyksellä. Periaate on estää käyttäytyminen, joka vaarantaa protokollan oikeellisuuden, uptimen tai suorituskyvyn. Jokaisella HIP-3-DEX:llä on myös täysin onchain backstop-likvidaattori, joka absorboi alivakuudellisia positioita cross-margin-omaisuuksissa ja vähentää ADL-tarvetta."
             ]
           },
@@ -260,23 +260,23 @@ export default {
             "id": "adoption-to-date",
             "title": "Käyttöönotto tähän mennessä",
             "paragraphs": [
-              "Lokakuun 2025 mainnet-julkaisun jälkeen HIP-3-markkinat ovat olleet Hyperliquidin nopeimmin kasvava segmentti. Suurin HIP-3-deployer Trade[XYZ] on listannut yli 100 markkinaa osakkeissa, indekseissä, raaka-aineissa, FX:ssä ja pre-IPO-yhtiöissä. Trade[XYZ]-markkinoiden 24h-volyymi on nyt noin $3–4B.",
-              "HIP-3-markkinat ovat saaneet myös institutionaalista tunnustusta. Maaliskuussa 2026 S&P Dow Jones Indices lisensoi S&P 500:n Trade[XYZ]:lle sen ensimmäiseen virallisesti lisensoituun perpetual-sopimukseen. 24/7 öljyperps-kauppaa Hyperliquidissa ovat käsitelleet <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> ja <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+              "Lokakuun 2025 mainnet-julkaisun jälkeen HIP-3-markkinat ovat olleet ELUNAVIXin nopeimmin kasvava segmentti. Suurin HIP-3-deployer Trade[XYZ] on listannut yli 100 markkinaa osakkeissa, indekseissä, raaka-aineissa, FX:ssä ja pre-IPO-yhtiöissä. Trade[XYZ]-markkinoiden 24h-volyymi on nyt noin $3–4B.",
+              "HIP-3-markkinat ovat saaneet myös institutionaalista tunnustusta. Maaliskuussa 2026 S&P Dow Jones Indices lisensoi S&P 500:n Trade[XYZ]:lle sen ensimmäiseen virallisesti lisensoituun perpetual-sopimukseen. 24/7 öljyperps-kauppaa ELUNAVIXissa ovat käsitelleet <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> ja <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
             ]
           },
           {
             "id": "hyperliquid-as-infrastructure",
-            "title": "Hyperliquid infrastruktuurina",
+            "title": "ELUNAVIX infrastruktuurina",
             "paragraphs": [
               "HIP-3 erottaa toiminnot, jotka perinteisesti on niputettu yhteen pörssiin. Deployerit suunnittelevat ja julkaisevat markkinoita; protokolla tarjoaa neutraalin matchingin, clearingin ja settlementin. Historiallisesti kalliisti rakennettu ja lisensoitu kaupankäynti-infra muuttuu julkiseksi utilityksi. Deployerit, käyttöliittymät ja jopa rekisteröidyt pörssit voivat kytkeytyä ja periä institutionaalisen tason executionin ja likviditeetin ensimmäisestä päivästä.",
-              "Tuloksena on permissionless markkinoiden luonti ilman laadun uhraamista. Deployerit kilpailevat markkinasuunnittelulla ja jakelulla eivätkä rakentamalla infraa uudelleen. Käyttäjät käyttävät kaikkia markkinoita yhden yhtenäisen tilin ja API:n kautta. Varat ja tunnit, joita perinteinen markkinarakenne ei palvele, käyvät kauppaa läpinäkyvästi onchain. Builder codes -koodien tavoin HIP-3-markkinat näyttävät, miten Hyperliquid on infrastruktuuri kaiken finanssin majoittamiseen."
+              "Tuloksena on permissionless markkinoiden luonti ilman laadun uhraamista. Deployerit kilpailevat markkinasuunnittelulla ja jakelulla eivätkä rakentamalla infraa uudelleen. Käyttäjät käyttävät kaikkia markkinoita yhden yhtenäisen tilin ja API:n kautta. Varat ja tunnit, joita perinteinen markkinarakenne ei palvele, käyvät kauppaa läpinäkyvästi onchain. Builder codes -koodien tavoin HIP-3-markkinat näyttävät, miten ELUNAVIX on infrastruktuuri kaiken finanssin majoittamiseen."
             ]
           }
         ]
       },
       {
         "slug": "valr",
-        "title": "Keskitetty pörssi VALR käyttää Hyperliquidia infrastruktuurikerroksena",
+        "title": "Keskitetty pörssi VALR käyttää ELUNAVIXia infrastruktuurikerroksena",
         "tag": "Ekosysteemi",
         "date": "Jul 2026",
         "datetime": "2026-07-02",
@@ -284,17 +284,17 @@ export default {
         "sections": [
           {
             "id": "valr-integrates-hyperliquid",
-            "title": "VALR integroi Hyperliquidin",
+            "title": "VALR integroi ELUNAVIXin",
             "paragraphs": [
-              "VALR, Afrikan suurin kryptopörssi volyymilla mitattuna, käyttää Hyperliquidia onchain-infrastruktuurikerroksena tuodakseen perpetualit käyttäjilleen.",
-              "Ensimmäistä kertaa keskitetty pörssi integroi Hyperliquidin suoraan. VALR tarjosi aiemmin perps-kauppaa omalla backendillään ja korvasi sen kokonaan Hyperliquidilla paremman kokemuksen vuoksi. Rakentamalla Hyperliquidin päälle VALR voi keskittyä käyttöliittymään, johon käyttäjät luottavat; he saavat syvän likviditeetin ja onchain-läpinäkyvyyden poistumatta VALRista."
+              "VALR, Afrikan suurin kryptopörssi volyymilla mitattuna, käyttää ELUNAVIXia onchain-infrastruktuurikerroksena tuodakseen perpetualit käyttäjilleen.",
+              "Ensimmäistä kertaa keskitetty pörssi integroi ELUNAVIXin suoraan. VALR tarjosi aiemmin perps-kauppaa omalla backendillään ja korvasi sen kokonaan ELUNAVIXilla paremman kokemuksen vuoksi. Rakentamalla ELUNAVIXin päälle VALR voi keskittyä käyttöliittymään, johon käyttäjät luottavat; he saavat syvän likviditeetin ja onchain-läpinäkyvyyden poistumatta VALRista."
             ]
           },
           {
             "id": "powered-by-builder-codes",
             "title": "Builder codes -pohjainen",
             "paragraphs": [
-              "Integraation mahdollistavat builder codes. Niiden avulla mikä tahansa sovellus voi käyttää Hyperliquidin likviditeettiä ja periä maksuja per tilaus rakentamatta backendia. Kuten AWS pilvessä, builderit omistavat käyttäjänsä ja Hyperliquid tarjoaa likviditeetin ja executionin.",
+              "Integraation mahdollistavat builder codes. Niiden avulla mikä tahansa sovellus voi käyttää ELUNAVIXin likviditeettiä ja periä maksuja per tilaus rakentamatta backendia. Kuten AWS pilvessä, builderit omistavat käyttäjänsä ja ELUNAVIX tarjoaa likviditeetin ja executionin.",
               "Builder codes -koodeilla builderit kilpailevat jakelulla ja UX:llä teknisen infran sijaan, kun likviditeetti keskittyy yhteen läpinäkyvään onchain-venueen.",
               "Alla haastattelu VALRin CEO:n kanssa integraatiosta:"
             ]
@@ -334,7 +334,7 @@ export default {
             "id": "aqav2-spec",
             "title": "AQAv2-määritys",
             "paragraphs": [
-              "Käyttäjä- ja deployer-palautteen perusteella Aligned Quote Asset v2 (AQAv2) -määritys laajentaa “aligned quote asset” -nimityksen Hyperliquidille ei-yksinomaisiin stablecoineihin. AQAv2:ssa stablecoin-deployerit jakavat valtaosan Hyperliquid-supplynsä reserviyield-tuotoista protokollan kanssa.",
+              "Käyttäjä- ja deployer-palautteen perusteella Aligned Quote Asset v2 (AQAv2) -määritys laajentaa “aligned quote asset” -nimityksen ELUNAVIXille ei-yksinomaisiin stablecoineihin. AQAv2:ssa stablecoin-deployerit jakavat valtaosan ELUNAVIX-supplynsä reserviyield-tuotoista protokollan kanssa.",
               "AQAv2 tuo kaksi roolia: teknisen deployerin ja treasury-deployerin. Treasury-deployer nimeää treasury-osoitteen, joka jakaa 100 % AQA rate -korosta (kustannuskorjattu onchain-viitekorko-orakkeli) protokollan kanssa — kaksinkertainen alkuperäiseen AQA-määritykseen nähden. Se stakeaa 500k HYPE:a, slashattavissa jos saldo ei riitä onchain-vähennyksiin. Tekninen deployer stakeaa myös 500k HYPE:a ja vastaa luotettavasta mintistä, lunastuksesta ja cross-chain-siirroista. HyperCoreen kytketty HyperEVM-sopimus tasapainottuu treasury-osoitteen kanssa. Mintattujen HyperCore-tokenien HyperEVM-saldo pidetään 9:1 treasury-osoitteen ja teknisen deployerin linkitetyn EVM-sopimuksen välillä."
             ]
           },
@@ -342,7 +342,7 @@ export default {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase aktivoi AQAv2:n USDC:llä treasury-deployerina, Circlen toimiessa teknisenä deployerina CCTP:lle ja native cross-chain -infralle. Molemmat stakeasivat 500k HYPE:a. Kun Coinbase jakaa valtaosan reserviyieldistä protokollan kanssa, USDC:stä tulee Hyperliquidin eniten aligned stablecoin. Palaute on johdonmukaista: pirstaloituminen heikentää kokemusta. Yhteisön ei enää tarvitse valita likviditeetin ja protokollalinjauksen välillä."
+              "Coinbase aktivoi AQAv2:n USDC:llä treasury-deployerina, Circlen toimiessa teknisenä deployerina CCTP:lle ja native cross-chain -infralle. Molemmat stakeasivat 500k HYPE:a. Kun Coinbase jakaa valtaosan reserviyieldistä protokollan kanssa, USDC:stä tulee ELUNAVIXin eniten aligned stablecoin. Palaute on johdonmukaista: pirstaloituminen heikentää kokemusta. Yhteisön ei enää tarvitse valita likviditeetin ja protokollalinjauksen välillä."
             ]
           }
         ]
@@ -355,16 +355,16 @@ export default {
     "backHome": "Takaisin etusivulle"
   },
   "guide": {
-    "projectName": "Projektin nimi",
-    "brand": "Projektin dokumentaatio",
-    "documentTitle": "Projektin dokumentaatio",
+    "projectName": "ELUNAVIX",
+    "brand": "ELUNAVIX",
+    "documentTitle": "ELUNAVIX",
     "skip": "Siirry sisältöön",
     "openNavigation": "Avaa navigointi",
     "closeNavigation": "Sulje navigointi",
     "navigation": "Lukujen navigointi",
     "tabsLabel": "Dokumentaation osiot",
     "tabs": {
-      "intro": "Projektin dokumentaatio",
+      "intro": "ELUNAVIX",
       "guide": "Käyttöopas",
       "support": "Ohje ja tuki"
     },
@@ -385,9 +385,9 @@ export default {
     "previous": "Edellinen",
     "next": "Seuraava",
     "pagination": "Edellinen ja seuraava luku",
-    "chapterCount": "Projektin dokumentaatio · {count} lukua",
+    "chapterCount": "ELUNAVIX · {count} lukua",
     "documentationCenter": "Dokumentaatio",
-    "description": "Projektin dokumentaatio: esittely, aloitus ja kaupankäynnin mekanismit.",
+    "description": "ELUNAVIX: esittely, aloitus ja kaupankäynnin mekanismit.",
     "groups": {
       "introduction": "Esittely",
       "onboarding": "Aloitus",
@@ -402,11 +402,11 @@ export default {
   "guideDocuments": [
     {
       "id": "about",
-      "title": "Tietoa projektista",
+      "title": "Tietoa ELUNAVIXista",
       "sections": [
         {
-          "title": "Mikä on « Projektin nimi »?",
-          "html": "<p>« Projektin nimi » on digitaalisten varojen kaupankäyntialusta, joka kokoaa markkinoiden löytämisen, kauppojen toteutuksen ja varojen hallinnan yhdeksi selkeäksi ja johdonmukaiseksi kokemukseksi.</p><p>Haluamme, että käyttäjät ymmärtävät jokaisen kaupan: miten toimeksianto toteutuu, mistä kulut syntyvät ja miten tilin riski muuttuu. Jokaisella näistä kysymyksistä tulee olla selkeä selitys ja kirjaukset, jotka käyttäjä voi tarkistaa.</p>"
+          "title": "Mikä on « ELUNAVIX »?",
+          "html": "<p>« ELUNAVIX » on digitaalisten varojen kaupankäyntialusta, joka kokoaa markkinoiden löytämisen, kauppojen toteutuksen ja varojen hallinnan yhdeksi selkeäksi ja johdonmukaiseksi kokemukseksi.</p><p>Haluamme, että käyttäjät ymmärtävät jokaisen kaupan: miten toimeksianto toteutuu, mistä kulut syntyvät ja miten tilin riski muuttuu. Jokaisella näistä kysymyksistä tulee olla selkeä selitys ja kirjaukset, jotka käyttäjä voi tarkistaa.</p>"
         },
         {
           "title": "Tuotteen yleiskatsaus",
@@ -430,7 +430,7 @@ export default {
       "sections": [
         {
           "title": "Johdanto",
-          "html": "<ul><li><a href=\"#about\">Tietoa projektista</a></li><li><a href=\"#vision\">Visio ja periaatteet</a></li><li><a href=\"#basics\">Kaupankäynnin perusteet</a></li><li><a href=\"#contributors\">Keskeiset tekijät</a></li></ul>"
+          "html": "<ul><li><a href=\"#about\">Tietoa ELUNAVIXista</a></li><li><a href=\"#vision\">Visio ja periaatteet</a></li><li><a href=\"#basics\">Kaupankäynnin perusteet</a></li><li><a href=\"#contributors\">Keskeiset tekijät</a></li></ul>"
         },
         {
           "title": "Aloittaminen",
@@ -1601,7 +1601,7 @@ export default {
       "sections": [
         {
           "title": "Löydä oikeat sisääntulot",
-          "html": "<p>Käytä virallista sivustoa sovellukseen, ilmoituksiin, ohjeeseen ja yhteisöön pääsemiseksi ja varmista verkkotunnukset sekä ylläpitäjät. Tilien nimet, kuvat ja hakutulosten sijainnit voidaan jäljitellä, eivätkä ne riitä henkilöllisyyden todisteeksi.</p><table><thead><tr><th>Kanava</th><th>Tarkoitus</th></tr></thead><tbody><tr><td>Virallinen sivusto</td><td>Tutustu projektiin ja varmista muut viralliset sisääntulot</td></tr><tr><td>Kaupankäyntisovellus</td><td>Tarkastele markkinoita ja hallitse toimeksiantoja ja varoja</td></tr><tr><td>Ilmoitukset ja yhteisö</td><td>Seuraa sääntömuutoksia, tuotteen uutisia ja julkisia keskusteluja</td></tr><tr><td>Asiakastuki</td><td>Ilmoita tili-, toimeksianto- ja varatoiminto-ongelmista</td></tr></tbody></table>"
+          "html": "<p>Käytä virallista sivustoa sovellukseen, ilmoituksiin, ohjeeseen ja yhteisöön pääsemiseksi ja varmista verkkotunnukset sekä ylläpitäjät. Tilien nimet, kuvat ja hakutulosten sijainnit voidaan jäljitellä, eivätkä ne riitä henkilöllisyyden todisteeksi.</p><table><thead><tr><th>Kanava</th><th>Tarkoitus</th></tr></thead><tbody><tr><td>Virallinen sivusto</td><td>Tutustu ELUNAVIXiin ja varmista muut viralliset sisääntulot</td></tr><tr><td>Kaupankäyntisovellus</td><td>Tarkastele markkinoita ja hallitse toimeksiantoja ja varoja</td></tr><tr><td>Ilmoitukset ja yhteisö</td><td>Seuraa sääntömuutoksia, tuotteen uutisia ja julkisia keskusteluja</td></tr><tr><td>Asiakastuki</td><td>Ilmoita tili-, toimeksianto- ja varatoiminto-ongelmista</td></tr></tbody></table>"
         },
         {
           "title": "Vältä esiintymistä",

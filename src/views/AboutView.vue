@@ -28,15 +28,15 @@
       <div class="bento">
         <div class="row">
           <img :src="srcFor('RyhqBVpA8jtSXGXXXJjKmDQrctU.webp')"
-            alt="Attendees working together on laptops at a Hyperliquid event" />
+            alt="Attendees working together on laptops at a ELUNAVIX event" />
           <img :src="srcFor('V53jvn9o9MbCk3IiSHAgbFJ5S8E.jpeg')"
-            alt="Trading panel on stage at a Hyperliquid Day event" />
+            alt="Trading panel on stage at a ELUNAVIX Day event" />
         </div>
         <div class="row flip">
           <img :src="srcFor('3NpBhkwS1CswpIX7hdFh2xQa4ws.webp')"
-            alt="Attendees viewing Hyperliquid artwork at an exhibition booth" />
+            alt="Attendees viewing ELUNAVIX artwork at an exhibition booth" />
           <img :src="srcFor('O3SY3EAARKp0P6psdNlPI0JiEDk.webp')"
-            alt="Crowd of attendees networking at a Hyperliquid event" />
+            alt="Crowd of attendees networking at a ELUNAVIX event" />
         </div>
       </div>
 

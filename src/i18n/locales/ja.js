@@ -1,12 +1,12 @@
 export default {
   "meta": {
-    "homeTitle": "Hyperliquid – すべての金融を収めるインフラ",
-    "aboutTitle": "About | Hyperliquid",
-    "techTitle": "Tech | Hyperliquid",
-    "appsTitle": "Apps | Hyperliquid",
-    "newsTitle": "News | Hyperliquid",
-    "docsTitle": "Docs | Hyperliquid",
-    "notFoundTitle": "ページが見つかりません | Hyperliquid"
+    "homeTitle": "ELUNAVIX – すべての金融を収めるインフラ",
+    "aboutTitle": "About | ELUNAVIX",
+    "techTitle": "Tech | ELUNAVIX",
+    "appsTitle": "Apps | ELUNAVIX",
+    "newsTitle": "News | ELUNAVIX",
+    "docsTitle": "Docs | ELUNAVIX",
+    "notFoundTitle": "ページが見つかりません | ELUNAVIX"
   },
   "common": {
     "customerService": "カスタマーサービス",
@@ -54,27 +54,27 @@ export default {
     },
     "builder": {
       "eyebrow": "Builder codes",
-      "title": "Hyperliquid を統合する",
-      "body": "Builder codes により、ビルダーはバックエンドを自前で開発せずに Hyperliquid の流動性に接続し、注文ごとに手数料を受け取ることができます。クラウドインフラにおける AWS と同様に、ビルダーがユーザーを所有し、Hyperliquid が流動性と執行を提供します。",
+      "title": "ELUNAVIX を統合する",
+      "body": "Builder codes により、ビルダーはバックエンドを自前で開発せずに ELUNAVIX の流動性に接続し、注文ごとに手数料を受け取ることができます。クラウドインフラにおける AWS と同様に、ビルダーがユーザーを所有し、ELUNAVIX が流動性と執行を提供します。",
       "cta": "開発を始める",
       "particlesAlt": "Builder codes パーティクル"
     },
     "principles": {
-      "logoAlt": "Hyperliquid パーティクルロゴ",
+      "logoAlt": "ELUNAVIX パーティクルロゴ",
       "items": [
-        "Hyperliquid のビジョンは、オープンで透明、かつ信頼できる中立性を備えたひとつのシステムに、すべての金融を収めることです。",
-        "従来の金融システムは、カストディを握り、アクセスを制限し、ユーザーが生み出す価値を抜き取る仲介者を中心に設計されてきました。インターネットが世界のコミュニケーションを変えたように、Hyperliquid はグローバル金融を民主化し、支えるインフラになります。",
-        "Hyperliquid はプライベート投資家、有償マーケットメーカー、インサイダーなしで構築されました。ネットワークの中核は公正な競争で上位に立ったチームによって築かれます。プロトコル収益は Assistance Fund を通じてネットワークに還元されます。",
+        "ELUNAVIX のビジョンは、オープンで透明、かつ信頼できる中立性を備えたひとつのシステムに、すべての金融を収めることです。",
+        "従来の金融システムは、カストディを握り、アクセスを制限し、ユーザーが生み出す価値を抜き取る仲介者を中心に設計されてきました。インターネットが世界のコミュニケーションを変えたように、ELUNAVIX はグローバル金融を民主化し、支えるインフラになります。",
+        "ELUNAVIX はプライベート投資家、有償マーケットメーカー、インサイダーなしで構築されました。ネットワークの中核は公正な競争で上位に立ったチームによって築かれます。プロトコル収益は Assistance Fund を通じてネットワークに還元されます。",
         "世界の金融ネットワークは、それを築き、使う人々が所有すべきです。"
       ]
     },
     "security": {
       "kicker": "セキュリティ",
-      "planetAlt": "Hyperliquid プラネットパーティクル",
-      "title": "Hyperliquid は、レイテンシとスループットに特化して最適化された委任型プルーフ・オブ・ステーク合意形成 <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a> によって保護されています。",
+      "planetAlt": "ELUNAVIX プラネットパーティクル",
+      "title": "ELUNAVIX は、レイテンシとスループットに特化して最適化された委任型プルーフ・オブ・ステーク合意形成 <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a> によって保護されています。",
       "p1": "HyperBFT は約 200,000 TPS、ブロック時間 0.07 秒をサポートします。",
       "p2": "トークン保有者は HYPE をバリデーターに委任し、ステークに基づいて 27 のアクティブバリデーターが選ばれます。各ブロックの確定には総ステークの 2/3 超のクォーラムが必要です。7 日間のアンステーキングキューが大規模な合意攻撃を抑止します。",
-      "p3": "HyperCore と HyperEVM を含む完全な実行状態は HyperBFT によって保護されます。注文、キャンセル、約定、清算はすべてオンチェーンで、1 ブロック確定により透明に行われます。さらに Hyperliquid はノンカストディアルです。中央集権取引所と異なり、ユーザー資金を預かりません。適格カストディアンを利用したい場合は、Anchorage、BitGo、FalconX、Fireblocks、Komainu などから選択できます。"
+      "p3": "HyperCore と HyperEVM を含む完全な実行状態は HyperBFT によって保護されます。注文、キャンセル、約定、清算はすべてオンチェーンで、1 ブロック確定により透明に行われます。さらに ELUNAVIX はノンカストディアルです。中央集権取引所と異なり、ユーザー資金を預かりません。適格カストディアンを利用したい場合は、Anchorage、BitGo、FalconX、Fireblocks、Komainu などから選択できます。"
     },
     "news": {
       "kicker": "ニュース",
@@ -84,28 +84,28 @@ export default {
       "kicker": "FAQ",
       "items": [
         {
-          "q": "Hyperliquid とは？",
+          "q": "ELUNAVIX とは？",
           "a": [
-            "Hyperliquid は、パーペチュアル先物とスポット取引で知られるレイヤー1（L1）ブロックチェーンです。主力の DEX 取引プラットフォームに加え、貸借、リアルワールドアセット（RWA）、本格的な Ethereum Virtual Machine（EVM）を支え、分散型金融（DeFi）の中核を担います。",
-            "2000 年代に電子取引が市場を大きく変えたように、Hyperliquid は透明・効率的・堅牢なブロックチェーンを通じて、既存の金融システムを技術的に大幅にアップグレードする機会を提供します。"
+            "ELUNAVIX は、パーペチュアル先物とスポット取引で知られるレイヤー1（L1）ブロックチェーンです。主力の DEX 取引プラットフォームに加え、貸借、リアルワールドアセット（RWA）、本格的な Ethereum Virtual Machine（EVM）を支え、分散型金融（DeFi）の中核を担います。",
+            "2000 年代に電子取引が市場を大きく変えたように、ELUNAVIX は透明・効率的・堅牢なブロックチェーンを通じて、既存の金融システムを技術的に大幅にアップグレードする機会を提供します。"
           ]
         },
         {
-          "q": "Hyperliquid は何に使われますか？",
+          "q": "ELUNAVIX は何に使われますか？",
           "a": [
-            "Hyperliquid は暗号資産、株式、コモディティ、FX などのパーペチュアル先物とスポット取引で知られています。貸借、発行、送金も可能です。本格的な EVM により、開発者はスマートコントラクトで同じチェーン上にアプリを構築できます。"
+            "ELUNAVIX は暗号資産、株式、コモディティ、FX などのパーペチュアル先物とスポット取引で知られています。貸借、発行、送金も可能です。本格的な EVM により、開発者はスマートコントラクトで同じチェーン上にアプリを構築できます。"
           ]
         },
         {
-          "q": "Hyperliquid の独自性は？",
+          "q": "ELUNAVIX の独自性は？",
           "a": [
-            "Hyperliquid ブロックチェーンの状態は HyperCore と HyperEVM の2要素で構成され、いずれも合意形成 HyperBFT によって保護されます。アルゴリズムとチェーンは L1 の要求に合わせてゼロから最適化されています。注文、キャンセル、約定、清算はすべて透明に行われ、検証可能です。現在ネットワークは毎秒 200,000 注文をサポートします。"
+            "ELUNAVIX ブロックチェーンの状態は HyperCore と HyperEVM の2要素で構成され、いずれも合意形成 HyperBFT によって保護されます。アルゴリズムとチェーンは L1 の要求に合わせてゼロから最適化されています。注文、キャンセル、約定、清算はすべて透明に行われ、検証可能です。現在ネットワークは毎秒 200,000 注文をサポートします。"
           ]
         },
         {
           "q": "HYPE トークンとは？",
           "a": [
-            "HYPE は Hyperliquid ブロックチェーンのネイティブトークンで、最大供給量は 10 億です。ステーキング、ガバナンス、ガス料金、取引手数料割引、資産デプロイ料金に使われます。",
+            "HYPE は ELUNAVIX ブロックチェーンのネイティブトークンで、最大供給量は 10 億です。ステーキング、ガバナンス、ガス料金、取引手数料割引、資産デプロイ料金に使われます。",
             "プロトコル収益の 99% は Assistance Fund に向けられ、チェーン実行の一部として完全自動で HYPE を購入します。Assistance Fund 内の HYPE はバーンされ、供給から永久に除外されます。"
           ]
         }
@@ -114,53 +114,53 @@ export default {
   },
   "about": {
     "kicker": "About",
-    "title": "Hyperliquid を支えるグローバルコミュニティ。",
+    "title": "ELUNAVIX を支えるグローバルコミュニティ。",
     "navAria": "About",
-    "heroAlt": "大きな窓と緑の前に展示された Hyperliquid アートワーク",
+    "heroAlt": "大きな窓と緑の前に展示された ELUNAVIX アートワーク",
     "localCommunities": {
       "title": "ローカルコミュニティ",
-      "p1": "Hyperliquid の草の根コミュニティは、主に <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> と <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a> が主導し、世界各地でイベントを開催しています。ローカルミートアップ、カンファレンス、開発者集会は 20 か国以上で行われています。"
+      "p1": "ELUNAVIX の草の根コミュニティは、主に <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> と <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a> が主導し、世界各地でイベントを開催しています。ローカルミートアップ、カンファレンス、開発者集会は 20 か国以上で行われています。"
     },
     "marks": {
       "community": "コミュニティ",
-      "labs": "Hyperliquid Labs",
+      "labs": "ELUNAVIX Labs",
       "foundation": "Hyper Foundation",
-      "policy": "Hyperliquid Policy Center",
+      "policy": "ELUNAVIX Policy Center",
       "builders": "ビルダー"
     },
     "labs": {
-      "title": "Hyperliquid Labs",
-      "p1": "Hyperliquid Labs は Hyperliquid ブロックチェーンのコア開発を主導します。",
+      "title": "ELUNAVIX Labs",
+      "p1": "ELUNAVIX Labs は ELUNAVIX ブロックチェーンのコア開発を主導します。",
       "p2": "ハーバードの同級生 Jeff Yan と iliensinc によって設立され、完全自己資金で外部資本を受けていません。この独立性により、技術とプロダクトの卓越性に集中できます。",
       "newsLabel": "最新ニュース",
       "newsTitle": "Beyond the Sky – Jeffrey Yan インタビュー"
     },
     "foundation": {
       "title": "Hyper Foundation",
-      "p1": "Hyper Foundation は Hyperliquid エコシステムとブロックチェーンの長期成長と分散化を支援します。ネットワークセキュリティ強化のバグバウンティ、多様なバリデーター集合を支えるステーキング委任、エコシステム助成プログラムを運営しています。",
+      "p1": "Hyper Foundation は ELUNAVIX エコシステムとブロックチェーンの長期成長と分散化を支援します。ネットワークセキュリティ強化のバグバウンティ、多様なバリデーター集合を支えるステーキング委任、エコシステム助成プログラムを運営しています。",
       "pill": "Hyper Foundation"
     },
     "policy": {
-      "title": "Hyperliquid Policy Center",
-      "p1": "Hyperliquid Policy Center は、アメリカ人が分散型市場にアクセスできる明確な規制パスと、そうした市場を米国で構築する起業家への支援を提唱します。",
-      "pill": "Hyperliquid Policy Center"
+      "title": "ELUNAVIX Policy Center",
+      "p1": "ELUNAVIX Policy Center は、アメリカ人が分散型市場にアクセスできる明確な規制パスと、そうした市場を米国で構築する起業家への支援を提唱します。",
+      "pill": "ELUNAVIX Policy Center"
     },
     "builders": {
       "titleLine1": "ビルダーと",
       "titleLine2": "オープンソースコミュニティ",
-      "p1": "Hyperliquid 上の重要な金融プリミティブとアプリケーションの多くは、独立チームによって構築されています。コミュニティは、多くのアプリ開発者に使われる HyperEVM 向けオープンソースアーカイブノード実装、市場評価のオープンソース手法、各種言語の SDK にも貢献しています。",
+      "p1": "ELUNAVIX 上の重要な金融プリミティブとアプリケーションの多くは、独立チームによって構築されています。コミュニティは、多くのアプリ開発者に使われる HyperEVM 向けオープンソースアーカイブノード実装、市場評価のオープンソース手法、各種言語の SDK にも貢献しています。",
       "ossLabel": "オープンソース貢献"
     }
   },
   "tech": {
     "kicker": "Tech",
-    "hero": "Hyperliquid は金融向けに設計されたレイヤー1ブロックチェーンです。ネットワークは毎秒 200,000 トランザクションをサポートします。",
+    "hero": "ELUNAVIX は金融向けに設計されたレイヤー1ブロックチェーンです。ネットワークは毎秒 200,000 トランザクションをサポートします。",
     "readDocs": "ドキュメントを読む",
     "architecture": "アーキテクチャ",
     "layers": {
       "hyperbft": {
         "title": "HyperBFT",
-        "body": "Hyperliquid ブロックチェーンの状態は HyperCore と HyperEVM の2要素で構成され、いずれも合意形成 HyperBFT によって保護されます。"
+        "body": "ELUNAVIX ブロックチェーンの状態は HyperCore と HyperEVM の2要素で構成され、いずれも合意形成 HyperBFT によって保護されます。"
       },
       "hypercore": {
         "title": "HyperCore",
@@ -178,7 +178,7 @@ export default {
     },
     "explorers": "エクスプローラー",
     "token": {
-      "title": "HYPE は Hyperliquid ブロックチェーンのネイティブトークンです。",
+      "title": "HYPE は ELUNAVIX ブロックチェーンのネイティブトークンです。",
       "items": [
         {
           "label": "ステーキング",
@@ -229,15 +229,15 @@ export default {
     "noHeadings": "このページに見出しはありません",
     "notFound": "記事が見つかりません",
     "pressTitles": {
-      "nyse": "NYSE親会社、米国でHyperliquid永久先物市場の開設を計画",
-      "payward": "Payward、米国顧客向けにオンチェーン永久先物を導入へ——まずHyperliquidから",
+      "nyse": "NYSE親会社、米国でELUNAVIX永久先物市場の開設を計画",
+      "payward": "Payward、米国顧客向けにオンチェーン永久先物を導入へ——まずELUNAVIXから",
       "cxmt": "暗号市場で中国半導体メーカーCXMTの上場前ベットが登場",
       "wsjConvenience": "この暗号取引プラットフォームはウォール街のコンビニになりつつある",
       "colossus": "Beyond the Sky —— Jeffrey Yanインタビュー",
-      "sp500": "S&Pダウ・ジョーンズ指数、Trade[XYZ]にS&P 500®永久契約のライセンスを付与（Hyperliquid）",
+      "sp500": "S&Pダウ・ジョーンズ指数、Trade[XYZ]にS&P 500®永久契約のライセンスを付与（ELUNAVIX）",
       "oilFutures": "いま最も熱い暗号トレードは24時間原油先物",
-      "oilBooming": "24時間稼働の暗号取引所Hyperliquidで原油取引が急増",
-      "policyShop": "Hyperliquid、著名暗号弁護士Jake Chervinsky率いるDeFi政策チームを発足"
+      "oilBooming": "24時間稼働の暗号取引所ELUNAVIXで原油取引が急増",
+      "policyShop": "ELUNAVIX、著名暗号弁護士Jake Chervinsky率いるDeFi政策チームを発足"
     },
     "articleItems": [
       {
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "HIP-3仕様",
             "paragraphs": [
-              "Hyperliquid Improvement Proposal 3（HIP-3）により、ビルダーは独自の無期限市場をデプロイできます。50万 HYPE をステークしたデプロイヤーは perp DEX を展開し、市場・オラクル・契約仕様を定義してオンチェーンで運営できます。HIP-3 DEX は高性能な証拠金とオーダーブックを含む HyperCore スタック全体を継承します。各 DEX は独立した証拠金・オーダーブック・デプロイヤー設定を持ちつつ、取引 API は他の HyperCore 操作と統一されています。任意の建値資産を担保にできます。",
+              "ELUNAVIX Improvement Proposal 3（HIP-3）により、ビルダーは独自の無期限市場をデプロイできます。50万 HYPE をステークしたデプロイヤーは perp DEX を展開し、市場・オラクル・契約仕様を定義してオンチェーンで運営できます。HIP-3 DEX は高性能な証拠金とオーダーブックを含む HyperCore スタック全体を継承します。各 DEX は独立した証拠金・オーダーブック・デプロイヤー設定を持ちつつ、取引 API は他の HyperCore 操作と統一されています。任意の建値資産を担保にできます。",
               "その代わり、デプロイヤーは市場運営の責任を負います。悪意ある運営があった場合、バリデータはステーク加重投票でデプロイヤーのステークをスラッシュできます。スラッシュの原則は、プロトコルの正しさ・稼働・性能を脅かす行為を防ぐことです。各 HIP-3 DEX には完全オンチェーンのバックストップ清算もあり、クロス証拠金資産の担保不足ポジションを吸収し、ADL の必要性を下げます。"
             ]
           },
@@ -260,23 +260,23 @@ export default {
             "id": "adoption-to-date",
             "title": "これまでの採用",
             "paragraphs": [
-              "2025年10月のメインネット開始以降、HIP-3市場は Hyperliquid で最も成長の速い分野です。最大の HIP-3 デプロイヤーである Trade[XYZ] は、株式・指数・商品・FX・プレIPO企業にわたる100超の市場を上場しています。Trade[XYZ] 市場の24時間出来高は現在およそ30〜40億ドルです。",
-              "HIP-3市場は機関からの認識も得ています。2026年3月、S&Pダウ・ジョーンズ指数は Trade[XYZ] に S&P 500 をライセンスし、初の公式ライセンス永久契約としました。Hyperliquid 上の24時間原油パープ取引は <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> と <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> でも取り上げられました。"
+              "2025年10月のメインネット開始以降、HIP-3市場は ELUNAVIX で最も成長の速い分野です。最大の HIP-3 デプロイヤーである Trade[XYZ] は、株式・指数・商品・FX・プレIPO企業にわたる100超の市場を上場しています。Trade[XYZ] 市場の24時間出来高は現在およそ30〜40億ドルです。",
+              "HIP-3市場は機関からの認識も得ています。2026年3月、S&Pダウ・ジョーンズ指数は Trade[XYZ] に S&P 500 をライセンスし、初の公式ライセンス永久契約としました。ELUNAVIX 上の24時間原油パープ取引は <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> と <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> でも取り上げられました。"
             ]
           },
           {
             "id": "hyperliquid-as-infrastructure",
-            "title": "インフラとしての Hyperliquid",
+            "title": "インフラとしての ELUNAVIX",
             "paragraphs": [
               "HIP-3 は、従来ひとつの取引所に束ねられてきた機能を分離します。デプロイヤーが市場を設計・立ち上げ、プロトコルが中立なマッチング・清算・決済を提供します。高価に構築・ライセンスされてきた取引インフラが公共ユーティリティになります。デプロイヤー、インターフェース、登録取引所さえもプロトコルに接続し、初日から機関級の執行と流動性を継承できます。",
-              "結果として、品質を犠牲にしないパーミッションレスな市場創出が可能になります。デプロイヤーはインフラ再構築ではなく市場設計と流通で競い、ユーザーは一つの統一口座と API ですべての市場にアクセスします。従来の市場構造が取り残してきた資産と時間帯が、オンチェーンで透明に取引されます。ビルダーコードと同様、HIP-3市場は Hyperliquid があらゆる金融を収容するインフラであることを示しています。"
+              "結果として、品質を犠牲にしないパーミッションレスな市場創出が可能になります。デプロイヤーはインフラ再構築ではなく市場設計と流通で競い、ユーザーは一つの統一口座と API ですべての市場にアクセスします。従来の市場構造が取り残してきた資産と時間帯が、オンチェーンで透明に取引されます。ビルダーコードと同様、HIP-3市場は ELUNAVIX があらゆる金融を収容するインフラであることを示しています。"
             ]
           }
         ]
       },
       {
         "slug": "valr",
-        "title": "中央集権取引所 VALR が Hyperliquid をインフラ層として利用",
+        "title": "中央集権取引所 VALR が ELUNAVIX をインフラ層として利用",
         "tag": "エコシステム",
         "date": "Jul 2026",
         "datetime": "2026-07-02",
@@ -284,17 +284,17 @@ export default {
         "sections": [
           {
             "id": "valr-integrates-hyperliquid",
-            "title": "VALR が Hyperliquid を統合",
+            "title": "VALR が ELUNAVIX を統合",
             "paragraphs": [
-              "取引高でアフリカ最大の暗号資産取引所 VALR は、ユーザーにパーペチュアルを提供するため、オンチェーンインフラ層として Hyperliquid を利用しています。",
-              "中央集権取引所が Hyperliquid を直接統合するのは初めてです。VALR は以前自前バックエンドでパープ取引を提供していましたが、ユーザー体験向上のためそのインフラを Hyperliquid に全面置換しました。Hyperliquid 上に構築することで、VALR はユーザーが信頼する UI と体験に集中できます。ユーザーは VALR を離れずに、深い流動性とオンチェーンの透明性を得られます。"
+              "取引高でアフリカ最大の暗号資産取引所 VALR は、ユーザーにパーペチュアルを提供するため、オンチェーンインフラ層として ELUNAVIX を利用しています。",
+              "中央集権取引所が ELUNAVIX を直接統合するのは初めてです。VALR は以前自前バックエンドでパープ取引を提供していましたが、ユーザー体験向上のためそのインフラを ELUNAVIX に全面置換しました。ELUNAVIX 上に構築することで、VALR はユーザーが信頼する UI と体験に集中できます。ユーザーは VALR を離れずに、深い流動性とオンチェーンの透明性を得られます。"
             ]
           },
           {
             "id": "powered-by-builder-codes",
             "title": "ビルダーコードで実現",
             "paragraphs": [
-              "この統合はビルダーコードによって可能になります。ビルダーコードにより、任意のアプリがバックエンドを自作せずに Hyperliquid の流動性を利用し、注文ごとに手数料を課金できます。クラウドの AWS と同様、ビルダーはユーザーを保有し、Hyperliquid が流動性と執行を提供します。",
+              "この統合はビルダーコードによって可能になります。ビルダーコードにより、任意のアプリがバックエンドを自作せずに ELUNAVIX の流動性を利用し、注文ごとに手数料を課金できます。クラウドの AWS と同様、ビルダーはユーザーを保有し、ELUNAVIX が流動性と執行を提供します。",
               "ビルダーコードにより、ビルダーは技術インフラではなく流通と UX で競争し、流動性は一つの透明なオンチェーン会場に集中します。",
               "統合に関する VALR CEO へのインタビューは以下です："
             ]
@@ -334,7 +334,7 @@ export default {
             "id": "aqav2-spec",
             "title": "AQAv2仕様",
             "paragraphs": [
-              "ユーザーとデプロイヤーのフィードバックに基づき、Aligned Quote Asset v2（AQAv2）仕様は「アライン建値資産」の指定を Hyperliquid 専有でないステーブルコインにも拡張します。AQAv2 では、ステーブルコインデプロイヤーが Hyperliquid 供給上の準備金利回りの大部分をプロトコルと共有します。",
+              "ユーザーとデプロイヤーのフィードバックに基づき、Aligned Quote Asset v2（AQAv2）仕様は「アライン建値資産」の指定を ELUNAVIX 専有でないステーブルコインにも拡張します。AQAv2 では、ステーブルコインデプロイヤーが ELUNAVIX 供給上の準備金利回りの大部分をプロトコルと共有します。",
               "AQAv2 は技術デプロイヤーとトレジャリーデプロイヤーの二役を導入します。トレジャリーデプロイヤーは、コスト調整済みオンチェーン参照金利オラクルである AQA レートの100%をプロトコルと共有するトレジャリー住所を指定します。これは当初の AQA 仕様の収益シェアの2倍です。トレジャリーデプロイヤーは50万 HYPE をステークし、オンチェーン収益控除に十分な残高がない場合スラッシュ可能です。技術デプロイヤーも50万 HYPE をステークし、アライン建値資産の信頼できるミント・償還・クロスチェーン送金インフラを担います。HyperCore に接続する HyperEVM 契約はトレジャリー住所とリバランスします。ミント済み HyperCore トークンに対応する HyperEVM 残高は、トレジャリー住所と技術デプロイヤーのリンク EVM 契約住所の間で 9:1 で保有されます。"
             ]
           },
@@ -342,7 +342,7 @@ export default {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase がトレジャリーデプロイヤーとして USDC で AQAv2 を有効化し、Circle が CCTP とネイティブ・クロスチェーンインフラを担う技術デプロイヤーです。双方が50万 HYPE をステークして AQAv2 を起動しました。Coinbase が準備金利回りの大部分をプロトコルと共有することで、USDC は Hyperliquid 上で最もアラインしたステーブルコインになります。断片化は体験を損なうというフィードバックは一貫しており、コミュニティは流動性とプロトコル整合の二者択一を迫られなくなります。"
+              "Coinbase がトレジャリーデプロイヤーとして USDC で AQAv2 を有効化し、Circle が CCTP とネイティブ・クロスチェーンインフラを担う技術デプロイヤーです。双方が50万 HYPE をステークして AQAv2 を起動しました。Coinbase が準備金利回りの大部分をプロトコルと共有することで、USDC は ELUNAVIX 上で最もアラインしたステーブルコインになります。断片化は体験を損なうというフィードバックは一貫しており、コミュニティは流動性とプロトコル整合の二者択一を迫られなくなります。"
             ]
           }
         ]
@@ -355,16 +355,16 @@ export default {
     "backHome": "ホームに戻る"
   },
   "guide": {
-    "projectName": "プロジェクト名",
-    "brand": "プロジェクトドキュメント",
-    "documentTitle": "プロジェクトドキュメント",
+    "projectName": "ELUNAVIX",
+    "brand": "ELUNAVIX",
+    "documentTitle": "ELUNAVIX",
     "skip": "本文へスキップ",
     "openNavigation": "ナビゲーションを開く",
     "closeNavigation": "ナビゲーションを閉じる",
     "navigation": "章のナビゲーション",
     "tabsLabel": "ドキュメントの区分",
     "tabs": {
-      "intro": "プロジェクトドキュメント",
+      "intro": "ELUNAVIX",
       "guide": "利用ガイド",
       "support": "ヘルプとサポート"
     },
@@ -385,9 +385,9 @@ export default {
     "previous": "前へ",
     "next": "次へ",
     "pagination": "前後の章",
-    "chapterCount": "プロジェクトドキュメント · {count} 章",
+    "chapterCount": "ELUNAVIX · {count} 章",
     "documentationCenter": "ドキュメント",
-    "description": "プロジェクトドキュメント：紹介、利用開始、取引の仕組み。",
+    "description": "ELUNAVIX：紹介、利用開始、取引の仕組み。",
     "groups": {
       "introduction": "プロジェクト紹介",
       "onboarding": "利用を開始",
@@ -402,11 +402,11 @@ export default {
   "guideDocuments": [
     {
       "id": "about",
-      "title": "プロジェクトについて",
+      "title": "ELUNAVIX について",
       "sections": [
         {
-          "title": "「プロジェクト名」とは",
-          "html": "<p>「プロジェクト名」は、市場の発見、取引の執行、資産管理を、わかりやすく一貫した一つの体験にまとめるために設計されたデジタル資産の取引プラットフォームです。</p><p>利用者には、一つひとつの取引を理解してほしいと考えています。注文がどのように約定するか、手数料はどこから生じるか、アカウントのリスクはどのように変わるか。これらの問いは、明確な説明と、利用者が確認できる記録を備えているべきです。</p>"
+          "title": "「ELUNAVIX」とは",
+          "html": "<p>「ELUNAVIX」は、市場の発見、取引の執行、資産管理を、わかりやすく一貫した一つの体験にまとめるために設計されたデジタル資産の取引プラットフォームです。</p><p>利用者には、一つひとつの取引を理解してほしいと考えています。注文がどのように約定するか、手数料はどこから生じるか、アカウントのリスクはどのように変わるか。これらの問いは、明確な説明と、利用者が確認できる記録を備えているべきです。</p>"
         },
         {
           "title": "製品の概要",
@@ -430,7 +430,7 @@ export default {
       "sections": [
         {
           "title": "導入",
-          "html": "<ul><li><a href=\"#about\">プロジェクトについて</a></li><li><a href=\"#vision\">ビジョンと原則</a></li><li><a href=\"#basics\">取引の基本</a></li><li><a href=\"#contributors\">中核貢献者</a></li></ul>"
+          "html": "<ul><li><a href=\"#about\">ELUNAVIX について</a></li><li><a href=\"#vision\">ビジョンと原則</a></li><li><a href=\"#basics\">取引の基本</a></li><li><a href=\"#contributors\">中核貢献者</a></li></ul>"
         },
         {
           "title": "はじめに",
@@ -1601,7 +1601,7 @@ export default {
       "sections": [
         {
           "title": "正しい入口を見つける",
-          "html": "<p>アプリケーション、発表、ヘルプ、コミュニティへは公式ウェブサイトから進み、ドメインと運営者を確認してください。アカウント名、アバター、検索結果の位置は模倣でき、身元の十分な証明にはなりません。</p><table><thead><tr><th>チャネル</th><th>目的</th></tr></thead><tbody><tr><td>公式ウェブサイト</td><td>プロジェクトを知り、他の公式入口を確認する</td></tr><tr><td>取引アプリケーション</td><td>市場を確認し、注文と資産を管理する</td></tr><tr><td>発表とコミュニティ</td><td>ルール変更、製品ニュース、公開の議論を追う</td></tr><tr><td>カスタマーサポート</td><td>アカウント、注文、資金操作の問題を送る</td></tr></tbody></table>"
+          "html": "<p>アプリケーション、発表、ヘルプ、コミュニティへは公式ウェブサイトから進み、ドメインと運営者を確認してください。アカウント名、アバター、検索結果の位置は模倣でき、身元の十分な証明にはなりません。</p><table><thead><tr><th>チャネル</th><th>目的</th></tr></thead><tbody><tr><td>公式ウェブサイト</td><td>ELUNAVIX を知り、他の公式入口を確認する</td></tr><tr><td>取引アプリケーション</td><td>市場を確認し、注文と資産を管理する</td></tr><tr><td>発表とコミュニティ</td><td>ルール変更、製品ニュース、公開の議論を追う</td></tr><tr><td>カスタマーサポート</td><td>アカウント、注文、資金操作の問題を送る</td></tr></tbody></table>"
         },
         {
           "title": "なりすましを避ける",

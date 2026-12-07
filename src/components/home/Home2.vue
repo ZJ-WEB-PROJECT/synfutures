@@ -50,7 +50,7 @@
 
       <div class="shot">
         <img class="art" :src="srcFor('s5jGaCyUQhvPIgTSowfVK2lBI.webp')" alt="" />
-        <!-- <img class="screen" :src="srcFor('rgMexOrPsYctoC9CivybDI3BQ.png')" alt="Hyperliquid app" /> -->
+        <!-- <img class="screen" :src="srcFor('rgMexOrPsYctoC9CivybDI3BQ.png')" alt="ELUNAVIX app" /> -->
       </div>
 
       <p class="apps-label">{{ $t('home.apps.label') }}</p>

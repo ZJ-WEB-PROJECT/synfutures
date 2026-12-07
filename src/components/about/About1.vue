@@ -20,7 +20,7 @@
                         </div>
                       </a></div>
                   </div>
-                </span><span>The global community behind Hyperliquid.</span>
+                </span><span>The global community behind ELUNAVIX.</span>
               </div>
             </div>
           </div>
@@ -40,7 +40,7 @@
                 </div>
               </a></div>
             <div class="framer-1dwckw-container"><a class="framer-UO5VQ framer-wafe1o framer-v-v6q36l framer-189edwy"
-                data-framer-name="Hyperliquid Labs" href="./about#hyperliquid-labs"
+                data-framer-name="ELUNAVIX Labs" href="./about#hyperliquid-labs"
                 style="filter: grayscale(1); opacity: 1;">
                 <div class="framer-1sbcb1n" data-framer-name="HL Labs" style="opacity: 0.6;">
                   <div data-framer-background-image-wrapper="true"
@@ -66,7 +66,7 @@
                 </div>
               </a></div>
             <div class="framer-paguvd-container"><a class="framer-UO5VQ framer-wafe1o framer-v-1ntaeby framer-189edwy"
-                data-framer-name="Hyperliquid Policy Center" href="./about#hyperliquid-policy-center"
+                data-framer-name="ELUNAVIX Policy Center" href="./about#hyperliquid-policy-center"
                 style="filter: grayscale(1); opacity: 1;">
                 <div class="framer-1lbp9fs" data-framer-name="HPC" style="opacity: 0.6;">
                   <div data-framer-background-image-wrapper="true"
@@ -99,7 +99,7 @@
               width="3200" height="2134" sizes="calc(min(100vw, 1520px) - 32px)"
               srcset="/assets/images/xdW8Syt1r9PdLdfm8vcz1Vfw1wo.__q-cb1770f8db1d.webp 512w,/assets/images/xdW8Syt1r9PdLdfm8vcz1Vfw1wo.__q-45a51efc0306.webp 1024w,/assets/images/xdW8Syt1r9PdLdfm8vcz1Vfw1wo.__q-3b83f583095a.webp 2048w,/assets/images/xdW8Syt1r9PdLdfm8vcz1Vfw1wo.__q-d1f6ad705818.webp 3200w"
               src="/assets/images/xdW8Syt1r9PdLdfm8vcz1Vfw1wo.__q-d1f6ad705818.webp"
-              alt="Hyperliquid artwork display in front of large windows and greenery"
+              alt="ELUNAVIX artwork display in front of large windows and greenery"
               style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
           </div>
         </div>
@@ -123,7 +123,7 @@
               <div class="framer-17xgh36" data-framer-name="Other apps" data-framer-component-type="RichTextContainer"
                 style="justify-content: center; transform: none;">
                 <p class="framer-text framer-styles-preset-1ibppjb" data-styles-preset="DlyEirQqd" dir="auto">
-                  Hyperliquid’s grassroots community organizes events across the world, led primarily by <a
+                  ELUNAVIX’s grassroots community organizes events across the world, led primarily by <a
                     class="framer-text framer-styles-preset-w58tei" data-styles-preset="ZrU7R4NSF" target="_blank"
                     rel="">Hypurr Collective</a> and <a class="framer-text framer-styles-preset-w58tei"
                     data-styles-preset="ZrU7R4NSF" target="_blank" rel="">HL Global</a>. Local meetups, conferences, and
@@ -141,7 +141,7 @@
               sizes="calc(max((min(100vw, 1520px) - 160px) / 5, 50px) * 3 + 24px)"
               srcset="/assets/images/RyhqBVpA8jtSXGXXXJjKmDQrctU.__q-d76037634628.webp 512w,/assets/images/RyhqBVpA8jtSXGXXXJjKmDQrctU.__q-6d8ef6d874e4.webp 1024w,/assets/images/RyhqBVpA8jtSXGXXXJjKmDQrctU.__q-dad972918f5d.webp 1280w"
               src="/assets/images/RyhqBVpA8jtSXGXXXJjKmDQrctU.__q-dad972918f5d.webp"
-              alt="Attendees working together on laptops at a Hyperliquid event"
+              alt="Attendees working together on laptops at a ELUNAVIX event"
               style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
           </div>
         </div>
@@ -152,7 +152,7 @@
               sizes="calc(max((min(100vw, 1520px) - 160px) / 5, 50px) * 2 + 12px)"
               srcset="/assets/images/V53jvn9o9MbCk3IiSHAgbFJ5S8E.__q-6b896bd76cf7.jpeg 512w,/assets/images/V53jvn9o9MbCk3IiSHAgbFJ5S8E.__q-508366382143.jpeg 1024w,/assets/images/V53jvn9o9MbCk3IiSHAgbFJ5S8E.__q-d593f5519580.jpeg 1200w"
               src="/assets/images/V53jvn9o9MbCk3IiSHAgbFJ5S8E.__q-d593f5519580.jpeg"
-              alt="Trading panel on stage at a Hyperliquid Day event"
+              alt="Trading panel on stage at a ELUNAVIX Day event"
               style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
           </div>
         </div>
@@ -163,7 +163,7 @@
               sizes="calc(max((min(100vw, 1520px) - 160px) / 5, 50px) * 2 + 12px)"
               srcset="/assets/images/3NpBhkwS1CswpIX7hdFh2xQa4ws.__q-c1728a4a57f4.webp 512w,/assets/images/3NpBhkwS1CswpIX7hdFh2xQa4ws.__q-61d2cdc07cb0.webp 1024w,/assets/images/3NpBhkwS1CswpIX7hdFh2xQa4ws.__q-935fffc05147.webp 1849w"
               src="/assets/images/3NpBhkwS1CswpIX7hdFh2xQa4ws.__q-935fffc05147.webp"
-              alt="Attendees viewing Hyperliquid artwork at an exhibition booth"
+              alt="Attendees viewing ELUNAVIX artwork at an exhibition booth"
               style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
           </div>
         </div>
@@ -174,7 +174,7 @@
               sizes="calc(max((min(100vw, 1520px) - 160px) / 5, 50px) * 3 + 24px)"
               srcset="/assets/images/O3SY3EAARKp0P6psdNlPI0JiEDk.__q-1de66401f084.webp 512w,/assets/images/O3SY3EAARKp0P6psdNlPI0JiEDk.__q-9137dbd6b03e.webp 1024w,/assets/images/O3SY3EAARKp0P6psdNlPI0JiEDk.__q-ccc93d8e720b.webp 1583w"
               src="/assets/images/O3SY3EAARKp0P6psdNlPI0JiEDk.__q-ccc93d8e720b.webp"
-              alt="Crowd of attendees networking at a Hyperliquid event"
+              alt="Crowd of attendees networking at a ELUNAVIX event"
               style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
           </div>
         </div>
@@ -190,16 +190,16 @@
             style="transform: none;">
             <h4 class="framer-text framer-styles-preset-1e20l34" data-styles-preset="lHFdg7kR8" dir="auto"
               style="--framer-text-color: var(--token-6f446d9a-1f9c-4efa-9e31-af43d71c9cdd, rgb(3, 33, 28));">
-              Hyperliquid Labs</h4>
+              ELUNAVIX Labs</h4>
           </div>
           <div class="framer-i2kl9x" data-framer-name="Right part">
             <div class="framer-9lxcvf" data-framer-name="Wrapper max 680 px width">
               <div class="framer-tbs40i" data-framer-name="Paragraph" data-framer-component-type="RichTextContainer"
                 style="justify-content: center; transform: none;">
                 <p class="framer-text framer-styles-preset-1ibppjb" data-styles-preset="DlyEirQqd" dir="auto">
-                  Hyperliquid Labs leads core development of the Hyperliquid blockchain. <br class="framer-text"><br
+                  ELUNAVIX Labs leads core development of the ELUNAVIX blockchain. <br class="framer-text"><br
                     class="framer-text">Founded by Harvard classmates <a class="framer-text founder-name-plain">Jeff
-                    Yan</a> and <a class="framer-text founder-name-plain">iliensinc</a>, Hyperliquid Labs is entirely
+                    Yan</a> and <a class="framer-text founder-name-plain">iliensinc</a>, ELUNAVIX Labs is entirely
                   self-funded and has not taken any external capital. This independence allows the team to focus on
                   technical and product excellence.&nbsp;</p>
               </div>
@@ -280,7 +280,7 @@
               <div class="framer-d2jlvi" data-framer-name="Paragraph" data-framer-component-type="RichTextContainer"
                 style="justify-content: center; transform: none;">
                 <p class="framer-text framer-styles-preset-1ibppjb" data-styles-preset="DlyEirQqd" dir="auto">Hyper
-                  Foundation supports the long-term growth and decentralization of the Hyperliquid ecosystem and
+                  Foundation supports the long-term growth and decentralization of the ELUNAVIX ecosystem and
                   blockchain. It runs a bug bounty program to enhance network security, staking delegation program to
                   support a diverse validator set, and ecosystem grants program.&nbsp;</p>
               </div>
@@ -326,14 +326,14 @@
             style="transform: none;">
             <h4 class="framer-text framer-styles-preset-1e20l34" data-styles-preset="lHFdg7kR8" dir="auto"
               style="--framer-text-color: var(--token-6f446d9a-1f9c-4efa-9e31-af43d71c9cdd, rgb(3, 33, 28));">
-              Hyperliquid Policy Center</h4>
+              ELUNAVIX Policy Center</h4>
           </div>
           <div class="framer-cxieqc" data-framer-name="Right part">
             <div class="framer-1j83i2l" data-framer-name="Wrapper max 680 px width">
               <div class="framer-11k0av9" data-framer-name="Paragraph" data-framer-component-type="RichTextContainer"
                 style="justify-content: center; transform: none;">
                 <p class="framer-text framer-styles-preset-1ibppjb" data-styles-preset="DlyEirQqd" dir="auto">The <a
-                    class="framer-text" href="https://hyperliquidpolicy.org/" rel="">Hyperliquid Policy Center</a>
+                    class="framer-text" href="https://hyperliquidpolicy.org/" rel="">ELUNAVIX Policy Center</a>
                   advocates for a clear regulatory path for Americans to access decentralized markets and for the
                   entrepreneurs building those markets to do so in the United States.</p>
               </div>
@@ -348,7 +348,7 @@
                     style="--extracted-1w1cjl5: var(--token-6f446d9a-1f9c-4efa-9e31-af43d71c9cdd, rgb(3, 33, 28)); --framer-paragraph-spacing: 0px; transform: none; opacity: 1;">
                     <h6 class="framer-text framer-styles-preset-1cslrw2" data-styles-preset="Dr5mElmdR" dir="auto"
                       style="--framer-text-color: var(--extracted-1w1cjl5, var(--token-6f446d9a-1f9c-4efa-9e31-af43d71c9cdd, rgb(3, 33, 28)));">
-                      Hyperliquid Policy Center</h6>
+                      ELUNAVIX Policy Center</h6>
                   </div>
                   <div class="framer-160domr-container" style="opacity: 1;">
                     <div class="framer-QoR6W framer-1x2qh1x framer-v-1x2qh1x" data-framer-name="Up right"
@@ -389,7 +389,7 @@
               <div class="framer-1hy43cc" data-framer-name="Paragraph" data-framer-component-type="RichTextContainer"
                 style="justify-content: center; transform: none;">
                 <p class="framer-text framer-styles-preset-1ibppjb" data-styles-preset="DlyEirQqd" dir="auto">Many of
-                  the most important financial primitives and applications on Hyperliquid are built by independent
+                  the most important financial primitives and applications on ELUNAVIX are built by independent
                   teams. Community members have also contributed open source archive node implementation for HyperEVM
                   used by many application developers, open source methodology for market assessment, and SDKs in
                   various languages.</p>

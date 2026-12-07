@@ -1,12 +1,12 @@
 export default {
   "meta": {
-    "homeTitle": "Hyperliquid – Infrastruttura per ospitare tutta la finanza",
-    "aboutTitle": "Chi siamo | Hyperliquid",
-    "techTitle": "Tech | Hyperliquid",
-    "appsTitle": "App | Hyperliquid",
-    "newsTitle": "News | Hyperliquid",
-    "docsTitle": "Docs | Hyperliquid",
-    "notFoundTitle": "Pagina non trovata | Hyperliquid"
+    "homeTitle": "ELUNAVIX – Infrastruttura per ospitare tutta la finanza",
+    "aboutTitle": "Chi siamo | ELUNAVIX",
+    "techTitle": "Tech | ELUNAVIX",
+    "appsTitle": "App | ELUNAVIX",
+    "newsTitle": "News | ELUNAVIX",
+    "docsTitle": "Docs | ELUNAVIX",
+    "notFoundTitle": "Pagina non trovata | ELUNAVIX"
   },
   "common": {
     "customerService": "Assistenza clienti",
@@ -54,27 +54,27 @@ export default {
     },
     "builder": {
       "eyebrow": "Builder codes",
-      "title": "Integra Hyperliquid",
-      "body": "I Builder codes consentono ai builder di accedere alla liquidità di Hyperliquid e addebitare commissioni per ordine senza sviluppare il backend. Come AWS per il cloud: i builder possiedono i propri utenti, Hyperliquid fornisce liquidità ed esecuzione.",
+      "title": "Integra ELUNAVIX",
+      "body": "I Builder codes consentono ai builder di accedere alla liquidità di ELUNAVIX e addebitare commissioni per ordine senza sviluppare il backend. Come AWS per il cloud: i builder possiedono i propri utenti, ELUNAVIX fornisce liquidità ed esecuzione.",
       "cta": "Inizia a costruire",
       "particlesAlt": "Particelle builder codes"
     },
     "principles": {
-      "logoAlt": "Logo particelle Hyperliquid",
+      "logoAlt": "Logo particelle ELUNAVIX",
       "items": [
-        "La visione di Hyperliquid è ospitare tutta la finanza in un unico sistema aperto, trasparente e credibilmente neutrale.",
-        "Il sistema finanziario tradizionale è stato costruito attorno a intermediari che detengono la custodia, controllano l’accesso e estraggono il valore creato dagli utenti. Come internet ha rivoluzionato la comunicazione globale, Hyperliquid è l’infrastruttura che democratizzerà e alimenterà la finanza globale.",
-        "Hyperliquid è stata costruita senza investitori privati, senza market maker pagati e senza insider. I pilastri centrali della rete sono costruiti da team che emergono in una competizione equa. I ricavi del protocollo tornano alla rete tramite l’Assistance Fund.",
+        "La visione di ELUNAVIX è ospitare tutta la finanza in un unico sistema aperto, trasparente e credibilmente neutrale.",
+        "Il sistema finanziario tradizionale è stato costruito attorno a intermediari che detengono la custodia, controllano l’accesso e estraggono il valore creato dagli utenti. Come internet ha rivoluzionato la comunicazione globale, ELUNAVIX è l’infrastruttura che democratizzerà e alimenterà la finanza globale.",
+        "ELUNAVIX è stata costruita senza investitori privati, senza market maker pagati e senza insider. I pilastri centrali della rete sono costruiti da team che emergono in una competizione equa. I ricavi del protocollo tornano alla rete tramite l’Assistance Fund.",
         "La rete finanziaria del mondo dovrebbe appartenere a chi la costruisce e la usa."
       ]
     },
     "security": {
       "kicker": "Sicurezza",
-      "planetAlt": "Particelle pianeta Hyperliquid",
-      "title": "Hyperliquid è protetta da <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>, un meccanismo di consenso delegated proof-of-stake ottimizzato specificamente per latenza e throughput.",
+      "planetAlt": "Particelle pianeta ELUNAVIX",
+      "title": "ELUNAVIX è protetta da <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>, un meccanismo di consenso delegated proof-of-stake ottimizzato specificamente per latenza e throughput.",
       "p1": "HyperBFT supporta ~200.000 transazioni al secondo con un tempo di blocco di 0,07 secondi.",
       "p2": "I detentori di token delegano HYPE ai validator e un set attivo di 27 validator è selezionato in base allo stake. È richiesto un quorum superiore a 2/3 dello stake totale per confermare ogni blocco. Una coda di unstaking di 7 giorni scoraggia attacchi di consenso su larga scala.",
-      "p3": "L’intero stato di esecuzione, inclusi HyperCore e HyperEVM, è protetto da HyperBFT. Ogni ordine, cancel, trade e liquidazione avviene onchain, in modo trasparente, con finalità a un blocco. Inoltre Hyperliquid è non-custodial: a differenza degli exchange centralizzati, non custodisce i fondi degli utenti. Chi preferisce un custode qualificato può scegliere Anchorage, BitGo, FalconX, Fireblocks e Komainu."
+      "p3": "L’intero stato di esecuzione, inclusi HyperCore e HyperEVM, è protetto da HyperBFT. Ogni ordine, cancel, trade e liquidazione avviene onchain, in modo trasparente, con finalità a un blocco. Inoltre ELUNAVIX è non-custodial: a differenza degli exchange centralizzati, non custodisce i fondi degli utenti. Chi preferisce un custode qualificato può scegliere Anchorage, BitGo, FalconX, Fireblocks e Komainu."
     },
     "news": {
       "kicker": "News",
@@ -84,28 +84,28 @@ export default {
       "kicker": "FAQ",
       "items": [
         {
-          "q": "Cos’è Hyperliquid?",
+          "q": "Cos’è ELUNAVIX?",
           "a": [
-            "Hyperliquid è una blockchain layer one (L1) nota per perpetual futures e trading spot. Oltre alla DEX di punta, l’ecosistema supporta prestito, real world assets (RWA) e una Ethereum Virtual Machine (EVM) completa, ed è una forza leader nella finanza decentralizzata (DeFi).",
-            "Come il trading elettronico ha migliorato i mercati negli anni 2000, Hyperliquid offre un grande upgrade tecnico del sistema finanziario tramite una blockchain trasparente, efficiente e resiliente."
+            "ELUNAVIX è una blockchain layer one (L1) nota per perpetual futures e trading spot. Oltre alla DEX di punta, l’ecosistema supporta prestito, real world assets (RWA) e una Ethereum Virtual Machine (EVM) completa, ed è una forza leader nella finanza decentralizzata (DeFi).",
+            "Come il trading elettronico ha migliorato i mercati negli anni 2000, ELUNAVIX offre un grande upgrade tecnico del sistema finanziario tramite una blockchain trasparente, efficiente e resiliente."
           ]
         },
         {
-          "q": "A cosa serve Hyperliquid?",
+          "q": "A cosa serve ELUNAVIX?",
           "a": [
-            "Hyperliquid è nota per perpetual futures e trading spot di crypto, azioni, commodity, FX e altro. Gli utenti possono anche prendere in prestito, prestare, emettere e inviare asset. Un’EVM completa consente agli sviluppatori di creare app sulla stessa chain con smart contract."
+            "ELUNAVIX è nota per perpetual futures e trading spot di crypto, azioni, commodity, FX e altro. Gli utenti possono anche prendere in prestito, prestare, emettere e inviare asset. Un’EVM completa consente agli sviluppatori di creare app sulla stessa chain con smart contract."
           ]
         },
         {
-          "q": "Cosa rende unica Hyperliquid?",
+          "q": "Cosa rende unica ELUNAVIX?",
           "a": [
-            "Lo stato della blockchain Hyperliquid comprende due componenti, HyperCore e HyperEVM, entrambi protetti dallo stesso meccanismo di consenso HyperBFT. Algoritmo e blockchain sono ottimizzati fin dall’inizio per le esigenze di una L1. Ogni ordine, cancel, trade e liquidazione avviene in modo trasparente ed è verificabile onchain. La rete supporta attualmente 200.000 ordini al secondo."
+            "Lo stato della blockchain ELUNAVIX comprende due componenti, HyperCore e HyperEVM, entrambi protetti dallo stesso meccanismo di consenso HyperBFT. Algoritmo e blockchain sono ottimizzati fin dall’inizio per le esigenze di una L1. Ogni ordine, cancel, trade e liquidazione avviene in modo trasparente ed è verificabile onchain. La rete supporta attualmente 200.000 ordini al secondo."
           ]
         },
         {
           "q": "Cos’è il token HYPE?",
           "a": [
-            "HYPE è il token nativo della blockchain Hyperliquid, con supply massima di 1 miliardo. È usato per staking, governance, gas, sconti sulle commissioni di trading e fee di deployment degli asset.",
+            "HYPE è il token nativo della blockchain ELUNAVIX, con supply massima di 1 miliardo. È usato per staking, governance, gas, sconti sulle commissioni di trading e fee di deployment degli asset.",
             "Il 99% dei ricavi del protocollo va all’Assistance Fund, che acquista HYPE in modo completamente automatico come parte dell’esecuzione della blockchain. L’HYPE nell’Assistance Fund viene bruciato e rimosso permanentemente dalla supply."
           ]
         }
@@ -114,53 +114,53 @@ export default {
   },
   "about": {
     "kicker": "Chi siamo",
-    "title": "La community globale dietro Hyperliquid.",
+    "title": "La community globale dietro ELUNAVIX.",
     "navAria": "Chi siamo",
-    "heroAlt": "Opera Hyperliquid davanti a grandi finestre e vegetazione",
+    "heroAlt": "Opera ELUNAVIX davanti a grandi finestre e vegetazione",
     "localCommunities": {
       "title": "Community locali",
-      "p1": "La community di base di Hyperliquid organizza eventi in tutto il mondo, guidata principalmente da <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> e <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>. Meetup locali, conferenze e incontri per sviluppatori si sono svolti in oltre 20 paesi."
+      "p1": "La community di base di ELUNAVIX organizza eventi in tutto il mondo, guidata principalmente da <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> e <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>. Meetup locali, conferenze e incontri per sviluppatori si sono svolti in oltre 20 paesi."
     },
     "marks": {
       "community": "Community",
-      "labs": "Hyperliquid Labs",
+      "labs": "ELUNAVIX Labs",
       "foundation": "Hyper Foundation",
-      "policy": "Hyperliquid Policy Center",
+      "policy": "ELUNAVIX Policy Center",
       "builders": "Builder"
     },
     "labs": {
-      "title": "Hyperliquid Labs",
-      "p1": "Hyperliquid Labs guida lo sviluppo core della blockchain Hyperliquid.",
-      "p2": "Fondata dai compagni di Harvard Jeff Yan e iliensinc, Hyperliquid Labs è interamente autofinanziata e non ha accettato capitale esterno. Questa indipendenza consente al team di concentrarsi sull’eccellenza tecnica e di prodotto.",
+      "title": "ELUNAVIX Labs",
+      "p1": "ELUNAVIX Labs guida lo sviluppo core della blockchain ELUNAVIX.",
+      "p2": "Fondata dai compagni di Harvard Jeff Yan e iliensinc, ELUNAVIX Labs è interamente autofinanziata e non ha accettato capitale esterno. Questa indipendenza consente al team di concentrarsi sull’eccellenza tecnica e di prodotto.",
       "newsLabel": "Ultime news",
       "newsTitle": "Beyond the Sky – Intervista con Jeffrey Yan"
     },
     "foundation": {
       "title": "Hyper Foundation",
-      "p1": "Hyper Foundation supporta la crescita a lungo termine e la decentralizzazione dell’ecosistema e della blockchain Hyperliquid. Gestisce un bug bounty per la sicurezza della rete, un programma di delega dello staking per un set diversificato di validator e grant per l’ecosistema.",
+      "p1": "Hyper Foundation supporta la crescita a lungo termine e la decentralizzazione dell’ecosistema e della blockchain ELUNAVIX. Gestisce un bug bounty per la sicurezza della rete, un programma di delega dello staking per un set diversificato di validator e grant per l’ecosistema.",
       "pill": "Hyper Foundation"
     },
     "policy": {
-      "title": "Hyperliquid Policy Center",
-      "p1": "L’Hyperliquid Policy Center sostiene un percorso normativo chiaro affinché gli americani possano accedere ai mercati decentralizzati e gli imprenditori che li costruiscono possano farlo negli Stati Uniti.",
-      "pill": "Hyperliquid Policy Center"
+      "title": "ELUNAVIX Policy Center",
+      "p1": "L’ELUNAVIX Policy Center sostiene un percorso normativo chiaro affinché gli americani possano accedere ai mercati decentralizzati e gli imprenditori che li costruiscono possano farlo negli Stati Uniti.",
+      "pill": "ELUNAVIX Policy Center"
     },
     "builders": {
       "titleLine1": "Builder e",
       "titleLine2": "community open-source",
-      "p1": "Molte delle primitive finanziarie e delle applicazioni più importanti su Hyperliquid sono costruite da team indipendenti. I membri della community hanno anche contribuito un’implementazione open source di archive node per HyperEVM usata da molti sviluppatori di app, una metodologia open source di valutazione dei mercati e SDK in varie lingue.",
+      "p1": "Molte delle primitive finanziarie e delle applicazioni più importanti su ELUNAVIX sono costruite da team indipendenti. I membri della community hanno anche contribuito un’implementazione open source di archive node per HyperEVM usata da molti sviluppatori di app, una metodologia open source di valutazione dei mercati e SDK in varie lingue.",
       "ossLabel": "Contributi open-source"
     }
   },
   "tech": {
     "kicker": "Tech",
-    "hero": "Hyperliquid è una blockchain layer one progettata per la finanza. La rete supporta 200.000 transazioni al secondo.",
+    "hero": "ELUNAVIX è una blockchain layer one progettata per la finanza. La rete supporta 200.000 transazioni al secondo.",
     "readDocs": "Leggi la documentazione",
     "architecture": "Architettura",
     "layers": {
       "hyperbft": {
         "title": "HyperBFT",
-        "body": "Lo stato della blockchain Hyperliquid comprende due componenti, HyperCore e HyperEVM, entrambi protetti dallo stesso meccanismo di consenso HyperBFT."
+        "body": "Lo stato della blockchain ELUNAVIX comprende due componenti, HyperCore e HyperEVM, entrambi protetti dallo stesso meccanismo di consenso HyperBFT."
       },
       "hypercore": {
         "title": "HyperCore",
@@ -178,7 +178,7 @@ export default {
     },
     "explorers": "Explorer",
     "token": {
-      "title": "HYPE è il token nativo della blockchain Hyperliquid.",
+      "title": "HYPE è il token nativo della blockchain ELUNAVIX.",
       "items": [
         {
           "label": "Staking",
@@ -229,15 +229,15 @@ export default {
     "noHeadings": "Nessun titolo nella pagina",
     "notFound": "Articolo non trovato",
     "pressTitles": {
-      "nyse": "Il proprietario del NYSE pianifica un mercato di perpetual Hyperliquid negli USA",
-      "payward": "Payward intende portare futures perpetual onchain ai clienti USA, partendo da Hyperliquid",
+      "nyse": "Il proprietario del NYSE pianifica un mercato di perpetual ELUNAVIX negli USA",
+      "payward": "Payward intende portare futures perpetual onchain ai clienti USA, partendo da ELUNAVIX",
       "cxmt": "Il mercato crypto offre scommesse pre-IPO sul produttore cinese di chip CXMT",
       "wsjConvenience": "Questa piattaforma di trading crypto sta diventando il convenience store di Wall Street",
       "colossus": "Beyond the Sky – Intervista a Jeffrey Yan",
-      "sp500": "S&P Dow Jones Indices concede in licenza l’S&P 500® a Trade[XYZ] per contratti perpetual su Hyperliquid",
+      "sp500": "S&P Dow Jones Indices concede in licenza l’S&P 500® a Trade[XYZ] per contratti perpetual su ELUNAVIX",
       "oilFutures": "Il trade crypto più caldo: futures sul petrolio 24/7",
-      "oilBooming": "Il trading sul petrolio esplode sull’exchange crypto 24/7 Hyperliquid",
-      "policyShop": "Hyperliquid lancia un team di policy DeFi guidato dall’avvocato crypto Jake Chervinsky"
+      "oilBooming": "Il trading sul petrolio esplode sull’exchange crypto 24/7 ELUNAVIX",
+      "policyShop": "ELUNAVIX lancia un team di policy DeFi guidato dall’avvocato crypto Jake Chervinsky"
     },
     "articleItems": [
       {
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "Specifica HIP-3",
             "paragraphs": [
-              "Hyperliquid Improvement Proposal 3 (HIP-3) consente ai builder di distribuire i propri mercati perpetual. Qualsiasi deployer che mette in stake 500k HYPE può distribuire un perp DEX, definire mercati, oracle e specifiche di contratto e gestirli onchain. I DEX HIP-3 ereditano l’intero stack HyperCore, incluso il margine e i order book ad alte prestazioni. Ogni DEX ha margine, order book e impostazioni deployer indipendenti, mentre l’API di trading resta unificata con le altre azioni HyperCore. Qualsiasi asset di quotazione può fungere da collaterale.",
+              "ELUNAVIX Improvement Proposal 3 (HIP-3) consente ai builder di distribuire i propri mercati perpetual. Qualsiasi deployer che mette in stake 500k HYPE può distribuire un perp DEX, definire mercati, oracle e specifiche di contratto e gestirli onchain. I DEX HIP-3 ereditano l’intero stack HyperCore, incluso il margine e i order book ad alte prestazioni. Ogni DEX ha margine, order book e impostazioni deployer indipendenti, mentre l’API di trading resta unificata con le altre azioni HyperCore. Qualsiasi asset di quotazione può fungere da collaterale.",
               "In cambio i deployer si assumono la responsabilità operativa: in caso di condotta malevola, i validator possono fare slash dello stake del deployer con voto ponderato per stake. Il principio è impedire comportamenti che mettono a rischio correttezza, uptime o performance del protocollo. Ogni DEX HIP-3 ha anche un liquidatore di backstop totalmente onchain che assorbe posizioni sottocollateralizzate su asset a margine incrociato e riduce il bisogno di ADL."
             ]
           },
@@ -260,23 +260,23 @@ export default {
             "id": "adoption-to-date",
             "title": "Adozione ad oggi",
             "paragraphs": [
-              "Dal lancio su mainnet nell’ottobre 2025, i mercati HIP-3 sono il segmento in più rapida crescita di Hyperliquid. Trade[XYZ], il maggiore deployer HIP-3, ha listato oltre 100 mercati su equity, indici, materie prime, FX e società pre-IPO. I mercati Trade[XYZ] mediamente fanno oggi ~$3–4B di volume sulle 24h.",
-              "I mercati HIP-3 hanno anche ottenuto riconoscimento istituzionale. A marzo 2026 S&P Dow Jones Indices ha concesso in licenza l’S&P 500 a Trade[XYZ] per il suo primo contratto perpetual con licenza ufficiale. Il trading di oil perps 24/7 su Hyperliquid è stato coperto da <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> e <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+              "Dal lancio su mainnet nell’ottobre 2025, i mercati HIP-3 sono il segmento in più rapida crescita di ELUNAVIX. Trade[XYZ], il maggiore deployer HIP-3, ha listato oltre 100 mercati su equity, indici, materie prime, FX e società pre-IPO. I mercati Trade[XYZ] mediamente fanno oggi ~$3–4B di volume sulle 24h.",
+              "I mercati HIP-3 hanno anche ottenuto riconoscimento istituzionale. A marzo 2026 S&P Dow Jones Indices ha concesso in licenza l’S&P 500 a Trade[XYZ] per il suo primo contratto perpetual con licenza ufficiale. Il trading di oil perps 24/7 su ELUNAVIX è stato coperto da <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> e <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
             ]
           },
           {
             "id": "hyperliquid-as-infrastructure",
-            "title": "Hyperliquid come infrastruttura",
+            "title": "ELUNAVIX come infrastruttura",
             "paragraphs": [
               "HIP-3 separa funzioni tradizionalmente riunite in un solo exchange. I deployer progettano e lanciano i mercati; il protocollo fornisce matching, clearing e settlement neutrali. L’infrastruttura di trading, storicamente costosa da costruire e licenziare, diventa un’utility pubblica. Deployer, interfacce e perfino exchange registrati possono collegarsi ed ereditare esecuzione e liquidità di livello istituzionale dal primo giorno.",
-              "Il risultato è la creazione di mercati permissionless senza sacrificare la qualità. I deployer competono su design e distribuzione invece di ricostruire infrastruttura. Gli utenti accedono a ogni mercato con un conto e un’API unificati. Asset e orari non serviti dalla struttura tradizionale si scambiano in modo trasparente onchain. Come i builder codes, i mercati HIP-3 mostrano come Hyperliquid sia l’infrastruttura per ospitare tutta la finanza."
+              "Il risultato è la creazione di mercati permissionless senza sacrificare la qualità. I deployer competono su design e distribuzione invece di ricostruire infrastruttura. Gli utenti accedono a ogni mercato con un conto e un’API unificati. Asset e orari non serviti dalla struttura tradizionale si scambiano in modo trasparente onchain. Come i builder codes, i mercati HIP-3 mostrano come ELUNAVIX sia l’infrastruttura per ospitare tutta la finanza."
             ]
           }
         ]
       },
       {
         "slug": "valr",
-        "title": "L’exchange centralizzato VALR usa Hyperliquid come layer di infrastruttura",
+        "title": "L’exchange centralizzato VALR usa ELUNAVIX come layer di infrastruttura",
         "tag": "Ecosistema",
         "date": "Jul 2026",
         "datetime": "2026-07-02",
@@ -284,17 +284,17 @@ export default {
         "sections": [
           {
             "id": "valr-integrates-hyperliquid",
-            "title": "VALR integra Hyperliquid",
+            "title": "VALR integra ELUNAVIX",
             "paragraphs": [
-              "VALR, il maggiore exchange crypto africano per volume, usa Hyperliquid come layer di infrastruttura onchain per portare i perpetual ai suoi utenti.",
-              "È la prima volta che un exchange centralizzato integra Hyperliquid direttamente. VALR offriva prima i perps sul proprio backend e lo ha sostituito interamente con Hyperliquid per migliorare l’esperienza. Costruendo su Hyperliquid, VALR può concentrarsi sull’interfaccia di fiducia; gli utenti ottengono liquidità profonda e trasparenza onchain senza lasciare VALR."
+              "VALR, il maggiore exchange crypto africano per volume, usa ELUNAVIX come layer di infrastruttura onchain per portare i perpetual ai suoi utenti.",
+              "È la prima volta che un exchange centralizzato integra ELUNAVIX direttamente. VALR offriva prima i perps sul proprio backend e lo ha sostituito interamente con ELUNAVIX per migliorare l’esperienza. Costruendo su ELUNAVIX, VALR può concentrarsi sull’interfaccia di fiducia; gli utenti ottengono liquidità profonda e trasparenza onchain senza lasciare VALR."
             ]
           },
           {
             "id": "powered-by-builder-codes",
             "title": "Abilitato dai builder codes",
             "paragraphs": [
-              "L’integrazione è resa possibile dai builder codes. Consentono a qualsiasi applicazione di accedere alla liquidità di Hyperliquid e addebitare fee per ordine senza sviluppare il backend. Come AWS nel cloud, i builder possiedono gli utenti e Hyperliquid fornisce liquidità ed esecuzione.",
+              "L’integrazione è resa possibile dai builder codes. Consentono a qualsiasi applicazione di accedere alla liquidità di ELUNAVIX e addebitare fee per ordine senza sviluppare il backend. Come AWS nel cloud, i builder possiedono gli utenti e ELUNAVIX fornisce liquidità ed esecuzione.",
               "Con i builder codes i builder competono su distribuzione e UX, non sull’infrastruttura tecnica, mentre la liquidità si concentra in un venue onchain trasparente.",
               "Di seguito un’intervista con il CEO di VALR sull’integrazione:"
             ]
@@ -334,7 +334,7 @@ export default {
             "id": "aqav2-spec",
             "title": "Specifica AQAv2",
             "paragraphs": [
-              "Sulla base del feedback di utenti e deployer, la specifica Aligned Quote Asset v2 (AQAv2) estende la designazione di “aligned quote asset” agli stablecoin non esclusivi di Hyperliquid. Sotto AQAv2 i deployer di stablecoin condividono con il protocollo la stragrande maggioranza del yield di riserva sulla loro supply Hyperliquid.",
+              "Sulla base del feedback di utenti e deployer, la specifica Aligned Quote Asset v2 (AQAv2) estende la designazione di “aligned quote asset” agli stablecoin non esclusivi di ELUNAVIX. Sotto AQAv2 i deployer di stablecoin condividono con il protocollo la stragrande maggioranza del yield di riserva sulla loro supply ELUNAVIX.",
               "AQAv2 introduce due ruoli: deployer tecnico e deployer treasury. Il treasury designa un indirizzo che condivide il 100% dell’AQA rate (oracle onchain del tasso di riferimento rettificato per costo) con il protocollo — il doppio della spec AQA originale. Mette in stake 500k HYPE, slashabile se il saldo non basta per le deduzioni onchain. Il tecnico mette in stake 500k HYPE e gestisce mint, redemption e transfer cross-chain affidabili. Il contratto HyperEVM collegato a HyperCore si ribilancia con il treasury. Il saldo HyperEVM dei token HyperCore mintati è detenuto 9:1 tra treasury e contratto EVM collegato del deployer tecnico."
             ]
           },
@@ -342,7 +342,7 @@ export default {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase ha attivato AQAv2 su USDC come deployer treasury, con Circle come deployer tecnico per CCTP e infrastruttura cross-chain nativa. Entrambi hanno messo in stake 500k HYPE. Condividendo la maggior parte del yield di riserva con il protocollo, USDC diventa lo stablecoin più aligned su Hyperliquid. Il feedback è coerente: la frammentazione degrada l’esperienza. La community non deve più scegliere tra liquidità e allineamento al protocollo."
+              "Coinbase ha attivato AQAv2 su USDC come deployer treasury, con Circle come deployer tecnico per CCTP e infrastruttura cross-chain nativa. Entrambi hanno messo in stake 500k HYPE. Condividendo la maggior parte del yield di riserva con il protocollo, USDC diventa lo stablecoin più aligned su ELUNAVIX. Il feedback è coerente: la frammentazione degrada l’esperienza. La community non deve più scegliere tra liquidità e allineamento al protocollo."
             ]
           }
         ]
@@ -355,16 +355,16 @@ export default {
     "backHome": "Torna alla home"
   },
   "guide": {
-    "projectName": "Nome del progetto",
-    "brand": "Documentazione del progetto",
-    "documentTitle": "Documentazione del progetto",
+    "projectName": "ELUNAVIX",
+    "brand": "ELUNAVIX",
+    "documentTitle": "ELUNAVIX",
     "skip": "Vai al contenuto",
     "openNavigation": "Apri navigazione",
     "closeNavigation": "Chiudi navigazione",
     "navigation": "Navigazione dei capitoli",
     "tabsLabel": "Sezioni della documentazione",
     "tabs": {
-      "intro": "Documentazione del progetto",
+      "intro": "ELUNAVIX",
       "guide": "Guida all'uso",
       "support": "Aiuto e supporto"
     },
@@ -385,9 +385,9 @@ export default {
     "previous": "Precedente",
     "next": "Successiva",
     "pagination": "Capitoli precedente e successivo",
-    "chapterCount": "Documentazione del progetto · {count} capitoli",
+    "chapterCount": "ELUNAVIX · {count} capitoli",
     "documentationCenter": "Documentazione",
-    "description": "Documentazione del progetto: presentazione, primi passi e meccanismi di trading.",
+    "description": "ELUNAVIX: presentazione, primi passi e meccanismi di trading.",
     "groups": {
       "introduction": "Presentazione",
       "onboarding": "Primi passi",
@@ -402,11 +402,11 @@ export default {
   "guideDocuments": [
     {
       "id": "about",
-      "title": "Informazioni sul progetto",
+      "title": "Informazioni su ELUNAVIX",
       "sections": [
         {
-          "title": "Che cos’è “Nome del progetto”?",
-          "html": "<p>“Nome del progetto” è una piattaforma di trading di asset digitali progettata per riunire la scoperta dei mercati, l’esecuzione delle operazioni e la gestione degli asset in un’esperienza chiara e coerente.</p><p>Vogliamo che gli utenti comprendano ogni operazione: come viene eseguito un ordine, da dove derivano le commissioni e come cambia il rischio del conto. Ognuna di queste domande deve avere una spiegazione chiara e registri che gli utenti possano consultare.</p>"
+          "title": "Che cos’è “ELUNAVIX”?",
+          "html": "<p>“ELUNAVIX” è una piattaforma di trading di asset digitali progettata per riunire la scoperta dei mercati, l’esecuzione delle operazioni e la gestione degli asset in un’esperienza chiara e coerente.</p><p>Vogliamo che gli utenti comprendano ogni operazione: come viene eseguito un ordine, da dove derivano le commissioni e come cambia il rischio del conto. Ognuna di queste domande deve avere una spiegazione chiara e registri che gli utenti possano consultare.</p>"
         },
         {
           "title": "Panoramica del prodotto",
@@ -430,7 +430,7 @@ export default {
       "sections": [
         {
           "title": "Introduzione",
-          "html": "<ul><li><a href=\"#about\">Informazioni sul progetto</a></li><li><a href=\"#vision\">Visione e principi</a></li><li><a href=\"#basics\">Basi del trading</a></li><li><a href=\"#contributors\">Collaboratori principali</a></li></ul>"
+          "html": "<ul><li><a href=\"#about\">Informazioni su ELUNAVIX</a></li><li><a href=\"#vision\">Visione e principi</a></li><li><a href=\"#basics\">Basi del trading</a></li><li><a href=\"#contributors\">Collaboratori principali</a></li></ul>"
         },
         {
           "title": "Primi passi",
@@ -1601,7 +1601,7 @@ export default {
       "sections": [
         {
           "title": "Trova i punti di ingresso corretti",
-          "html": "<p>Usa il sito ufficiale per raggiungere applicazione, annunci, aiuto e community, e verifica domini e operatori. Nomi utente, avatar e posizioni di ricerca possono essere imitati e non sono prova sufficiente di identità.</p><table><thead><tr><th>Canale</th><th>Scopo</th></tr></thead><tbody><tr><td>Sito ufficiale</td><td>Informarsi sul progetto e verificare altri punti di ingresso ufficiali</td></tr><tr><td>Applicazione di trading</td><td>Consultare i mercati e gestire ordini e asset</td></tr><tr><td>Annunci e community</td><td>Seguire cambiamenti di regole, novità di prodotto e discussioni pubbliche</td></tr><tr><td>Supporto clienti</td><td>Inviare problemi relativi a conto, ordini e operazioni sui fondi</td></tr></tbody></table>"
+          "html": "<p>Usa il sito ufficiale per raggiungere applicazione, annunci, aiuto e community, e verifica domini e operatori. Nomi utente, avatar e posizioni di ricerca possono essere imitati e non sono prova sufficiente di identità.</p><table><thead><tr><th>Canale</th><th>Scopo</th></tr></thead><tbody><tr><td>Sito ufficiale</td><td>Informarsi su ELUNAVIX e verificare altri punti di ingresso ufficiali</td></tr><tr><td>Applicazione di trading</td><td>Consultare i mercati e gestire ordini e asset</td></tr><tr><td>Annunci e community</td><td>Seguire cambiamenti di regole, novità di prodotto e discussioni pubbliche</td></tr><tr><td>Supporto clienti</td><td>Inviare problemi relativi a conto, ordini e operazioni sui fondi</td></tr></tbody></table>"
         },
         {
           "title": "Evita le impersonificazioni",

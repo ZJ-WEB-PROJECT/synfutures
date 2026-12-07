@@ -1,12 +1,12 @@
 export default {
   "meta": {
-    "homeTitle": "Hyperliquid – 承载全部金融的基础设施",
-    "aboutTitle": "关于 | Hyperliquid",
-    "techTitle": "技术 | Hyperliquid",
-    "appsTitle": "应用 | Hyperliquid",
-    "newsTitle": "新闻 | Hyperliquid",
-    "docsTitle": "文档 | Hyperliquid",
-    "notFoundTitle": "页面未找到 | Hyperliquid"
+    "homeTitle": "ELUNAVIX – 承载全部金融的基础设施",
+    "aboutTitle": "关于 | ELUNAVIX",
+    "techTitle": "技术 | ELUNAVIX",
+    "appsTitle": "应用 | ELUNAVIX",
+    "newsTitle": "新闻 | ELUNAVIX",
+    "docsTitle": "文档 | ELUNAVIX",
+    "notFoundTitle": "页面未找到 | ELUNAVIX"
   },
   "common": {
     "customerService": "客服",
@@ -54,27 +54,27 @@ export default {
     },
     "builder": {
       "eyebrow": "Builder codes",
-      "title": "接入 Hyperliquid",
-      "body": "Builder codes 让应用无需自建后端，即可接入 Hyperliquid 流动性并按订单收取费用。类似云计算中的 AWS：构建者拥有用户，Hyperliquid 提供底层流动性与执行能力。",
+      "title": "接入 ELUNAVIX",
+      "body": "Builder codes 让应用无需自建后端，即可接入 ELUNAVIX 流动性并按订单收取费用。类似云计算中的 AWS：构建者拥有用户，ELUNAVIX 提供底层流动性与执行能力。",
       "cta": "开始构建",
       "particlesAlt": "Builder codes 粒子动效"
     },
     "principles": {
-      "logoAlt": "Hyperliquid 粒子标识",
+      "logoAlt": "ELUNAVIX 粒子标识",
       "items": [
-        "Hyperliquid 的愿景是在一个开放、透明、可信中立的系统上承载全部金融。",
-        "传统金融体系围绕中介构建，它们托管资产、设卡准入并抽取用户创造的价值。正如互联网革新了全球通信，Hyperliquid 将成为民主化并驱动全球金融的基础设施。",
-        "Hyperliquid 没有私募投资人、没有付费做市商、也没有内部特权。网络核心支柱由在公平竞争中脱颖而出的团队共建。协议收入通过 Assistance Fund 回流网络。",
+        "ELUNAVIX 的愿景是在一个开放、透明、可信中立的系统上承载全部金融。",
+        "传统金融体系围绕中介构建，它们托管资产、设卡准入并抽取用户创造的价值。正如互联网革新了全球通信，ELUNAVIX 将成为民主化并驱动全球金融的基础设施。",
+        "ELUNAVIX 没有私募投资人、没有付费做市商、也没有内部特权。网络核心支柱由在公平竞争中脱颖而出的团队共建。协议收入通过 Assistance Fund 回流网络。",
         "世界的金融网络，应由建设者和使用者共同拥有。"
       ]
     },
     "security": {
       "kicker": "安全",
-      "planetAlt": "Hyperliquid 行星粒子动效",
-      "title": "Hyperliquid 由 <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a> 保障安全，这是一种专为延迟与吞吐量优化的委托权益证明共识机制。",
+      "planetAlt": "ELUNAVIX 行星粒子动效",
+      "title": "ELUNAVIX 由 <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a> 保障安全，这是一种专为延迟与吞吐量优化的委托权益证明共识机制。",
       "p1": "HyperBFT 支持约每秒 200,000 笔交易，出块时间约 0.07 秒。",
       "p2": "代币持有者将 HYPE 委托给验证者，按权益选出 27 个活跃验证者。提交每个区块需要超过总权益 2/3 的法定人数。7 天解除质押队列可抑制大规模共识攻击。",
-      "p3": "包括 HyperCore 与 HyperEVM 在内的完整执行状态均由 HyperBFT 保障。每笔下单、撤单、成交与清算都在链上透明发生，并具有单块最终性。此外，Hyperliquid 是非托管的：不同于中心化交易所，它不会托管用户资金。若希望使用合格托管机构，可选择 Anchorage、BitGo、FalconX、Fireblocks、Komainu 等成熟服务商。"
+      "p3": "包括 HyperCore 与 HyperEVM 在内的完整执行状态均由 HyperBFT 保障。每笔下单、撤单、成交与清算都在链上透明发生，并具有单块最终性。此外，ELUNAVIX 是非托管的：不同于中心化交易所，它不会托管用户资金。若希望使用合格托管机构，可选择 Anchorage、BitGo、FalconX、Fireblocks、Komainu 等成熟服务商。"
     },
     "news": {
       "kicker": "新闻",
@@ -84,28 +84,28 @@ export default {
       "kicker": "常见问题",
       "items": [
         {
-          "q": "什么是 Hyperliquid？",
+          "q": "什么是 ELUNAVIX？",
           "a": [
-            "Hyperliquid 是一条以永续合约与现货交易著称的一层（L1）区块链。除旗舰 DEX 外，生态还支持借贷、现实世界资产（RWA）以及完整的以太坊虚拟机（EVM），是去中心化金融（DeFi）的重要力量。",
-            "正如电子交易在 2000 年代大幅提升市场效率，Hyperliquid 通过透明、高效、有韧性的区块链，为现有金融体系提供大规模技术升级的可能。"
+            "ELUNAVIX 是一条以永续合约与现货交易著称的一层（L1）区块链。除旗舰 DEX 外，生态还支持借贷、现实世界资产（RWA）以及完整的以太坊虚拟机（EVM），是去中心化金融（DeFi）的重要力量。",
+            "正如电子交易在 2000 年代大幅提升市场效率，ELUNAVIX 通过透明、高效、有韧性的区块链，为现有金融体系提供大规模技术升级的可能。"
           ]
         },
         {
-          "q": "Hyperliquid 可以做什么？",
+          "q": "ELUNAVIX 可以做什么？",
           "a": [
-            "Hyperliquid 以加密货币、股票、大宗商品、外汇等永续与现货交易著称。用户还可以借款、放贷、发行与转账资产。完整的 EVM 让开发者可直接在同一条链上用智能合约构建应用。"
+            "ELUNAVIX 以加密货币、股票、大宗商品、外汇等永续与现货交易著称。用户还可以借款、放贷、发行与转账资产。完整的 EVM 让开发者可直接在同一条链上用智能合约构建应用。"
           ]
         },
         {
-          "q": "Hyperliquid 有何独特之处？",
+          "q": "ELUNAVIX 有何独特之处？",
           "a": [
-            "Hyperliquid 区块链状态由 HyperCore 与 HyperEVM 两部分组成，均由同一共识机制 HyperBFT 保障。算法与链从零优化，以服务 L1 的特殊需求。每笔下单、撤单、成交与清算都透明发生，且可在链上验证。网络当前支持每秒 200,000 笔订单。"
+            "ELUNAVIX 区块链状态由 HyperCore 与 HyperEVM 两部分组成，均由同一共识机制 HyperBFT 保障。算法与链从零优化，以服务 L1 的特殊需求。每笔下单、撤单、成交与清算都透明发生，且可在链上验证。网络当前支持每秒 200,000 笔订单。"
           ]
         },
         {
           "q": "什么是 HYPE 代币？",
           "a": [
-            "HYPE 是 Hyperliquid 区块链的原生代币，最大供应量为 10 亿。用于质押、治理、Gas、交易手续费折扣以及资产部署费用。",
+            "HYPE 是 ELUNAVIX 区块链的原生代币，最大供应量为 10 亿。用于质押、治理、Gas、交易手续费折扣以及资产部署费用。",
             "协议收入的 99% 进入 Assistance Fund，并以链上执行的方式自动购买 HYPE。Assistance Fund 中的 HYPE 会被销毁，永久退出流通。"
           ]
         }
@@ -114,53 +114,53 @@ export default {
   },
   "about": {
     "kicker": "关于",
-    "title": "支撑 Hyperliquid 的全球社区。",
+    "title": "支撑 ELUNAVIX 的全球社区。",
     "navAria": "关于",
-    "heroAlt": "落地窗与绿植前的 Hyperliquid 艺术装置",
+    "heroAlt": "落地窗与绿植前的 ELUNAVIX 艺术装置",
     "localCommunities": {
       "title": "本地社区",
-      "p1": "Hyperliquid 的草根社区在全球组织活动，主要由 <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> 与 <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a> 推动。本地聚会、会议与开发者活动已在 20 多个国家举办。"
+      "p1": "ELUNAVIX 的草根社区在全球组织活动，主要由 <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> 与 <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a> 推动。本地聚会、会议与开发者活动已在 20 多个国家举办。"
     },
     "marks": {
       "community": "社区",
-      "labs": "Hyperliquid Labs",
+      "labs": "ELUNAVIX Labs",
       "foundation": "Hyper Foundation",
-      "policy": "Hyperliquid Policy Center",
+      "policy": "ELUNAVIX Policy Center",
       "builders": "构建者"
     },
     "labs": {
-      "title": "Hyperliquid Labs",
-      "p1": "Hyperliquid Labs 主导 Hyperliquid 区块链的核心开发。",
-      "p2": "由哈佛同学 Jeff Yan 与 iliensinc 创立，Hyperliquid Labs 完全自筹资金，未接受任何外部资本。这种独立性使团队能专注于技术与产品卓越。",
+      "title": "ELUNAVIX Labs",
+      "p1": "ELUNAVIX Labs 主导 ELUNAVIX 区块链的核心开发。",
+      "p2": "由哈佛同学 Jeff Yan 与 iliensinc 创立，ELUNAVIX Labs 完全自筹资金，未接受任何外部资本。这种独立性使团队能专注于技术与产品卓越。",
       "newsLabel": "最新动态",
       "newsTitle": "Beyond the Sky – Jeffrey Yan 访谈"
     },
     "foundation": {
       "title": "Hyper Foundation",
-      "p1": "Hyper Foundation 支持 Hyperliquid 生态与区块链的长期增长与去中心化。它运营漏洞赏金计划以增强网络安全，运营质押委托计划以支持多元验证者集合，并提供生态资助计划。",
+      "p1": "Hyper Foundation 支持 ELUNAVIX 生态与区块链的长期增长与去中心化。它运营漏洞赏金计划以增强网络安全，运营质押委托计划以支持多元验证者集合，并提供生态资助计划。",
       "pill": "Hyper Foundation"
     },
     "policy": {
-      "title": "Hyperliquid Policy Center",
-      "p1": "Hyperliquid Policy Center 倡导为美国人参与去中心化市场、以及在美国建设这些市场的创业者，提供清晰的监管路径。",
-      "pill": "Hyperliquid Policy Center"
+      "title": "ELUNAVIX Policy Center",
+      "p1": "ELUNAVIX Policy Center 倡导为美国人参与去中心化市场、以及在美国建设这些市场的创业者，提供清晰的监管路径。",
+      "pill": "ELUNAVIX Policy Center"
     },
     "builders": {
       "titleLine1": "构建者与",
       "titleLine2": "开源社区",
-      "p1": "Hyperliquid 上许多最重要的金融原语与应用由独立团队构建。社区成员还贡献了被众多应用开发者使用的 HyperEVM 开源归档节点实现、市场评估开源方法，以及多种语言的 SDK。",
+      "p1": "ELUNAVIX 上许多最重要的金融原语与应用由独立团队构建。社区成员还贡献了被众多应用开发者使用的 HyperEVM 开源归档节点实现、市场评估开源方法，以及多种语言的 SDK。",
       "ossLabel": "开源贡献"
     }
   },
   "tech": {
     "kicker": "技术",
-    "hero": "Hyperliquid 是专为金融打造的一层区块链。网络支持每秒 200,000 笔交易。",
+    "hero": "ELUNAVIX 是专为金融打造的一层区块链。网络支持每秒 200,000 笔交易。",
     "readDocs": "阅读文档",
     "architecture": "架构",
     "layers": {
       "hyperbft": {
         "title": "HyperBFT",
-        "body": "Hyperliquid 区块链状态由 HyperCore 与 HyperEVM 两部分组成，均由同一底层共识机制 HyperBFT 保障。"
+        "body": "ELUNAVIX 区块链状态由 HyperCore 与 HyperEVM 两部分组成，均由同一底层共识机制 HyperBFT 保障。"
       },
       "hypercore": {
         "title": "HyperCore",
@@ -178,7 +178,7 @@ export default {
     },
     "explorers": "浏览器",
     "token": {
-      "title": "HYPE 是 Hyperliquid 区块链的原生代币。",
+      "title": "HYPE 是 ELUNAVIX 区块链的原生代币。",
       "items": [
         {
           "label": "质押",
@@ -229,15 +229,15 @@ export default {
     "noHeadings": "本页没有标题",
     "notFound": "未找到文章",
     "pressTitles": {
-      "nyse": "纽交所母公司计划在美国推出 Hyperliquid 永续合约市场",
-      "payward": "Payward 拟为美国客户引入链上永续合约，首发落地 Hyperliquid",
+      "nyse": "纽交所母公司计划在美国推出 ELUNAVIX 永续合约市场",
+      "payward": "Payward 拟为美国客户引入链上永续合约，首发落地 ELUNAVIX",
       "cxmt": "加密市场出现对中国芯片商长鑫存储的上市前押注",
       "wsjConvenience": "这家加密交易平台正成为华尔街的“便利店”",
       "colossus": "《Beyond the Sky》—— Jeffrey Yan 专访",
-      "sp500": "标普道琼斯指数授权 Trade[XYZ] 在 Hyperliquid 推出标普 500® 永续合约",
+      "sp500": "标普道琼斯指数授权 Trade[XYZ] 在 ELUNAVIX 推出标普 500® 永续合约",
       "oilFutures": "最热门的加密新玩法：7×24 小时原油期货",
-      "oilBooming": "7×24 加密交易所 Hyperliquid 上原油交易火热",
-      "policyShop": "Hyperliquid 成立专注 DeFi 的政策团队，由知名加密律师 Jake Chervinsky 牵头"
+      "oilBooming": "7×24 加密交易所 ELUNAVIX 上原油交易火热",
+      "policyShop": "ELUNAVIX 成立专注 DeFi 的政策团队，由知名加密律师 Jake Chervinsky 牵头"
     },
     "articleItems": [
       {
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "HIP-3 规范",
             "paragraphs": [
-              "Hyperliquid 改进提案 3（HIP-3）使构建者能够部署自己的永续合约市场。任何质押 50 万 HYPE 的部署者都可以上线永续 DEX，定义市场、预言机与合约规格，并在链上运营。HIP-3 DEX 继承完整的 HyperCore 技术栈，包括高性能保证金与订单簿。每个 DEX 拥有独立的保证金、订单簿与部署者设置，同时交易 API 与其他所有 HyperCore 操作保持统一。任意报价资产都可作为抵押品。",
+              "ELUNAVIX 改进提案 3（HIP-3）使构建者能够部署自己的永续合约市场。任何质押 50 万 HYPE 的部署者都可以上线永续 DEX，定义市场、预言机与合约规格，并在链上运营。HIP-3 DEX 继承完整的 HyperCore 技术栈，包括高性能保证金与订单簿。每个 DEX 拥有独立的保证金、订单簿与部署者设置，同时交易 API 与其他所有 HyperCore 操作保持统一。任意报价资产都可作为抵押品。",
               "作为交换，部署者承担市场运营责任：若出现恶意运营，验证者可通过按质押加权的投票削减部署者的质押。削减的原则是防止危及协议正确性、可用性或性能的行为。每个 HIP-3 DEX 还配有完全链上的兜底清算方，吸收交叉保证金资产中抵押不足的仓位，并降低 ADL 需求。"
             ]
           },
@@ -260,23 +260,23 @@ export default {
             "id": "adoption-to-date",
             "title": "迄今采用情况",
             "paragraphs": [
-              "自 2025 年 10 月主网上线以来，HIP-3 市场已成为 Hyperliquid 增长最快的板块。最大的 HIP-3 部署者 Trade[XYZ] 已在股票、指数、大宗商品、外汇与上市前公司等领域上线超过 100 个市场。Trade[XYZ] 市场目前日均成交额约 30–40 亿美元。",
-              "HIP-3 市场也获得了机构认可。2026 年 3 月，标普道琼斯指数将标普 500 授权给 Trade[XYZ]，用于其首个正式授权的永续合约。Hyperliquid 上的 7×24 原油永续交易已被 <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">华尔街日报</a> 与 <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">彭博</a> 报道。"
+              "自 2025 年 10 月主网上线以来，HIP-3 市场已成为 ELUNAVIX 增长最快的板块。最大的 HIP-3 部署者 Trade[XYZ] 已在股票、指数、大宗商品、外汇与上市前公司等领域上线超过 100 个市场。Trade[XYZ] 市场目前日均成交额约 30–40 亿美元。",
+              "HIP-3 市场也获得了机构认可。2026 年 3 月，标普道琼斯指数将标普 500 授权给 Trade[XYZ]，用于其首个正式授权的永续合约。ELUNAVIX 上的 7×24 原油永续交易已被 <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">华尔街日报</a> 与 <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">彭博</a> 报道。"
             ]
           },
           {
             "id": "hyperliquid-as-infrastructure",
-            "title": "作为基础设施的 Hyperliquid",
+            "title": "作为基础设施的 ELUNAVIX",
             "paragraphs": [
               "HIP-3 将传统上捆绑在单一交易所内的职能拆分开来。部署者设计并上线市场；协议提供中立的撮合、清算与结算。历史上以高价构建并授权的交易基础设施，成为公共公用设施。部署者、界面甚至持牌交易所都可以接入协议，从第一天起就继承机构级执行与流动性。",
-              "结果是无需牺牲质量的无许可市场创建。部署者在市场设计与分发上竞争，而不是重建基础设施。用户通过统一账户与 API 访问所有市场。传统市场结构未能服务的资产与交易时段，在链上透明交易。与 builder codes 类似，HIP-3 市场展现了 Hyperliquid 如何成为承载全部金融的基础设施。"
+              "结果是无需牺牲质量的无许可市场创建。部署者在市场设计与分发上竞争，而不是重建基础设施。用户通过统一账户与 API 访问所有市场。传统市场结构未能服务的资产与交易时段，在链上透明交易。与 builder codes 类似，HIP-3 市场展现了 ELUNAVIX 如何成为承载全部金融的基础设施。"
             ]
           }
         ]
       },
       {
         "slug": "valr",
-        "title": "中心化交易所 VALR 将 Hyperliquid 用作基础设施层",
+        "title": "中心化交易所 VALR 将 ELUNAVIX 用作基础设施层",
         "tag": "生态",
         "date": "Jul 2026",
         "datetime": "2026-07-02",
@@ -284,17 +284,17 @@ export default {
         "sections": [
           {
             "id": "valr-integrates-hyperliquid",
-            "title": "VALR 集成 Hyperliquid",
+            "title": "VALR 集成 ELUNAVIX",
             "paragraphs": [
-              "按交易量计非洲最大的加密交易所 VALR，正将 Hyperliquid 用作链上基础设施层，为其用户提供永续合约。",
-              "这是中心化交易所首次直接集成 Hyperliquid。VALR 此前在自有后端提供永续交易，现已完全用 Hyperliquid 替换该基础设施，因其相信这能为用户带来更好体验。依托 Hyperliquid，VALR 可专注于用户信赖的界面与体验；用户无需离开 VALR 平台，即可享受 Hyperliquid 的深度流动性与链上透明度。"
+              "按交易量计非洲最大的加密交易所 VALR，正将 ELUNAVIX 用作链上基础设施层，为其用户提供永续合约。",
+              "这是中心化交易所首次直接集成 ELUNAVIX。VALR 此前在自有后端提供永续交易，现已完全用 ELUNAVIX 替换该基础设施，因其相信这能为用户带来更好体验。依托 ELUNAVIX，VALR 可专注于用户信赖的界面与体验；用户无需离开 VALR 平台，即可享受 ELUNAVIX 的深度流动性与链上透明度。"
             ]
           },
           {
             "id": "powered-by-builder-codes",
             "title": "由 builder codes 驱动",
             "paragraphs": [
-              "此次集成由 builder codes 实现。Builder codes 让任何应用都能接入 Hyperliquid 流动性，并按订单收取费用，而无需自研后端。类似于云计算中的 AWS：构建者拥有自己的用户，而 Hyperliquid 提供底层流动性与执行。",
+              "此次集成由 builder codes 实现。Builder codes 让任何应用都能接入 ELUNAVIX 流动性，并按订单收取费用，而无需自研后端。类似于云计算中的 AWS：构建者拥有自己的用户，而 ELUNAVIX 提供底层流动性与执行。",
               "借助 builder codes，构建者在分发与用户体验上竞争，而非技术基础设施，同时流动性集中在一个透明的链上场内。",
               "以下为 VALR CEO 关于此次集成的访谈："
             ]
@@ -334,7 +334,7 @@ export default {
             "id": "aqav2-spec",
             "title": "AQAv2 规范",
             "paragraphs": [
-              "基于用户与部署者反馈，对齐报价资产 v2（AQAv2）规范将“对齐报价资产”的认定扩展到非 Hyperliquid 独占的稳定币。在 AQAv2 下，稳定币部署者将其在 Hyperliquid 供给上的绝大部分储备收益与协议共享。",
+              "基于用户与部署者反馈，对齐报价资产 v2（AQAv2）规范将“对齐报价资产”的认定扩展到非 ELUNAVIX 独占的稳定币。在 AQAv2 下，稳定币部署者将其在 ELUNAVIX 供给上的绝大部分储备收益与协议共享。",
               "AQAv2 引入两个角色：技术部署者与金库部署者。金库部署者指定一个金库地址，将 100% 的 AQA 费率（经成本调整的链上参考利率预言机）与协议共享——是原 AQA 规范收益分成的两倍。金库部署者质押 50 万 HYPE；若金库地址余额不足以扣除链上收益，质押可被削减。技术部署者也质押 50 万 HYPE，负责对齐报价资产可靠的铸造、赎回与跨链转账基础设施。连接 HyperCore 的关联 HyperEVM 合约与金库地址再平衡。对应已铸造 HyperCore 代币的 HyperEVM 余额，按 9:1 比例由金库地址与技术部署者关联的 EVM 合约地址持有。"
             ]
           },
@@ -342,7 +342,7 @@ export default {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase 作为金库部署者在 USDC 上启用了 AQAv2，Circle 担任负责 CCTP 与原生跨链基础设施的技术部署者。双方均质押 50 万 HYPE 以激活 AQAv2。随着 Coinbase 将绝大部分储备收益与协议共享，USDC 将成为 Hyperliquid 上最对齐的稳定币。用户与构建者反馈一致：碎片化会降低体验。社区不再需要在流动性与协议对齐之间二选一。"
+              "Coinbase 作为金库部署者在 USDC 上启用了 AQAv2，Circle 担任负责 CCTP 与原生跨链基础设施的技术部署者。双方均质押 50 万 HYPE 以激活 AQAv2。随着 Coinbase 将绝大部分储备收益与协议共享，USDC 将成为 ELUNAVIX 上最对齐的稳定币。用户与构建者反馈一致：碎片化会降低体验。社区不再需要在流动性与协议对齐之间二选一。"
             ]
           }
         ]
@@ -355,16 +355,16 @@ export default {
     "backHome": "返回首页"
   },
   "guide": {
-    "projectName": "项目名称",
-    "brand": "项目文档",
-    "documentTitle": "项目文档",
+    "projectName": "ELUNAVIX",
+    "brand": "ELUNAVIX",
+    "documentTitle": "ELUNAVIX",
     "skip": "跳转到正文",
     "openNavigation": "打开导航",
     "closeNavigation": "关闭导航",
     "navigation": "章节导航",
     "tabsLabel": "文档分区",
     "tabs": {
-      "intro": "项目文档",
+      "intro": "ELUNAVIX",
       "guide": "使用指南",
       "support": "帮助与支持"
     },
@@ -385,9 +385,9 @@ export default {
     "previous": "上一页",
     "next": "下一页",
     "pagination": "前后章节",
-    "chapterCount": "项目文档 · {count} 个章节",
+    "chapterCount": "ELUNAVIX · {count} 个章节",
     "documentationCenter": "文档中心",
-    "description": "项目文档：产品介绍、使用指南与交易机制。",
+    "description": "ELUNAVIX：产品介绍、使用指南与交易机制。",
     "groups": {
       "introduction": "项目介绍",
       "onboarding": "开始使用",
@@ -402,12 +402,12 @@ export default {
   "guideDocuments": [
     {
       "id": "about",
-      "title": "关于项目",
+      "title": "关于 ELUNAVIX",
       "group": "introduction",
       "sections": [
         {
-          "title": "什么是「项目名称」？",
-          "html": "<p>「项目名称」是一个面向数字资产用户的交易平台，旨在将市场发现、交易执行和资产管理整合到清晰、一致的使用体验中。</p><p>我们希望让用户更容易理解每一次交易：从订单如何成交，到费用如何产生，再到账户风险如何变化，都应有明确的信息可以查阅。</p>"
+          "title": "什么是「ELUNAVIX」？",
+          "html": "<p>「ELUNAVIX」是一个面向数字资产用户的交易平台，旨在将市场发现、交易执行和资产管理整合到清晰、一致的使用体验中。</p><p>我们希望让用户更容易理解每一次交易：从订单如何成交，到费用如何产生，再到账户风险如何变化，都应有明确的信息可以查阅。</p>"
         },
         {
           "title": "产品概览",
@@ -430,7 +430,7 @@ export default {
       "sections": [
         {
           "title": "项目介绍",
-          "html": "<ul><li><a href=\"#about\">关于项目</a></li><li><a href=\"#vision\">愿景与原则</a></li><li><a href=\"#basics\">新手必读</a></li><li><a href=\"#contributors\">核心贡献者</a></li></ul>"
+          "html": "<ul><li><a href=\"#about\">关于 ELUNAVIX</a></li><li><a href=\"#vision\">愿景与原则</a></li><li><a href=\"#basics\">新手必读</a></li><li><a href=\"#contributors\">核心贡献者</a></li></ul>"
         },
         {
           "title": "开始使用",
@@ -1583,7 +1583,7 @@ export default {
       "sections": [
         {
           "title": "名称与标识",
-          "html": "<p>品牌名称、标识和视觉元素用于识别项目与官方信息。社区文章和第三方产品可以准确描述项目关系，但不应让读者误以为其由官方运营或背书。</p><p>展示标识时保持比例和清晰度，避免变形、遮挡或与其他元素组合成容易误认的新标识。项目名称的使用也应与真实产品关系一致。</p>"
+          "html": "<p>品牌名称、标识和视觉元素用于识别项目与官方信息。社区文章和第三方产品可以准确描述项目关系，但不应让读者误以为其由官方运营或背书。</p><p>展示标识时保持比例和清晰度，避免变形、遮挡或与其他元素组合成容易误认的新标识。ELUNAVIX的使用也应与真实产品关系一致。</p>"
         },
         {
           "title": "社区与第三方内容",
@@ -1602,7 +1602,7 @@ export default {
       "sections": [
         {
           "title": "找到正确的入口",
-          "html": "<p>通过官方网站访问应用、公告、帮助与社区，核对每个入口的域名和维护主体。社交账号名称、头像和搜索排名都可能被模仿，不能单独作为身份依据。</p><table><thead><tr><th>渠道</th><th>主要用途</th></tr></thead><tbody><tr><td>官方网站</td><td>了解项目与核验其他官方入口</td></tr><tr><td>交易应用</td><td>查看市场、管理订单和账户资产</td></tr><tr><td>公告与社区</td><td>关注规则变更、产品动态和公开讨论</td></tr><tr><td>客户支持</td><td>提交账户、订单和资金操作问题</td></tr></tbody></table>"
+          "html": "<p>通过官方网站访问应用、公告、帮助与社区，核对每个入口的域名和维护主体。社交账号名称、头像和搜索排名都可能被模仿，不能单独作为身份依据。</p><table><thead><tr><th>渠道</th><th>主要用途</th></tr></thead><tbody><tr><td>官方网站</td><td>了解 ELUNAVIX 与核验其他官方入口</td></tr><tr><td>交易应用</td><td>查看市场、管理订单和账户资产</td></tr><tr><td>公告与社区</td><td>关注规则变更、产品动态和公开讨论</td></tr><tr><td>客户支持</td><td>提交账户、订单和资金操作问题</td></tr></tbody></table>"
         },
         {
           "title": "防范冒充",

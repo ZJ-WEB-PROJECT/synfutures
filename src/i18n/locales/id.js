@@ -1,12 +1,12 @@
 export default {
   "meta": {
-    "homeTitle": "Hyperliquid – Infrastruktur untuk Menampung Semua Keuangan",
-    "aboutTitle": "Tentang | Hyperliquid",
-    "techTitle": "Teknologi | Hyperliquid",
-    "appsTitle": "Aplikasi | Hyperliquid",
-    "newsTitle": "Berita | Hyperliquid",
-    "docsTitle": "Dokumentasi | Hyperliquid",
-    "notFoundTitle": "Halaman Tidak Ditemukan | Hyperliquid"
+    "homeTitle": "ELUNAVIX – Infrastruktur untuk Menampung Semua Keuangan",
+    "aboutTitle": "Tentang | ELUNAVIX",
+    "techTitle": "Teknologi | ELUNAVIX",
+    "appsTitle": "Aplikasi | ELUNAVIX",
+    "newsTitle": "Berita | ELUNAVIX",
+    "docsTitle": "Dokumentasi | ELUNAVIX",
+    "notFoundTitle": "Halaman Tidak Ditemukan | ELUNAVIX"
   },
   "common": {
     "customerService": "Layanan pelanggan",
@@ -54,27 +54,27 @@ export default {
     },
     "builder": {
       "eyebrow": "Builder codes",
-      "title": "Integrasikan Hyperliquid",
-      "body": "Builder codes memungkinkan pembangun mengakses likuiditas Hyperliquid dan memungut biaya per order tanpa membangun backend. Mirip AWS untuk infrastruktur cloud: builder memiliki penggunanya, sementara Hyperliquid menyediakan likuiditas dan eksekusi.",
+      "title": "Integrasikan ELUNAVIX",
+      "body": "Builder codes memungkinkan pembangun mengakses likuiditas ELUNAVIX dan memungut biaya per order tanpa membangun backend. Mirip AWS untuk infrastruktur cloud: builder memiliki penggunanya, sementara ELUNAVIX menyediakan likuiditas dan eksekusi.",
       "cta": "Mulai membangun",
       "particlesAlt": "Partikel builder codes"
     },
     "principles": {
-      "logoAlt": "Logo partikel Hyperliquid",
+      "logoAlt": "Logo partikel ELUNAVIX",
       "items": [
-        "Visi Hyperliquid adalah menampung seluruh keuangan dalam satu sistem yang terbuka, transparan, dan netral secara kredibel.",
-        "Sistem keuangan lama dibangun di sekitar perantara yang menahan kustodi, membatasi akses, dan mengambil nilai yang diciptakan pengguna. Seperti internet merevolusi komunikasi global, Hyperliquid adalah infrastruktur yang akan mendemokratisasi dan menggerakkan keuangan global.",
-        "Hyperliquid dibangun tanpa investor swasta, tanpa market maker berbayar, dan tanpa insider. Pilar inti jaringan dibangun oleh tim yang naik ke puncak lewat kompetisi yang adil. Pendapatan protokol mengalir kembali ke jaringan melalui Assistance Fund.",
+        "Visi ELUNAVIX adalah menampung seluruh keuangan dalam satu sistem yang terbuka, transparan, dan netral secara kredibel.",
+        "Sistem keuangan lama dibangun di sekitar perantara yang menahan kustodi, membatasi akses, dan mengambil nilai yang diciptakan pengguna. Seperti internet merevolusi komunikasi global, ELUNAVIX adalah infrastruktur yang akan mendemokratisasi dan menggerakkan keuangan global.",
+        "ELUNAVIX dibangun tanpa investor swasta, tanpa market maker berbayar, dan tanpa insider. Pilar inti jaringan dibangun oleh tim yang naik ke puncak lewat kompetisi yang adil. Pendapatan protokol mengalir kembali ke jaringan melalui Assistance Fund.",
         "Jaringan keuangan dunia seharusnya dimiliki oleh mereka yang membangun dan menggunakannya."
       ]
     },
     "security": {
       "kicker": "Keamanan",
-      "planetAlt": "Partikel planet Hyperliquid",
-      "title": "Hyperliquid diamankan oleh <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>, mekanisme konsensus delegated proof-of-stake yang dioptimalkan khusus untuk latensi dan throughput.",
+      "planetAlt": "Partikel planet ELUNAVIX",
+      "title": "ELUNAVIX diamankan oleh <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>, mekanisme konsensus delegated proof-of-stake yang dioptimalkan khusus untuk latensi dan throughput.",
       "p1": "HyperBFT mendukung ~200.000 transaksi per detik dengan waktu blok 0,07 detik.",
       "p2": "Pemegang token mendelegasikan HYPE ke validator, dan 27 validator aktif dipilih berdasarkan stake. Kuorum lebih dari 2/3 total stake diperlukan untuk mengunci setiap blok. Antrian unstaking 7 hari mencegah serangan konsensus skala besar.",
-      "p3": "Seluruh state eksekusi, termasuk HyperCore dan HyperEVM, diamankan oleh HyperBFT. Setiap order, cancel, trade, dan liquidation terjadi onchain secara transparan dengan finalitas satu blok. Selain itu Hyperliquid bersifat non-kustodial: tidak seperti bursa terpusat, ia tidak menyimpan dana pengguna. Mereka yang ingin menggunakan kustodian berkualifikasi dapat memilih Anchorage, BitGo, FalconX, Fireblocks, dan Komainu."
+      "p3": "Seluruh state eksekusi, termasuk HyperCore dan HyperEVM, diamankan oleh HyperBFT. Setiap order, cancel, trade, dan liquidation terjadi onchain secara transparan dengan finalitas satu blok. Selain itu ELUNAVIX bersifat non-kustodial: tidak seperti bursa terpusat, ia tidak menyimpan dana pengguna. Mereka yang ingin menggunakan kustodian berkualifikasi dapat memilih Anchorage, BitGo, FalconX, Fireblocks, dan Komainu."
     },
     "news": {
       "kicker": "Berita",
@@ -84,28 +84,28 @@ export default {
       "kicker": "FAQ",
       "items": [
         {
-          "q": "Apa itu Hyperliquid?",
+          "q": "Apa itu ELUNAVIX?",
           "a": [
-            "Hyperliquid adalah blockchain layer one (L1) yang dikenal dengan perpetual futures dan spot trading. Selain platform DEX andalannya, ekosistem mendukung pinjam-meminjam, real world assets (RWA), dan Ethereum Virtual Machine (EVM) penuh, menjadikannya kekuatan utama di decentralized finance (DeFi).",
-            "Seperti perdagangan elektronik meningkatkan pasar di era 2000-an, Hyperliquid menawarkan peluang peningkatan teknis besar bagi sistem keuangan melalui blockchain yang transparan, efisien, dan tangguh."
+            "ELUNAVIX adalah blockchain layer one (L1) yang dikenal dengan perpetual futures dan spot trading. Selain platform DEX andalannya, ekosistem mendukung pinjam-meminjam, real world assets (RWA), dan Ethereum Virtual Machine (EVM) penuh, menjadikannya kekuatan utama di decentralized finance (DeFi).",
+            "Seperti perdagangan elektronik meningkatkan pasar di era 2000-an, ELUNAVIX menawarkan peluang peningkatan teknis besar bagi sistem keuangan melalui blockchain yang transparan, efisien, dan tangguh."
           ]
         },
         {
-          "q": "Untuk apa Hyperliquid digunakan?",
+          "q": "Untuk apa ELUNAVIX digunakan?",
           "a": [
-            "Hyperliquid dikenal dengan perpetual futures dan spot trading kripto, ekuitas, komoditas, FX, dan lainnya. Pengguna juga dapat meminjam, meminjamkan, menerbitkan, dan mengirim aset. EVM penuh memungkinkan developer membangun aplikasi di chain yang sama dengan smart contract."
+            "ELUNAVIX dikenal dengan perpetual futures dan spot trading kripto, ekuitas, komoditas, FX, dan lainnya. Pengguna juga dapat meminjam, meminjamkan, menerbitkan, dan mengirim aset. EVM penuh memungkinkan developer membangun aplikasi di chain yang sama dengan smart contract."
           ]
         },
         {
-          "q": "Apa yang membuat Hyperliquid unik?",
+          "q": "Apa yang membuat ELUNAVIX unik?",
           "a": [
-            "State blockchain Hyperliquid terdiri dari dua komponen, HyperCore dan HyperEVM. Keduanya diamankan oleh mekanisme konsensus yang sama, HyperBFT. Algoritma dan blockchain dioptimalkan dari dasar untuk kebutuhan L1. Setiap order, cancel, trade, dan liquidation terjadi secara transparan dan dapat diverifikasi onchain. Jaringan saat ini mendukung 200.000 order per detik."
+            "State blockchain ELUNAVIX terdiri dari dua komponen, HyperCore dan HyperEVM. Keduanya diamankan oleh mekanisme konsensus yang sama, HyperBFT. Algoritma dan blockchain dioptimalkan dari dasar untuk kebutuhan L1. Setiap order, cancel, trade, dan liquidation terjadi secara transparan dan dapat diverifikasi onchain. Jaringan saat ini mendukung 200.000 order per detik."
           ]
         },
         {
           "q": "Apa itu token HYPE?",
           "a": [
-            "HYPE adalah token native blockchain Hyperliquid dengan pasokan maksimum 1 miliar. Digunakan untuk staking, governance, biaya gas, diskon biaya trading, dan biaya deployment aset.",
+            "HYPE adalah token native blockchain ELUNAVIX dengan pasokan maksimum 1 miliar. Digunakan untuk staking, governance, biaya gas, diskon biaya trading, dan biaya deployment aset.",
             "99% pendapatan protokol diarahkan ke Assistance Fund, yang membeli HYPE secara otomatis sebagai bagian dari eksekusi blockchain. HYPE di Assistance Fund dibakar, menghapusnya secara permanen dari pasokan."
           ]
         }
@@ -114,53 +114,53 @@ export default {
   },
   "about": {
     "kicker": "Tentang",
-    "title": "Komunitas global di balik Hyperliquid.",
+    "title": "Komunitas global di balik ELUNAVIX.",
     "navAria": "Tentang",
-    "heroAlt": "Karya seni Hyperliquid di depan jendela besar dan tanaman hijau",
+    "heroAlt": "Karya seni ELUNAVIX di depan jendela besar dan tanaman hijau",
     "localCommunities": {
       "title": "Komunitas lokal",
-      "p1": "Komunitas akar rumput Hyperliquid mengorganisasi acara di seluruh dunia, terutama dipimpin oleh <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> dan <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>. Meetup lokal, konferensi, dan pertemuan developer telah berlangsung di 20+ negara."
+      "p1": "Komunitas akar rumput ELUNAVIX mengorganisasi acara di seluruh dunia, terutama dipimpin oleh <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> dan <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>. Meetup lokal, konferensi, dan pertemuan developer telah berlangsung di 20+ negara."
     },
     "marks": {
       "community": "Komunitas",
-      "labs": "Hyperliquid Labs",
+      "labs": "ELUNAVIX Labs",
       "foundation": "Hyper Foundation",
-      "policy": "Hyperliquid Policy Center",
+      "policy": "ELUNAVIX Policy Center",
       "builders": "Builder"
     },
     "labs": {
-      "title": "Hyperliquid Labs",
-      "p1": "Hyperliquid Labs memimpin pengembangan inti blockchain Hyperliquid.",
-      "p2": "Didirikan oleh teman sekelas Harvard Jeff Yan dan iliensinc, Hyperliquid Labs sepenuhnya mandiri dan tidak menerima modal eksternal. Independensi ini memungkinkan tim fokus pada keunggulan teknis dan produk.",
+      "title": "ELUNAVIX Labs",
+      "p1": "ELUNAVIX Labs memimpin pengembangan inti blockchain ELUNAVIX.",
+      "p2": "Didirikan oleh teman sekelas Harvard Jeff Yan dan iliensinc, ELUNAVIX Labs sepenuhnya mandiri dan tidak menerima modal eksternal. Independensi ini memungkinkan tim fokus pada keunggulan teknis dan produk.",
       "newsLabel": "Berita terbaru",
       "newsTitle": "Beyond the Sky – Wawancara dengan Jeffrey Yan"
     },
     "foundation": {
       "title": "Hyper Foundation",
-      "p1": "Hyper Foundation mendukung pertumbuhan jangka panjang dan desentralisasi ekosistem serta blockchain Hyperliquid. Ia menjalankan program bug bounty untuk keamanan jaringan, program delegasi staking untuk set validator yang beragam, dan program hibah ekosistem.",
+      "p1": "Hyper Foundation mendukung pertumbuhan jangka panjang dan desentralisasi ekosistem serta blockchain ELUNAVIX. Ia menjalankan program bug bounty untuk keamanan jaringan, program delegasi staking untuk set validator yang beragam, dan program hibah ekosistem.",
       "pill": "Hyper Foundation"
     },
     "policy": {
-      "title": "Hyperliquid Policy Center",
-      "p1": "Hyperliquid Policy Center menganjurkan jalur regulasi yang jelas agar orang Amerika dapat mengakses pasar terdesentralisasi, dan agar wirausahawan yang membangun pasar tersebut dapat melakukannya di Amerika Serikat.",
-      "pill": "Hyperliquid Policy Center"
+      "title": "ELUNAVIX Policy Center",
+      "p1": "ELUNAVIX Policy Center menganjurkan jalur regulasi yang jelas agar orang Amerika dapat mengakses pasar terdesentralisasi, dan agar wirausahawan yang membangun pasar tersebut dapat melakukannya di Amerika Serikat.",
+      "pill": "ELUNAVIX Policy Center"
     },
     "builders": {
       "titleLine1": "Builder dan",
       "titleLine2": "komunitas open-source",
-      "p1": "Banyak primitif keuangan dan aplikasi terpenting di Hyperliquid dibangun oleh tim independen. Anggota komunitas juga berkontribusi implementasi archive node open source untuk HyperEVM yang dipakai banyak developer aplikasi, metodologi open source untuk penilaian pasar, serta SDK dalam berbagai bahasa.",
+      "p1": "Banyak primitif keuangan dan aplikasi terpenting di ELUNAVIX dibangun oleh tim independen. Anggota komunitas juga berkontribusi implementasi archive node open source untuk HyperEVM yang dipakai banyak developer aplikasi, metodologi open source untuk penilaian pasar, serta SDK dalam berbagai bahasa.",
       "ossLabel": "Kontribusi open-source"
     }
   },
   "tech": {
     "kicker": "Teknologi",
-    "hero": "Hyperliquid adalah blockchain layer one yang dirancang khusus untuk keuangan. Jaringan mendukung 200.000 transaksi per detik.",
+    "hero": "ELUNAVIX adalah blockchain layer one yang dirancang khusus untuk keuangan. Jaringan mendukung 200.000 transaksi per detik.",
     "readDocs": "Baca dokumentasi",
     "architecture": "Arsitektur",
     "layers": {
       "hyperbft": {
         "title": "HyperBFT",
-        "body": "State blockchain Hyperliquid terdiri dari dua komponen, HyperCore dan HyperEVM, keduanya diamankan oleh mekanisme konsensus yang sama, HyperBFT."
+        "body": "State blockchain ELUNAVIX terdiri dari dua komponen, HyperCore dan HyperEVM, keduanya diamankan oleh mekanisme konsensus yang sama, HyperBFT."
       },
       "hypercore": {
         "title": "HyperCore",
@@ -178,7 +178,7 @@ export default {
     },
     "explorers": "Explorer",
     "token": {
-      "title": "HYPE adalah token native blockchain Hyperliquid.",
+      "title": "HYPE adalah token native blockchain ELUNAVIX.",
       "items": [
         {
           "label": "Staking",
@@ -229,15 +229,15 @@ export default {
     "noHeadings": "Tidak ada heading di halaman",
     "notFound": "Artikel tidak ditemukan",
     "pressTitles": {
-      "nyse": "Pemilik NYSE merencanakan pasar perpetuals Hyperliquid di AS",
-      "payward": "Payward berniat membawa futures perpetual onchain ke klien AS, dimulai di Hyperliquid",
+      "nyse": "Pemilik NYSE merencanakan pasar perpetuals ELUNAVIX di AS",
+      "payward": "Payward berniat membawa futures perpetual onchain ke klien AS, dimulai di ELUNAVIX",
       "cxmt": "Pasar kripto menawarkan taruhan pra-IPO pada pembuat chip China CXMT",
       "wsjConvenience": "Platform trading kripto ini muncul sebagai convenience store Wall Street",
       "colossus": "Beyond the Sky – Wawancara dengan Jeffrey Yan",
-      "sp500": "S&P Dow Jones Indices melisensikan S&P 500® ke Trade[XYZ] untuk kontrak perpetual di Hyperliquid",
+      "sp500": "S&P Dow Jones Indices melisensikan S&P 500® ke Trade[XYZ] untuk kontrak perpetual di ELUNAVIX",
       "oilFutures": "Trade kripto terpanas: futures minyak 24/7",
-      "oilBooming": "Perdagangan minyak booming di bursa kripto 24/7 Hyperliquid",
-      "policyShop": "Hyperliquid meluncurkan tim kebijakan DeFi yang dipimpin pengacara kripto Jake Chervinsky"
+      "oilBooming": "Perdagangan minyak booming di bursa kripto 24/7 ELUNAVIX",
+      "policyShop": "ELUNAVIX meluncurkan tim kebijakan DeFi yang dipimpin pengacara kripto Jake Chervinsky"
     },
     "articleItems": [
       {
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "Spesifikasi HIP-3",
             "paragraphs": [
-              "Hyperliquid Improvement Proposal 3 (HIP-3) memungkinkan builder men-deploy pasar perpetual mereka sendiri. Deployer mana pun yang men-stake 500k HYPE dapat men-deploy perp DEX, menentukan pasar, oracle, dan spesifikasi kontrak, serta mengoperasikannya onchain. DEX HIP-3 mewarisi seluruh stack HyperCore, termasuk margin dan order book berperforma tinggi. Setiap DEX memiliki margin, order book, dan pengaturan deployer yang independen, sementara API trading tetap terpadu dengan semua aksi HyperCore lainnya. Aset quote apa pun dapat menjadi jaminan.",
+              "ELUNAVIX Improvement Proposal 3 (HIP-3) memungkinkan builder men-deploy pasar perpetual mereka sendiri. Deployer mana pun yang men-stake 500k HYPE dapat men-deploy perp DEX, menentukan pasar, oracle, dan spesifikasi kontrak, serta mengoperasikannya onchain. DEX HIP-3 mewarisi seluruh stack HyperCore, termasuk margin dan order book berperforma tinggi. Setiap DEX memiliki margin, order book, dan pengaturan deployer yang independen, sementara API trading tetap terpadu dengan semua aksi HyperCore lainnya. Aset quote apa pun dapat menjadi jaminan.",
               "Sebagai imbalannya, deployer bertanggung jawab atas operasi pasar: jika terjadi operasi berbahaya, validator dapat melakukan slash stake deployer melalui pemungutan suara berbobot stake. Prinsipnya adalah mencegah perilaku yang membahayakan kebenaran, uptime, atau kinerja protokol. Setiap DEX HIP-3 juga didukung liquidator backstop sepenuhnya onchain yang menyerap posisi undercollateralized pada aset cross-margin dan mengurangi kebutuhan ADL."
             ]
           },
@@ -260,23 +260,23 @@ export default {
             "id": "adoption-to-date",
             "title": "Adopsi hingga kini",
             "paragraphs": [
-              "Sejak peluncuran mainnet Oktober 2025, pasar HIP-3 menjadi segmen dengan pertumbuhan tercepat di Hyperliquid. Trade[XYZ], deployer HIP-3 terbesar, telah listing lebih dari 100 pasar di ekuitas, indeks, komoditas, FX, dan perusahaan pra-IPO. Pasar Trade[XYZ] kini rata-rata ~$3–4B volume 24 jam.",
-              "Pasar HIP-3 juga mendapat pengakuan institusional. Pada Maret 2026, S&P Dow Jones Indices melisensikan S&P 500 kepada Trade[XYZ] untuk kontrak perpetual berlisensi resmi pertamanya. Perdagangan oil perps 24/7 di Hyperliquid diliput <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> dan <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+              "Sejak peluncuran mainnet Oktober 2025, pasar HIP-3 menjadi segmen dengan pertumbuhan tercepat di ELUNAVIX. Trade[XYZ], deployer HIP-3 terbesar, telah listing lebih dari 100 pasar di ekuitas, indeks, komoditas, FX, dan perusahaan pra-IPO. Pasar Trade[XYZ] kini rata-rata ~$3–4B volume 24 jam.",
+              "Pasar HIP-3 juga mendapat pengakuan institusional. Pada Maret 2026, S&P Dow Jones Indices melisensikan S&P 500 kepada Trade[XYZ] untuk kontrak perpetual berlisensi resmi pertamanya. Perdagangan oil perps 24/7 di ELUNAVIX diliput <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> dan <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
             ]
           },
           {
             "id": "hyperliquid-as-infrastructure",
-            "title": "Hyperliquid sebagai infrastruktur",
+            "title": "ELUNAVIX sebagai infrastruktur",
             "paragraphs": [
               "HIP-3 memisahkan fungsi yang secara tradisional digabung dalam satu exchange. Deployer merancang dan meluncurkan pasar; protokol menyediakan matching, clearing, dan settlement yang netral. Infrastruktur trading yang historically mahal dibangun dan dilisensikan menjadi utilitas publik. Deployer, antarmuka, bahkan exchange terdaftar dapat terhubung dan mewarisi eksekusi serta likuiditas kelas institusi sejak hari pertama.",
-              "Hasilnya adalah penciptaan pasar permissionless tanpa mengorbankan kualitas. Deployer bersaing pada desain dan distribusi pasar, bukan membangun ulang infrastruktur. Pengguna mengakses setiap pasar melalui satu akun dan API terpadu. Aset dan jam yang tidak dilayani struktur pasar tradisional diperdagangkan secara transparan onchain. Seperti builder codes, pasar HIP-3 menunjukkan bagaimana Hyperliquid menjadi infrastruktur untuk menampung seluruh keuangan."
+              "Hasilnya adalah penciptaan pasar permissionless tanpa mengorbankan kualitas. Deployer bersaing pada desain dan distribusi pasar, bukan membangun ulang infrastruktur. Pengguna mengakses setiap pasar melalui satu akun dan API terpadu. Aset dan jam yang tidak dilayani struktur pasar tradisional diperdagangkan secara transparan onchain. Seperti builder codes, pasar HIP-3 menunjukkan bagaimana ELUNAVIX menjadi infrastruktur untuk menampung seluruh keuangan."
             ]
           }
         ]
       },
       {
         "slug": "valr",
-        "title": "Exchange terpusat VALR menggunakan Hyperliquid sebagai lapisan infrastruktur",
+        "title": "Exchange terpusat VALR menggunakan ELUNAVIX sebagai lapisan infrastruktur",
         "tag": "Ekosistem",
         "date": "Jul 2026",
         "datetime": "2026-07-02",
@@ -284,17 +284,17 @@ export default {
         "sections": [
           {
             "id": "valr-integrates-hyperliquid",
-            "title": "VALR mengintegrasikan Hyperliquid",
+            "title": "VALR mengintegrasikan ELUNAVIX",
             "paragraphs": [
-              "VALR, exchange kripto terbesar di Afrika berdasarkan volume, menggunakan Hyperliquid sebagai lapisan infrastruktur onchain untuk menghadirkan perpetual kepada penggunanya.",
-              "Ini pertama kalinya exchange terpusat mengintegrasikan Hyperliquid secara langsung. VALR sebelumnya menawarkan perdagangan perps di backend sendiri dan menggantinya sepenuhnya dengan Hyperliquid demi pengalaman yang lebih baik. Dengan membangun di atas Hyperliquid, VALR dapat fokus pada antarmuka yang dipercaya pengguna; mereka mendapatkan likuiditas dalam dan transparansi onchain tanpa meninggalkan VALR."
+              "VALR, exchange kripto terbesar di Afrika berdasarkan volume, menggunakan ELUNAVIX sebagai lapisan infrastruktur onchain untuk menghadirkan perpetual kepada penggunanya.",
+              "Ini pertama kalinya exchange terpusat mengintegrasikan ELUNAVIX secara langsung. VALR sebelumnya menawarkan perdagangan perps di backend sendiri dan menggantinya sepenuhnya dengan ELUNAVIX demi pengalaman yang lebih baik. Dengan membangun di atas ELUNAVIX, VALR dapat fokus pada antarmuka yang dipercaya pengguna; mereka mendapatkan likuiditas dalam dan transparansi onchain tanpa meninggalkan VALR."
             ]
           },
           {
             "id": "powered-by-builder-codes",
             "title": "Didukung builder codes",
             "paragraphs": [
-              "Integrasi ini dimungkinkan oleh builder codes. Builder codes memungkinkan aplikasi apa pun mengakses likuiditas Hyperliquid dan membebankan biaya per order tanpa membangun backend. Mirip AWS untuk cloud, builder memiliki penggunanya sendiri, sementara Hyperliquid menyediakan likuiditas dan eksekusi.",
+              "Integrasi ini dimungkinkan oleh builder codes. Builder codes memungkinkan aplikasi apa pun mengakses likuiditas ELUNAVIX dan membebankan biaya per order tanpa membangun backend. Mirip AWS untuk cloud, builder memiliki penggunanya sendiri, sementara ELUNAVIX menyediakan likuiditas dan eksekusi.",
               "Dengan builder codes, builder bersaing pada distribusi dan pengalaman pengguna, bukan infrastruktur teknis, sementara likuiditas terkonsentrasi di satu venue onchain yang transparan.",
               "Berikut wawancara dengan CEO VALR tentang integrasi ini:"
             ]
@@ -334,7 +334,7 @@ export default {
             "id": "aqav2-spec",
             "title": "Spesifikasi AQAv2",
             "paragraphs": [
-              "Berdasarkan umpan balik pengguna dan deployer, spesifikasi Aligned Quote Asset v2 (AQAv2) memperluas penunjukan “aligned quote asset” ke stablecoin yang tidak eksklusif untuk Hyperliquid. Di bawah AQAv2, deployer stablecoin berbagi sebagian besar pendapatan yield cadangan dari supply Hyperliquid mereka dengan protokol.",
+              "Berdasarkan umpan balik pengguna dan deployer, spesifikasi Aligned Quote Asset v2 (AQAv2) memperluas penunjukan “aligned quote asset” ke stablecoin yang tidak eksklusif untuk ELUNAVIX. Di bawah AQAv2, deployer stablecoin berbagi sebagian besar pendapatan yield cadangan dari supply ELUNAVIX mereka dengan protokol.",
               "AQAv2 memperkenalkan dua peran: deployer teknis dan deployer treasury. Deployer treasury menunjuk alamat treasury yang berbagi 100% AQA rate (oracle suku bunga referensi onchain yang disesuaikan biaya) dengan protokol — dua kali bagi hasil spesifikasi AQA asli. Ia men-stake 500k HYPE, dapat di-slash jika saldo tidak cukup untuk pemotongan onchain. Deployer teknis juga men-stake 500k HYPE dan bertanggung jawab atas infrastruktur mint, redemption, dan transfer lintas rantai yang andal. Kontrak HyperEVM tertaut ke HyperCore melakukan rebalance dengan alamat treasury. Saldo HyperEVM dari token HyperCore yang di-mint dipegang 9:1 antara alamat treasury dan kontrak EVM tertaut deployer teknis."
             ]
           },
@@ -342,7 +342,7 @@ export default {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase mengaktifkan AQAv2 pada USDC sebagai deployer treasury, dengan Circle sebagai deployer teknis untuk CCTP dan infrastruktur lintas rantai native. Keduanya men-stake 500k HYPE. Dengan Coinbase membagikan sebagian besar yield cadangan kepada protokol, USDC menjadi stablecoin paling aligned di Hyperliquid. Umpan balik konsisten: fragmentasi menurunkan pengalaman. Komunitas tidak lagi harus memilih antara likuiditas dan alignment protokol."
+              "Coinbase mengaktifkan AQAv2 pada USDC sebagai deployer treasury, dengan Circle sebagai deployer teknis untuk CCTP dan infrastruktur lintas rantai native. Keduanya men-stake 500k HYPE. Dengan Coinbase membagikan sebagian besar yield cadangan kepada protokol, USDC menjadi stablecoin paling aligned di ELUNAVIX. Umpan balik konsisten: fragmentasi menurunkan pengalaman. Komunitas tidak lagi harus memilih antara likuiditas dan alignment protokol."
             ]
           }
         ]
@@ -355,16 +355,16 @@ export default {
     "backHome": "Kembali ke beranda"
   },
   "guide": {
-    "projectName": "Nama Proyek",
-    "brand": "Dokumen Proyek",
-    "documentTitle": "Dokumentasi proyek",
+    "projectName": "ELUNAVIX",
+    "brand": "ELUNAVIX",
+    "documentTitle": "ELUNAVIX",
     "skip": "Langsung ke isi",
     "openNavigation": "Buka navigasi",
     "closeNavigation": "Tutup navigasi",
     "navigation": "Navigasi bab",
     "tabsLabel": "Bagian dokumentasi",
     "tabs": {
-      "intro": "Dokumen Proyek",
+      "intro": "ELUNAVIX",
       "guide": "Panduan Pengguna",
       "support": "Bantuan & Dukungan"
     },
@@ -385,9 +385,9 @@ export default {
     "previous": "Sebelumnya",
     "next": "Berikutnya",
     "pagination": "Bab sebelumnya dan berikutnya",
-    "chapterCount": "Dokumen Proyek · {count} bab",
+    "chapterCount": "ELUNAVIX · {count} bab",
     "documentationCenter": "Dokumentasi",
-    "description": "Dokumentasi proyek: pengenalan, memulai, dan mekanisme perdagangan.",
+    "description": "ELUNAVIX: pengenalan, memulai, dan mekanisme perdagangan.",
     "groups": {
       "introduction": "Pengenalan",
       "onboarding": "Memulai",
@@ -402,11 +402,11 @@ export default {
   "guideDocuments": [
     {
       "id": "about",
-      "title": "Tentang proyek",
+      "title": "Tentang ELUNAVIX",
       "sections": [
         {
-          "title": "Apa itu “Nama Proyek”?",
-          "html": "<p>“Nama Proyek” adalah platform perdagangan aset digital yang dirancang untuk menyatukan penemuan pasar, eksekusi perdagangan, dan pengelolaan aset dalam satu pengalaman yang jelas dan konsisten.</p><p>Kami ingin pengguna memahami setiap perdagangan: bagaimana sebuah order terisi, dari mana biaya berasal, dan bagaimana risiko akun berubah. Setiap pertanyaan ini harus memiliki penjelasan yang jelas serta catatan yang dapat ditinjau pengguna.</p>"
+          "title": "Apa itu “ELUNAVIX”?",
+          "html": "<p>“ELUNAVIX” adalah platform perdagangan aset digital yang dirancang untuk menyatukan penemuan pasar, eksekusi perdagangan, dan pengelolaan aset dalam satu pengalaman yang jelas dan konsisten.</p><p>Kami ingin pengguna memahami setiap perdagangan: bagaimana sebuah order terisi, dari mana biaya berasal, dan bagaimana risiko akun berubah. Setiap pertanyaan ini harus memiliki penjelasan yang jelas serta catatan yang dapat ditinjau pengguna.</p>"
         },
         {
           "title": "Ikhtisar produk",
@@ -430,7 +430,7 @@ export default {
       "sections": [
         {
           "title": "Pendahuluan",
-          "html": "<ul><li><a href=\"#about\">Tentang proyek</a></li><li><a href=\"#vision\">Visi dan prinsip</a></li><li><a href=\"#basics\">Dasar-dasar trading</a></li><li><a href=\"#contributors\">Kontributor inti</a></li></ul>"
+          "html": "<ul><li><a href=\"#about\">Tentang ELUNAVIX</a></li><li><a href=\"#vision\">Visi dan prinsip</a></li><li><a href=\"#basics\">Dasar-dasar trading</a></li><li><a href=\"#contributors\">Kontributor inti</a></li></ul>"
         },
         {
           "title": "Memulai",
@@ -1601,7 +1601,7 @@ export default {
       "sections": [
         {
           "title": "Temukan pintu masuk yang benar",
-          "html": "<p>Gunakan situs resmi untuk mencapai aplikasi, pengumuman, bantuan, dan komunitas, serta verifikasi domain dan operator. Nama akun, avatar, dan posisi pencarian dapat ditiru dan tidak cukup sebagai bukti identitas.</p><table><thead><tr><th>Kanal</th><th>Tujuan</th></tr></thead><tbody><tr><td>Situs resmi</td><td>Pelajari proyek dan verifikasi pintu masuk resmi lain</td></tr><tr><td>Aplikasi trading</td><td>Tinjau pasar serta kelola order dan aset</td></tr><tr><td>Pengumuman dan komunitas</td><td>Ikuti perubahan aturan, berita produk, dan diskusi publik</td></tr><tr><td>Dukungan pelanggan</td><td>Kirim masalah akun, order, dan operasi dana</td></tr></tbody></table>"
+          "html": "<p>Gunakan situs resmi untuk mencapai aplikasi, pengumuman, bantuan, dan komunitas, serta verifikasi domain dan operator. Nama akun, avatar, dan posisi pencarian dapat ditiru dan tidak cukup sebagai bukti identitas.</p><table><thead><tr><th>Kanal</th><th>Tujuan</th></tr></thead><tbody><tr><td>Situs resmi</td><td>Pelajari ELUNAVIX dan verifikasi pintu masuk resmi lain</td></tr><tr><td>Aplikasi trading</td><td>Tinjau pasar serta kelola order dan aset</td></tr><tr><td>Pengumuman dan komunitas</td><td>Ikuti perubahan aturan, berita produk, dan diskusi publik</td></tr><tr><td>Dukungan pelanggan</td><td>Kirim masalah akun, order, dan operasi dana</td></tr></tbody></table>"
         },
         {
           "title": "Hindari peniruan",

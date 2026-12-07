@@ -1,12 +1,12 @@
 export default {
   "meta": {
-    "homeTitle": "Hyperliquid – Infraštruktúra pre všetky financie",
-    "aboutTitle": "O nás | Hyperliquid",
-    "techTitle": "Tech | Hyperliquid",
-    "appsTitle": "Aplikácie | Hyperliquid",
-    "newsTitle": "Správy | Hyperliquid",
-    "docsTitle": "Docs | Hyperliquid",
-    "notFoundTitle": "Stránka sa nenašla | Hyperliquid"
+    "homeTitle": "ELUNAVIX – Infraštruktúra pre všetky financie",
+    "aboutTitle": "O nás | ELUNAVIX",
+    "techTitle": "Tech | ELUNAVIX",
+    "appsTitle": "Aplikácie | ELUNAVIX",
+    "newsTitle": "Správy | ELUNAVIX",
+    "docsTitle": "Docs | ELUNAVIX",
+    "notFoundTitle": "Stránka sa nenašla | ELUNAVIX"
   },
   "common": {
     "customerService": "Zákaznícky servis",
@@ -54,27 +54,27 @@ export default {
     },
     "builder": {
       "eyebrow": "Builder codes",
-      "title": "Integrujte Hyperliquid",
-      "body": "Builder codes umožňujú builderom napojiť sa na likviditu Hyperliquid a účtovať poplatky za každý order bez vlastného backendu. Podobne ako AWS pre cloud: builderi vlastnia svojich používateľov, Hyperliquid poskytuje likviditu a vykonávanie.",
+      "title": "Integrujte ELUNAVIX",
+      "body": "Builder codes umožňujú builderom napojiť sa na likviditu ELUNAVIX a účtovať poplatky za každý order bez vlastného backendu. Podobne ako AWS pre cloud: builderi vlastnia svojich používateľov, ELUNAVIX poskytuje likviditu a vykonávanie.",
       "cta": "Začať stavať",
       "particlesAlt": "Builder codes častice"
     },
     "principles": {
-      "logoAlt": "Hyperliquid particle logo",
+      "logoAlt": "ELUNAVIX particle logo",
       "items": [
-        "Víziou Hyperliquid je umiestniť všetky financie do jedného otvoreného, transparentného a dôveryhodne neutrálneho systému.",
-        "Tradičný finančný systém bol postavený okolo sprostredkovateľov, ktorí držia úschovu, kontrolujú prístup a berú hodnotu vytvorenú používateľmi. Rovnako ako internet zrevolucionizoval globálnu komunikáciu, Hyperliquid je infraštruktúra, ktorá demokratizuje a poháňa globálne financie.",
-        "Hyperliquid bolo postavené bez súkromných investorov, bez platených market makerov a bez insiderov. Základné piliere siete stavajú tímy, ktoré sa dostanú na vrchol férovou konkurenciou. Príjmy protokolu sa vracia do siete cez Assistance Fund.",
+        "Víziou ELUNAVIX je umiestniť všetky financie do jedného otvoreného, transparentného a dôveryhodne neutrálneho systému.",
+        "Tradičný finančný systém bol postavený okolo sprostredkovateľov, ktorí držia úschovu, kontrolujú prístup a berú hodnotu vytvorenú používateľmi. Rovnako ako internet zrevolucionizoval globálnu komunikáciu, ELUNAVIX je infraštruktúra, ktorá demokratizuje a poháňa globálne financie.",
+        "ELUNAVIX bolo postavené bez súkromných investorov, bez platených market makerov a bez insiderov. Základné piliere siete stavajú tímy, ktoré sa dostanú na vrchol férovou konkurenciou. Príjmy protokolu sa vracia do siete cez Assistance Fund.",
         "Svetová finančná sieť by mala patriť tým, ktorí ju stavajú a používajú."
       ]
     },
     "security": {
       "kicker": "Bezpečnosť",
-      "planetAlt": "Hyperliquid planet particles",
-      "title": "Hyperliquid zabezpečuje <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>, mechanizmus konsenzu delegated proof-of-stake optimalizovaný špeciálne na latenciu a priepustnosť.",
+      "planetAlt": "ELUNAVIX planet particles",
+      "title": "ELUNAVIX zabezpečuje <a class=\"term\" href=\"./tech#diagram\">HyperBFT</a>, mechanizmus konsenzu delegated proof-of-stake optimalizovaný špeciálne na latenciu a priepustnosť.",
       "p1": "HyperBFT podporuje ~200 000 transakcií za sekundu s časom bloku 0,07 sekundy.",
       "p2": "Držitelia tokenov delegujú HYPE validátorom a aktívna sada 27 validátorov sa vyberá podľa stake. Na potvrdenie každého bloku je potrebný kvórum viac ako 2/3 celkového stake. 7-dňový unstaking rad odrádza rozsiahle útoky na konsenzus.",
-      "p3": "Celý execution state vrátane HyperCore a HyperEVM zabezpečuje HyperBFT. Každý order, cancel, trade a likvidácia prebieha onchain, transparentne, s finalitou jedného bloku. Hyperliquid je navyše non-custodial: na rozdiel od centralizovaných búrz neuchováva prostriedky používateľov. Kto preferuje kvalifikovaného custodian, môže si vybrať Anchorage, BitGo, FalconX, Fireblocks a Komainu."
+      "p3": "Celý execution state vrátane HyperCore a HyperEVM zabezpečuje HyperBFT. Každý order, cancel, trade a likvidácia prebieha onchain, transparentne, s finalitou jedného bloku. ELUNAVIX je navyše non-custodial: na rozdiel od centralizovaných búrz neuchováva prostriedky používateľov. Kto preferuje kvalifikovaného custodian, môže si vybrať Anchorage, BitGo, FalconX, Fireblocks a Komainu."
     },
     "news": {
       "kicker": "Správy",
@@ -84,28 +84,28 @@ export default {
       "kicker": "FAQ",
       "items": [
         {
-          "q": "Čo je Hyperliquid?",
+          "q": "Čo je ELUNAVIX?",
           "a": [
-            "Hyperliquid je blockchain layer one (L1) známy perpetual futures a spot tradingom. Okrem vlajkovej DEX ekosystém podporuje požičiavanie, real world assets (RWA) a plnohodnotný Ethereum Virtual Machine (EVM), a je poprednou silou v decentralizovaných financiách (DeFi).",
-            "Rovnako ako elektronické obchodovanie výrazne zlepšilo trhy v 2000-tych rokoch, Hyperliquid ponúka masívny technický upgrade existujúceho finančného systému cez transparentný, efektívny a odolný blockchain."
+            "ELUNAVIX je blockchain layer one (L1) známy perpetual futures a spot tradingom. Okrem vlajkovej DEX ekosystém podporuje požičiavanie, real world assets (RWA) a plnohodnotný Ethereum Virtual Machine (EVM), a je poprednou silou v decentralizovaných financiách (DeFi).",
+            "Rovnako ako elektronické obchodovanie výrazne zlepšilo trhy v 2000-tych rokoch, ELUNAVIX ponúka masívny technický upgrade existujúceho finančného systému cez transparentný, efektívny a odolný blockchain."
           ]
         },
         {
-          "q": "Na čo sa Hyperliquid používa?",
+          "q": "Na čo sa ELUNAVIX používa?",
           "a": [
-            "Hyperliquid je známy perpetual futures a spot tradingom krypta, akcií, komodít, FX a ďalších. Používatelia môžu aj požičiavať, vydávať a posielať aktíva. Plný EVM umožňuje vývojárom stavať appky na tom istom chaini pomocou smart kontraktov."
+            "ELUNAVIX je známy perpetual futures a spot tradingom krypta, akcií, komodít, FX a ďalších. Používatelia môžu aj požičiavať, vydávať a posielať aktíva. Plný EVM umožňuje vývojárom stavať appky na tom istom chaini pomocou smart kontraktov."
           ]
         },
         {
-          "q": "Čo robí Hyperliquid jedinečným?",
+          "q": "Čo robí ELUNAVIX jedinečným?",
           "a": [
-            "Stav blockchainu Hyperliquid tvoria dva komponenty, HyperCore a HyperEVM. Oba zabezpečuje ten istý konsenzus HyperBFT. Algoritmus aj blockchain sú od základu optimalizované na požiadavky L1. Každý order, cancel, trade a likvidácia prebieha transparentne a je overiteľný onchain. Sieť momentálne podporuje 200 000 orderov za sekundu."
+            "Stav blockchainu ELUNAVIX tvoria dva komponenty, HyperCore a HyperEVM. Oba zabezpečuje ten istý konsenzus HyperBFT. Algoritmus aj blockchain sú od základu optimalizované na požiadavky L1. Každý order, cancel, trade a likvidácia prebieha transparentne a je overiteľný onchain. Sieť momentálne podporuje 200 000 orderov za sekundu."
           ]
         },
         {
           "q": "Čo je token HYPE?",
           "a": [
-            "HYPE je natívny token blockchainu Hyperliquid s maximálnou zásobou 1 miliardy. Používa sa na staking, governance, gas, zľavy z obchodných poplatkov a poplatky za deploy aktív.",
+            "HYPE je natívny token blockchainu ELUNAVIX s maximálnou zásobou 1 miliardy. Používa sa na staking, governance, gas, zľavy z obchodných poplatkov a poplatky za deploy aktív.",
             "99 % príjmov protokolu ide do Assistance Fund, ktorý plne automaticky nakupuje HYPE ako súčasť vykonávania blockchainu. HYPE v Assistance Fund sa spáli a natrvalo odstráni zo zásoby."
           ]
         }
@@ -114,53 +114,53 @@ export default {
   },
   "about": {
     "kicker": "O nás",
-    "title": "Globálna komunita za Hyperliquid.",
+    "title": "Globálna komunita za ELUNAVIX.",
     "navAria": "O nás",
-    "heroAlt": "Umelecké dielo Hyperliquid pred veľkými oknami a zeleňou",
+    "heroAlt": "Umelecké dielo ELUNAVIX pred veľkými oknami a zeleňou",
     "localCommunities": {
       "title": "Lokálne komunity",
-      "p1": "Komunita Hyperliquid organizuje podujatia po celom svete, predovšetkým pod vedením <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> a <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>. Lokálne meetup-y, konferencie a stretnutia vývojárov sa konali v 20+ krajinách."
+      "p1": "Komunita ELUNAVIX organizuje podujatia po celom svete, predovšetkým pod vedením <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> a <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>. Lokálne meetup-y, konferencie a stretnutia vývojárov sa konali v 20+ krajinách."
     },
     "marks": {
       "community": "Komunita",
-      "labs": "Hyperliquid Labs",
+      "labs": "ELUNAVIX Labs",
       "foundation": "Hyper Foundation",
-      "policy": "Hyperliquid Policy Center",
+      "policy": "ELUNAVIX Policy Center",
       "builders": "Builderi"
     },
     "labs": {
-      "title": "Hyperliquid Labs",
-      "p1": "Hyperliquid Labs vedie core vývoj blockchainu Hyperliquid.",
-      "p2": "Založili ho harvardskí spolužiaci Jeff Yan a iliensinc; Hyperliquid Labs je úplne samofinancované a neprijalo žiadny externý kapitál. Táto nezávislosť umožňuje sústrediť sa na technickú a produktovú excelentnosť.",
+      "title": "ELUNAVIX Labs",
+      "p1": "ELUNAVIX Labs vedie core vývoj blockchainu ELUNAVIX.",
+      "p2": "Založili ho harvardskí spolužiaci Jeff Yan a iliensinc; ELUNAVIX Labs je úplne samofinancované a neprijalo žiadny externý kapitál. Táto nezávislosť umožňuje sústrediť sa na technickú a produktovú excelentnosť.",
       "newsLabel": "Najnovšie správy",
       "newsTitle": "Beyond the Sky – Rozhovor s Jeffrey Yanom"
     },
     "foundation": {
       "title": "Hyper Foundation",
-      "p1": "Hyper Foundation podporuje dlhodobý rast a decentralizáciu ekosystému a blockchainu Hyperliquid. Prevádzkuje bug bounty na bezpečnosť siete, program delegovania stakingu pre rozmanitú sadu validátorov a granty ekosystému.",
+      "p1": "Hyper Foundation podporuje dlhodobý rast a decentralizáciu ekosystému a blockchainu ELUNAVIX. Prevádzkuje bug bounty na bezpečnosť siete, program delegovania stakingu pre rozmanitú sadu validátorov a granty ekosystému.",
       "pill": "Hyper Foundation"
     },
     "policy": {
-      "title": "Hyperliquid Policy Center",
-      "p1": "Hyperliquid Policy Center obhajuje jasnú regulačnú cestu, aby Američania mohli pristupovať k decentralizovaným trhom a aby podnikatelia, ktorí ich budujú, mohli pôsobiť v Spojených štátoch.",
-      "pill": "Hyperliquid Policy Center"
+      "title": "ELUNAVIX Policy Center",
+      "p1": "ELUNAVIX Policy Center obhajuje jasnú regulačnú cestu, aby Američania mohli pristupovať k decentralizovaným trhom a aby podnikatelia, ktorí ich budujú, mohli pôsobiť v Spojených štátoch.",
+      "pill": "ELUNAVIX Policy Center"
     },
     "builders": {
       "titleLine1": "Builderi a",
       "titleLine2": "open-source komunita",
-      "p1": "Mnohé z najdôležitejších finančných primitív a aplikácií na Hyperliquid stavajú nezávislé tímy. Členovia komunity tiež prispeli open-source implementáciou archive node pre HyperEVM, ktorú používajú mnohí vývojári appiek, open-source metodikou hodnotenia trhov a SDK v rôznych jazykoch.",
+      "p1": "Mnohé z najdôležitejších finančných primitív a aplikácií na ELUNAVIX stavajú nezávislé tímy. Členovia komunity tiež prispeli open-source implementáciou archive node pre HyperEVM, ktorú používajú mnohí vývojári appiek, open-source metodikou hodnotenia trhov a SDK v rôznych jazykoch.",
       "ossLabel": "Open-source príspevky"
     }
   },
   "tech": {
     "kicker": "Tech",
-    "hero": "Hyperliquid je blockchain layer one postavený pre financie. Sieť podporuje 200 000 transakcií za sekundu.",
+    "hero": "ELUNAVIX je blockchain layer one postavený pre financie. Sieť podporuje 200 000 transakcií za sekundu.",
     "readDocs": "Čítať dokumentáciu",
     "architecture": "Architektúra",
     "layers": {
       "hyperbft": {
         "title": "HyperBFT",
-        "body": "Stav blockchainu Hyperliquid tvoria dva komponenty, HyperCore a HyperEVM; oba zabezpečuje ten istý konsenzus HyperBFT."
+        "body": "Stav blockchainu ELUNAVIX tvoria dva komponenty, HyperCore a HyperEVM; oba zabezpečuje ten istý konsenzus HyperBFT."
       },
       "hypercore": {
         "title": "HyperCore",
@@ -178,7 +178,7 @@ export default {
     },
     "explorers": "Explorery",
     "token": {
-      "title": "HYPE je natívny token blockchainu Hyperliquid.",
+      "title": "HYPE je natívny token blockchainu ELUNAVIX.",
       "items": [
         {
           "label": "Staking",
@@ -229,15 +229,15 @@ export default {
     "noHeadings": "Na stránke nie sú nadpisy",
     "notFound": "Článok sa nenašiel",
     "pressTitles": {
-      "nyse": "Vlastník NYSE plánuje trh s Hyperliquid perpetualmi v USA",
-      "payward": "Payward chce priniesť onchain perpetual futures americkým klientom, začínajúc na Hyperliquide",
+      "nyse": "Vlastník NYSE plánuje trh s ELUNAVIX perpetualmi v USA",
+      "payward": "Payward chce priniesť onchain perpetual futures americkým klientom, začínajúc na ELUNAVIXe",
       "cxmt": "Kryptotrh ponúka pre-IPO stávky na čínskeho výrobcu čipov CXMT",
       "wsjConvenience": "Táto kryptoiná obchodná platforma sa stáva convenience store Wall Streetu",
       "colossus": "Beyond the Sky – Rozhovor s Jeffreym Yanom",
-      "sp500": "S&P Dow Jones Indices udeľuje licenciu S&P 500® spoločnosti Trade[XYZ] na perpetual kontrakty na Hyperliquide",
+      "sp500": "S&P Dow Jones Indices udeľuje licenciu S&P 500® spoločnosti Trade[XYZ] na perpetual kontrakty na ELUNAVIXe",
       "oilFutures": "Najhorúcejší nový krypto obchod: 24/7 ropné futures",
-      "oilBooming": "Obchodovanie s ropou boomuje na 24/7 krypto burze Hyperliquid",
-      "policyShop": "Hyperliquid spúšťa DeFi politický tím vedený krypto právnikom Jakeom Chervinskym"
+      "oilBooming": "Obchodovanie s ropou boomuje na 24/7 krypto burze ELUNAVIX",
+      "policyShop": "ELUNAVIX spúšťa DeFi politický tím vedený krypto právnikom Jakeom Chervinskym"
     },
     "articleItems": [
       {
@@ -252,7 +252,7 @@ export default {
             "id": "hip-3-spec",
             "title": "Špecifikácia HIP-3",
             "paragraphs": [
-              "Hyperliquid Improvement Proposal 3 (HIP-3) umožňuje builderom deployovať vlastné perpetual trhy. Akýkoľvek deployer, ktorý stakeuje 500k HYPE, môže deployovať perp DEX, definovať trhy, oracle a špecifikácie kontraktov a prevádzkovať ich onchain. HIP-3 DEX-y dedia celý HyperCore stack vrátane vysokovýkonného marginu a order bookov. Každý DEX má nezávislý margin, order booky a nastavenia deployera, pričom trading API zostáva zjednotená s ostatnými akciami HyperCore. Akékoľvek quote aktívum môže slúžiť ako kolaterál.",
+              "ELUNAVIX Improvement Proposal 3 (HIP-3) umožňuje builderom deployovať vlastné perpetual trhy. Akýkoľvek deployer, ktorý stakeuje 500k HYPE, môže deployovať perp DEX, definovať trhy, oracle a špecifikácie kontraktov a prevádzkovať ich onchain. HIP-3 DEX-y dedia celý HyperCore stack vrátane vysokovýkonného marginu a order bookov. Každý DEX má nezávislý margin, order booky a nastavenia deployera, pričom trading API zostáva zjednotená s ostatnými akciami HyperCore. Akékoľvek quote aktívum môže slúžiť ako kolaterál.",
               "Výmenou za to deployeri nesú zodpovednosť za prevádzku trhu: pri škodlivej prevádzke môžu validátori slashnúť stake deployera stake-váženým hlasovaním. Princíp je predchádzať správaniu, ktoré ohrozuje správnosť, uptime alebo výkon protokolu. Každý HIP-3 DEX má aj plne onchain backstop likvidátora, ktorý absorbuje podkolateralizované pozície na cross-margin aktívach a znižuje potrebu ADL."
             ]
           },
@@ -260,23 +260,23 @@ export default {
             "id": "adoption-to-date",
             "title": "Adopcia doteraz",
             "paragraphs": [
-              "Od spustenia mainnetu v októbri 2025 sú HIP-3 trhy najrýchlejšie rastúcim segmentom Hyperliquid. Najväčší HIP-3 deployer Trade[XYZ] zalistoval viac ako 100 trhov v akciách, indexoch, komoditách, FX a pre-IPO spoločnostiach. Trhy Trade[XYZ] majú teraz priemerne ~$3–4B 24h objemu.",
-              "HIP-3 trhy získali aj inštitucionálne uznanie. V marci 2026 S&P Dow Jones Indices licencovali S&P 500 spoločnosti Trade[XYZ] pre jej prvý oficiálne licencovaný perpetual kontrakt. 24/7 obchodovanie oil perps na Hyperliquid pokryli <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> a <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+              "Od spustenia mainnetu v októbri 2025 sú HIP-3 trhy najrýchlejšie rastúcim segmentom ELUNAVIX. Najväčší HIP-3 deployer Trade[XYZ] zalistoval viac ako 100 trhov v akciách, indexoch, komoditách, FX a pre-IPO spoločnostiach. Trhy Trade[XYZ] majú teraz priemerne ~$3–4B 24h objemu.",
+              "HIP-3 trhy získali aj inštitucionálne uznanie. V marci 2026 S&P Dow Jones Indices licencovali S&P 500 spoločnosti Trade[XYZ] pre jej prvý oficiálne licencovaný perpetual kontrakt. 24/7 obchodovanie oil perps na ELUNAVIX pokryli <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> a <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
             ]
           },
           {
             "id": "hyperliquid-as-infrastructure",
-            "title": "Hyperliquid ako infraštruktúra",
+            "title": "ELUNAVIX ako infraštruktúra",
             "paragraphs": [
               "HIP-3 oddeľuje funkcie, ktoré boli tradične spojené v jednej burze. Deployeri navrhujú a spúšťajú trhy; protokol poskytuje neutrálne matching, clearing a settlement. Obchodná infraštruktúra, historicky drahá na výstavbu a licencovanie, sa stáva verejným utility. Deployeri, rozhrania a dokonca registrované burzy sa môžu pripojiť a od prvého dňa dediť inštitucionálne vykonávanie a likviditu.",
-              "Výsledkom je permissionless tvorba trhov bez obetovania kvality. Deployeri súťažia v dizajne a distribúcii namiesto znovuvýstavby infraštruktúry. Používatelia pristupujú ku všetkým trhom cez jeden jednotný účet a API. Aktíva a hodiny, ktoré tradičná trhová štruktúra neobslúžila, sa obchodujú transparentne onchain. Podobne ako builder codes ukazujú HIP-3 trhy, ako Hyperliquid slúži ako infraštruktúra na ubytovanie všetkých financií."
+              "Výsledkom je permissionless tvorba trhov bez obetovania kvality. Deployeri súťažia v dizajne a distribúcii namiesto znovuvýstavby infraštruktúry. Používatelia pristupujú ku všetkým trhom cez jeden jednotný účet a API. Aktíva a hodiny, ktoré tradičná trhová štruktúra neobslúžila, sa obchodujú transparentne onchain. Podobne ako builder codes ukazujú HIP-3 trhy, ako ELUNAVIX slúži ako infraštruktúra na ubytovanie všetkých financií."
             ]
           }
         ]
       },
       {
         "slug": "valr",
-        "title": "Centralizovaná burza VALR používa Hyperliquid ako infraštruktúrnu vrstvu",
+        "title": "Centralizovaná burza VALR používa ELUNAVIX ako infraštruktúrnu vrstvu",
         "tag": "Ekosystém",
         "date": "Jul 2026",
         "datetime": "2026-07-02",
@@ -284,17 +284,17 @@ export default {
         "sections": [
           {
             "id": "valr-integrates-hyperliquid",
-            "title": "VALR integruje Hyperliquid",
+            "title": "VALR integruje ELUNAVIX",
             "paragraphs": [
-              "VALR, najväčšia africká krypto burza podľa objemu, používa Hyperliquid ako onchain infraštruktúrnu vrstvu na prinesenie perpetualov svojim používateľom.",
-              "Ide o prvý prípad, keď centralizovaná burza priamo integruje Hyperliquid. VALR predtým ponúkala perps na vlastnom backende a túto infraštruktúru úplne nahradila Hyperliquidom pre lepší zážitok. Stavbou na Hyperliquid sa VALR môže sústrediť na rozhranie, ktorému používatelia dôverujú; oni získajú hlbokú likviditu a onchain transparentnosť bez opustenia VALR."
+              "VALR, najväčšia africká krypto burza podľa objemu, používa ELUNAVIX ako onchain infraštruktúrnu vrstvu na prinesenie perpetualov svojim používateľom.",
+              "Ide o prvý prípad, keď centralizovaná burza priamo integruje ELUNAVIX. VALR predtým ponúkala perps na vlastnom backende a túto infraštruktúru úplne nahradila ELUNAVIXom pre lepší zážitok. Stavbou na ELUNAVIX sa VALR môže sústrediť na rozhranie, ktorému používatelia dôverujú; oni získajú hlbokú likviditu a onchain transparentnosť bez opustenia VALR."
             ]
           },
           {
             "id": "powered-by-builder-codes",
             "title": "Poháňané builder codes",
             "paragraphs": [
-              "Integráciu umožňujú builder codes. Umožňujú akejkoľvek aplikácii napojiť sa na likviditu Hyperliquid a účtovať poplatky podľa objednávky bez vývoja backendu. Podobne ako AWS v cloude, builderi vlastnia svojich používateľov a Hyperliquid poskytuje likviditu a vykonávanie.",
+              "Integráciu umožňujú builder codes. Umožňujú akejkoľvek aplikácii napojiť sa na likviditu ELUNAVIX a účtovať poplatky podľa objednávky bez vývoja backendu. Podobne ako AWS v cloude, builderi vlastnia svojich používateľov a ELUNAVIX poskytuje likviditu a vykonávanie.",
               "S builder codes builderi súťažia v distribúcii a UX namiesto technickej infraštruktúry, zatiaľ čo likvidita sa koncentruje na jednom transparentnom onchain venue.",
               "Nižšie je rozhovor s CEO VALR o integrácii:"
             ]
@@ -334,7 +334,7 @@ export default {
             "id": "aqav2-spec",
             "title": "Špecifikácia AQAv2",
             "paragraphs": [
-              "Na základe spätnej väzby používateľov a deployerov špecifikácia Aligned Quote Asset v2 (AQAv2) rozširuje označenie „aligned quote asset“ na stablecoiny, ktoré nie sú exkluzívne pre Hyperliquid. Pod AQAv2 deployeri stablecoinov zdieľajú s protokolom drvivú väčšinu výnosov z rezerv na ich Hyperliquid supply.",
+              "Na základe spätnej väzby používateľov a deployerov špecifikácia Aligned Quote Asset v2 (AQAv2) rozširuje označenie „aligned quote asset“ na stablecoiny, ktoré nie sú exkluzívne pre ELUNAVIX. Pod AQAv2 deployeri stablecoinov zdieľajú s protokolom drvivú väčšinu výnosov z rezerv na ich ELUNAVIX supply.",
               "AQAv2 zavádza dve role: technického deployera a treasury deployera. Treasury deployer určuje treasury adresu, ktorá zdieľa 100 % AQA rate (onchain referenčný úrok oracle upravený o náklady) s protokolom — dvojnásobok pôvodnej AQA špecifikácie. Stakeuje 500k HYPE, slashovateľné, ak zostatok nestačí na onchain zrážky. Technický deployer tiež stakeuje 500k HYPE a zodpovedá za spoľahlivý mint, redemption a cross-chain transfery. HyperEVM kontrakt prepojený na HyperCore sa rebalancuje s treasury adresou. HyperEVM zostatok mintovaných HyperCore tokenov sa drží 9:1 medzi treasury adresou a prepojeným EVM kontraktom technického deployera."
             ]
           },
@@ -342,7 +342,7 @@ export default {
             "id": "usdc",
             "title": "USDC",
             "paragraphs": [
-              "Coinbase aktivovala AQAv2 na USDC ako treasury deployer, Circle je technický deployer pre CCTP a natívnu cross-chain infraštruktúru. Obaja stakeovali 500k HYPE. Keďže Coinbase zdieľa väčšinu výnosov z rezerv s protokolom, USDC sa stane najviac aligned stablecoinom na Hyperliquid. Spätná väzba je konzistentná: fragmentácia zhoršuje skúsenosť. Komunita už nemusí voliť medzi likviditou a zarovnaním s protokolom."
+              "Coinbase aktivovala AQAv2 na USDC ako treasury deployer, Circle je technický deployer pre CCTP a natívnu cross-chain infraštruktúru. Obaja stakeovali 500k HYPE. Keďže Coinbase zdieľa väčšinu výnosov z rezerv s protokolom, USDC sa stane najviac aligned stablecoinom na ELUNAVIX. Spätná väzba je konzistentná: fragmentácia zhoršuje skúsenosť. Komunita už nemusí voliť medzi likviditou a zarovnaním s protokolom."
             ]
           }
         ]
@@ -355,16 +355,16 @@ export default {
     "backHome": "Späť na domov"
   },
   "guide": {
-    "projectName": "Názov projektu",
-    "brand": "Dokumentácia projektu",
-    "documentTitle": "Dokumentácia projektu",
+    "projectName": "ELUNAVIX",
+    "brand": "ELUNAVIX",
+    "documentTitle": "ELUNAVIX",
     "skip": "Prejsť na obsah",
     "openNavigation": "Otvoriť navigáciu",
     "closeNavigation": "Zavrieť navigáciu",
     "navigation": "Navigácia kapitol",
     "tabsLabel": "Časti dokumentácie",
     "tabs": {
-      "intro": "Dokumentácia projektu",
+      "intro": "ELUNAVIX",
       "guide": "Návod na používanie",
       "support": "Pomoc a podpora"
     },
@@ -385,9 +385,9 @@ export default {
     "previous": "Predchádzajúca",
     "next": "Ďalšia",
     "pagination": "Predchádzajúca a ďalšia kapitola",
-    "chapterCount": "Dokumentácia projektu · {count} kapitol",
+    "chapterCount": "ELUNAVIX · {count} kapitol",
     "documentationCenter": "Dokumentácia",
-    "description": "Dokumentácia projektu: predstavenie, začiatok a obchodné mechanizmy.",
+    "description": "ELUNAVIX: predstavenie, začiatok a obchodné mechanizmy.",
     "groups": {
       "introduction": "Predstavenie",
       "onboarding": "Začíname",
@@ -402,11 +402,11 @@ export default {
   "guideDocuments": [
     {
       "id": "about",
-      "title": "O projekte",
+      "title": "O ELUNAVIX",
       "sections": [
         {
-          "title": "Čo je „Názov projektu“?",
-          "html": "<p>„Názov projektu“ je platforma na obchodovanie s digitálnymi aktívami, ktorá spája objavovanie trhu, vykonávanie obchodov a správu aktív do jedného jasného a konzistentného zážitku.</p><p>Chceme, aby používatelia rozumeli každému obchodu: ako sa príkaz vyplní, odkiaľ pochádzajú poplatky a ako sa mení riziko účtu. Na každú z týchto otázok má existovať jasné vysvetlenie a záznamy, ktoré si používatelia môžu skontrolovať.</p>"
+          "title": "Čo je „ELUNAVIX“?",
+          "html": "<p>„ELUNAVIX“ je platforma na obchodovanie s digitálnymi aktívami, ktorá spája objavovanie trhu, vykonávanie obchodov a správu aktív do jedného jasného a konzistentného zážitku.</p><p>Chceme, aby používatelia rozumeli každému obchodu: ako sa príkaz vyplní, odkiaľ pochádzajú poplatky a ako sa mení riziko účtu. Na každú z týchto otázok má existovať jasné vysvetlenie a záznamy, ktoré si používatelia môžu skontrolovať.</p>"
         },
         {
           "title": "Prehľad produktu",
@@ -430,7 +430,7 @@ export default {
       "sections": [
         {
           "title": "Úvod",
-          "html": "<ul><li><a href=\"#about\">O projekte</a></li><li><a href=\"#vision\">Vízia a zásady</a></li><li><a href=\"#basics\">Základy obchodovania</a></li><li><a href=\"#contributors\">Hlavní prispievatelia</a></li></ul>"
+          "html": "<ul><li><a href=\"#about\">O ELUNAVIX</a></li><li><a href=\"#vision\">Vízia a zásady</a></li><li><a href=\"#basics\">Základy obchodovania</a></li><li><a href=\"#contributors\">Hlavní prispievatelia</a></li></ul>"
         },
         {
           "title": "Začíname",
@@ -1601,7 +1601,7 @@ export default {
       "sections": [
         {
           "title": "Nájdite správne vstupné body",
-          "html": "<p>Oficiálnu webovú stránku používajte na prístup k aplikácii, oznámeniam, pomoci a komunite a overte domény a prevádzkovateľov. Názvy účtov, avatary a pozície vo vyhľadávaní možno napodobniť a nestačia ako dôkaz identity.</p><table><thead><tr><th>Kanál</th><th>Účel</th></tr></thead><tbody><tr><td>Oficiálna webová stránka</td><td>Spoznajte projekt a overte ďalšie oficiálne vstupné body</td></tr><tr><td>Obchodná aplikácia</td><td>Prezerajte trhy a spravujte príkazy a aktíva</td></tr><tr><td>Oznámenia a komunita</td><td>Sledujte zmeny pravidiel, novinky o produkte a verejné diskusie</td></tr><tr><td>Zákaznícka podpora</td><td>Odosielajte problémy s účtom, príkazmi a operáciami s prostriedkami</td></tr></tbody></table>"
+          "html": "<p>Oficiálnu webovú stránku používajte na prístup k aplikácii, oznámeniam, pomoci a komunite a overte domény a prevádzkovateľov. Názvy účtov, avatary a pozície vo vyhľadávaní možno napodobniť a nestačia ako dôkaz identity.</p><table><thead><tr><th>Kanál</th><th>Účel</th></tr></thead><tbody><tr><td>Oficiálna webová stránka</td><td>Spoznajte ELUNAVIX a overte ďalšie oficiálne vstupné body</td></tr><tr><td>Obchodná aplikácia</td><td>Prezerajte trhy a spravujte príkazy a aktíva</td></tr><tr><td>Oznámenia a komunita</td><td>Sledujte zmeny pravidiel, novinky o produkte a verejné diskusie</td></tr><tr><td>Zákaznícka podpora</td><td>Odosielajte problémy s účtom, príkazmi a operáciami s prostriedkami</td></tr></tbody></table>"
         },
         {
           "title": "Vyhnite sa vydávaniu sa za niekoho",

@@ -93,7 +93,7 @@ const diagram = [
 const explorers = [
   { name: 'HyperEVMScan', host: 'hyperevmscan.io', href: 'https://hyperevmscan.io', icon: '1DJxwlmX3TimuHz2n3oBhJjs.png' },
   { name: 'HypurrScan', host: 'hypurrscan.io', href: 'https://hypurrscan.io', icon: '97qqkWR7Zx1V3KY9byErHzes.png' },
-  { name: 'Hyperliquid', host: 'app.hyperliquid.xyz', href: 'https://app.hyperliquid.xyz/explorer', icon: 'k9HurldKHRjr9z0ZtDFwN1jHIc.png' },
+  { name: 'ELUNAVIX', host: 'app.hyperliquid.xyz', href: 'https://app.hyperliquid.xyz/explorer', icon: 'k9HurldKHRjr9z0ZtDFwN1jHIc.png' },
 ]
 </script>
 
