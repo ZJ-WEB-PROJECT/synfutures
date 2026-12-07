@@ -15,12 +15,12 @@ export default {
   },
   "nav": {
     "home": "Domov",
-    "tech": "Tech",
+    "tech": "Technológia",
     "about": "O nás",
     "apps": "Aplikácie",
     "news": "Správy",
-    "build": "Build",
-    "trade": "Trade",
+    "build": "Vývoj",
+    "trade": "Obchod",
     "language": "Vybrať jazyk",
     "toggleMenu": "Otvoriť/zatvoriť menu"
   },

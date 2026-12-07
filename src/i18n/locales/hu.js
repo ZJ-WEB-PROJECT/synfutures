@@ -15,12 +15,12 @@ export default {
   },
   "nav": {
     "home": "Kezdőlap",
-    "tech": "Tech",
+    "tech": "Technológia",
     "about": "Rólunk",
     "apps": "Appok",
     "news": "Hírek",
-    "build": "Build",
-    "trade": "Trade",
+    "build": "Fejlesztés",
+    "trade": "Kereskedés",
     "language": "Nyelv választása",
     "toggleMenu": "Menü megnyitása/bezárása"
   },

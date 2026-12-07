@@ -19,8 +19,8 @@ export default {
     "about": "Tentang",
     "apps": "Aplikasi",
     "news": "Berita",
-    "build": "Build",
-    "trade": "Trade",
+    "build": "Bangun",
+    "trade": "Trading",
     "language": "Pilih bahasa",
     "toggleMenu": "Buka/tutup menu"
   },

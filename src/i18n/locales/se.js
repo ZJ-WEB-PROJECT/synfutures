@@ -15,12 +15,12 @@ export default {
   },
   "nav": {
     "home": "Hem",
-    "tech": "Tech",
+    "tech": "Teknik",
     "about": "Om",
     "apps": "Appar",
     "news": "Nyheter",
-    "build": "Build",
-    "trade": "Trade",
+    "build": "Bygg",
+    "trade": "Handla",
     "language": "Välj språk",
     "toggleMenu": "Öppna/stäng meny"
   },
