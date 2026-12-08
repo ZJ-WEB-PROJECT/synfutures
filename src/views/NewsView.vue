@@ -34,14 +34,21 @@
         <p class="kicker">{{ $t('news.articles') }}</p>
         <div class="article-body">
           <div class="cards">
-            <RouterLink v-for="item in visibleArticles" :key="item.slug" :to="`/news/${item.slug}`">
+            <component
+              :is="item.canJump ? RouterLink : 'a'"
+              v-for="item in visibleArticles"
+              :key="item.slug"
+              class="article-card"
+              v-bind="item.canJump ? { to: `/news/${item.slug}` } : { href: '' }"
+              @click="onArticleClick($event, item)"
+            >
               <img :src="srcFor(item.image)" :alt="item.title" />
               <span class="card-title">{{ item.title }}</span>
               <span class="tags">
                 <span>{{ item.tag }}</span>
                 <time :datetime="item.datetime">{{ item.date }}</time>
               </span>
-            </RouterLink>
+            </component>
           </div>
           <button v-if="!articlesOpen" type="button" class="load-more" @click="articlesOpen = true">{{ $t('news.loadMore') }}</button>
         </div>
@@ -52,11 +59,17 @@
 
 <script setup>
 import { computed, ref } from 'vue'
+import { RouterLink } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { getNewsArticles } from '@/i18n'
 
 const images = import.meta.glob('../assets/images/*.{png,webp,svg,gif,jpg,jpeg}', { eager: true, import: 'default' })
 const { t, locale } = useI18n()
+
+function onArticleClick(event, item) {
+  if (item.canJump) return
+  event.preventDefault()
+}
 
 function srcFor(file) {
   const hit = Object.entries(images).find(([key]) => key.endsWith('/' + file))
@@ -66,9 +79,9 @@ function srcFor(file) {
 const pressMeta = [
   { id: 'nyse', source: 'Bloomberg', date: 'Oct 29, 2026', datetime: '2026-10-29' },
   { id: 'payward', source: 'Payward', date: 'Sep 16, 2026', datetime: '2026-09-16' },
-  { id: 'cxmt', source: 'Bloomberg', date: 'Jul 15, 2026', datetime: '2026-07-15' },
-  { id: 'wsjConvenience', source: 'Wall Street Journal', date: 'Jun 2, 2026', datetime: '2026-06-02' },
-  { id: 'colossus', source: 'Colossus', date: 'Apr 1, 2026', datetime: '2026-04-01' },
+  // { id: 'cxmt', source: 'Bloomberg', date: 'Jul 15, 2026', datetime: '2026-07-15' },
+  // { id: 'wsjConvenience', source: 'Wall Street Journal', date: 'Jun 2, 2026', datetime: '2026-06-02' },
+  // { id: 'colossus', source: 'Colossus', date: 'Apr 1, 2026', datetime: '2026-04-01' },
   { id: 'sp500', source: 'S&P Global', date: 'Mar 18, 2026', datetime: '2026-03-18' },
 ]
 
@@ -91,7 +104,10 @@ const visiblePress = computed(() => {
 const articlesOpen = ref(false)
 const allArticles = computed(() => getNewsArticles(locale.value))
 const visibleArticles = computed(() => {
-  const list = allArticles.value
+  const list = allArticles.value.map((item, index) => ({
+    ...item,
+    canJump: index !== 1,
+  }))
   return articlesOpen.value ? list : list.slice(0, 3)
 })
 </script>
@@ -294,7 +310,8 @@ h1 {
 }
 
 .cards a,
-.cards :deep(a) {
+.cards :deep(a),
+.cards .article-card {
   display: grid;
   align-content: start;
   gap: 16px;
