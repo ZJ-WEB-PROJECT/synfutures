@@ -261,7 +261,7 @@ export default {
             "title": "迄今采用情况",
             "paragraphs": [
               "自 2025 年 10 月主网上线以来，HIP-3 市场已成为 ELUNAVIX 增长最快的板块。最大的 HIP-3 部署者 Trade[XYZ] 已在股票、指数、大宗商品、外汇与上市前公司等领域上线超过 100 个市场。Trade[XYZ] 市场目前日均成交额约 30–40 亿美元。",
-              "HIP-3 市场也获得了机构认可。2026 年 3 月，标普道琼斯指数将标普 500 授权给 Trade[XYZ]，用于其首个正式授权的永续合约。ELUNAVIX 上的 7×24 原油永续交易已被 <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">华尔街日报</a> 与 <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">彭博</a> 报道。"
+              "HIP-3 市场也获得了机构认可。2026 年 3 月，标普道琼斯指数将标普 500 授权给 Trade[XYZ]，用于其首个正式授权的永续合约。ELUNAVIX 上的 7×24 原油永续交易已被 <a target=\"_blank\" rel=\"noopener noreferrer\">华尔街日报</a> 与 <a target=\"_blank\" rel=\"noopener noreferrer\">彭博</a> 报道。"
             ]
           },
           {
