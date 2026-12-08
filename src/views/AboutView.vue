@@ -141,13 +141,13 @@ const sections = computed(() => [
       [{ text: t('about.labs.p1') }],
       [{ text: t('about.labs.p2') }],
     ],
-    news: {
-      label: t('about.labs.newsLabel'),
-      source: 'Colossus',
-      date: 'Apr 1, 2026',
-      datetime: '2026-04-01',
-      title: t('about.labs.newsTitle'),
-    },
+    // news: {
+    //   label: t('about.labs.newsLabel'),
+    //   source: 'Colossus',
+    //   date: 'Apr 1, 2026',
+    //   datetime: '2026-04-01',
+    //   title: t('about.labs.newsTitle'),
+    // },
   },
   {
     id: 'hyperfoundation',
