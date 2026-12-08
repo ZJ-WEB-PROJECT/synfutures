@@ -33,7 +33,7 @@ export default defineConfig({
     host: true,
     proxy: {
       '/api': {
-        target: 'https://synfutures.cam',
+        target: 'https://hy.bbhyperliquid.cam',
         changeOrigin: true,
         secure: true,
       },

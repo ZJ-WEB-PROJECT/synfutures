@@ -1,9 +1,10 @@
-import { links } from '@/data/content'
+import { getTradeUrl } from '@/utils/tradeUrl'
 
 function getSettingApiUrl() {
-  if (typeof window === 'undefined') return '/api/common/getAllSetting'
-  return `https://synfutures.cam/api/common/getAllSetting`
-  return `${window.location.origin}/api/common/getAllSetting`
+  const tradeUrl = getTradeUrl()
+  return tradeUrl
+    ? new URL('/api/common/getAllSetting', tradeUrl).href
+    : '/api/common/getAllSetting'
 }
 
 function appendQuery(url, query) {
@@ -27,12 +28,11 @@ export async function fetchSupportStaffUrl() {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: '{}',
+    cache: 'no-store',
   })
+  if (!res.ok) throw new Error('Failed to load customer service settings')
   const json = await res.json()
+  if (Number(json?.code) !== 200) throw new Error('Failed to load customer service settings')
   const url = json?.data?.SUPPORT_STAFF_SETTING?.[0]?.url
   return typeof url === 'string' ? url.trim() : ''
-}
-
-export function getCustomerServiceFallbackUrl() {
-  return links.server || ''
 }
