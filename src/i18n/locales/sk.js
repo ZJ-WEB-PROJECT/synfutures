@@ -119,7 +119,7 @@ export default {
     "heroAlt": "Umelecké dielo ELUNAVIX pred veľkými oknami a zeleňou",
     "localCommunities": {
       "title": "Lokálne komunity",
-      "p1": "Komunita ELUNAVIX organizuje podujatia po celom svete, predovšetkým pod vedením <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> a <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>. Lokálne meetup-y, konferencie a stretnutia vývojárov sa konali v 20+ krajinách."
+      "p1": "Komunita ELUNAVIX organizuje podujatia po celom svete, predovšetkým pod vedením <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> a HL Global. Lokálne meetup-y, konferencie a stretnutia vývojárov sa konali v 20+ krajinách."
     },
     "marks": {
       "community": "Komunita",

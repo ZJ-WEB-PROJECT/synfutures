@@ -119,7 +119,7 @@ export default {
     "heroAlt": "落地窗與綠植前的 ELUNAVIX 藝術裝置",
     "localCommunities": {
       "title": "本地社區",
-      "p1": "ELUNAVIX 的草根社區在全球組織活動，主要由 <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> 與 <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a> 推動。本地聚會、會議與開發者活動已在 20 多個國家舉辦。"
+      "p1": "ELUNAVIX 的草根社區在全球組織活動，主要由 <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> 與 HL Global 推動。本地聚會、會議與開發者活動已在 20 多個國家舉辦。"
     },
     "marks": {
       "community": "社區",

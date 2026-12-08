@@ -119,7 +119,7 @@ export default {
     "heroAlt": "Karya seni ELUNAVIX di depan jendela besar dan tanaman hijau",
     "localCommunities": {
       "title": "Komunitas lokal",
-      "p1": "Komunitas akar rumput ELUNAVIX mengorganisasi acara di seluruh dunia, terutama dipimpin oleh <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> dan <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>. Meetup lokal, konferensi, dan pertemuan developer telah berlangsung di 20+ negara."
+      "p1": "Komunitas akar rumput ELUNAVIX mengorganisasi acara di seluruh dunia, terutama dipimpin oleh <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> dan HL Global. Meetup lokal, konferensi, dan pertemuan developer telah berlangsung di 20+ negara."
     },
     "marks": {
       "community": "Komunitas",

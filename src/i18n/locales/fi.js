@@ -119,7 +119,7 @@ export default {
     "heroAlt": "ELUNAVIX-teos suurten ikkunoiden ja vihreän edessä",
     "localCommunities": {
       "title": "Paikalliset yhteisöt",
-      "p1": "ELUNAVIXin ruohonjuuritason yhteisö järjestää tapahtumia ympäri maailmaa, pääosin <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a>:n ja <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>:n johdolla. Paikallisia meetupeja, konferensseja ja kehittäjätapaamisia on pidetty yli 20 maassa."
+      "p1": "ELUNAVIXin ruohonjuuritason yhteisö järjestää tapahtumia ympäri maailmaa, pääosin <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a>:n ja HL Global:n johdolla. Paikallisia meetupeja, konferensseja ja kehittäjätapaamisia on pidetty yli 20 maassa."
     },
     "marks": {
       "community": "Yhteisö",

@@ -119,7 +119,7 @@ export default {
     "heroAlt": "ELUNAVIX műalkotás nagy ablakok és zöld előtt",
     "localCommunities": {
       "title": "Helyi közösségek",
-      "p1": "A ELUNAVIX alulról szerveződő közössége világszerte rendezvényeket szervez, elsősorban a <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> és a <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a> vezetésével. Helyi meetupok, konferenciák és fejlesztői találkozók 20+ országban zajlottak."
+      "p1": "A ELUNAVIX alulról szerveződő közössége világszerte rendezvényeket szervez, elsősorban a <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> és a HL Global vezetésével. Helyi meetupok, konferenciák és fejlesztői találkozók 20+ országban zajlottak."
     },
     "marks": {
       "community": "Közösség",

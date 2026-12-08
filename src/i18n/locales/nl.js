@@ -119,7 +119,7 @@ export default {
     "heroAlt": "ELUNAVIX-kunstwerk voor grote ramen en groen",
     "localCommunities": {
       "title": "Lokale communities",
-      "p1": "De grassroots-community van ELUNAVIX organiseert wereldwijd events, vooral geleid door <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> en <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>. Lokale meetups, conferenties en developer-bijeenkomsten vonden plaats in 20+ landen."
+      "p1": "De grassroots-community van ELUNAVIX organiseert wereldwijd events, vooral geleid door <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> en HL Global. Lokale meetups, conferenties en developer-bijeenkomsten vonden plaats in 20+ landen."
     },
     "marks": {
       "community": "Community",

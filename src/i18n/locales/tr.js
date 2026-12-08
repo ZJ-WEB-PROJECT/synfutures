@@ -119,7 +119,7 @@ export default {
     "heroAlt": "Büyük pencereler ve yeşillik önünde ELUNAVIX sanat eseri",
     "localCommunities": {
       "title": "Yerel topluluklar",
-      "p1": "ELUNAVIX’in taban topluluğu, başta <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> ve <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a> öncülüğünde dünya çapında etkinlikler düzenler. Yerel buluşmalar, konferanslar ve geliştirici toplantıları 20’den fazla ülkede gerçekleşmiştir."
+      "p1": "ELUNAVIX’in taban topluluğu, başta <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> ve HL Global öncülüğünde dünya çapında etkinlikler düzenler. Yerel buluşmalar, konferanslar ve geliştirici toplantıları 20’den fazla ülkede gerçekleşmiştir."
     },
     "marks": {
       "community": "Topluluk",

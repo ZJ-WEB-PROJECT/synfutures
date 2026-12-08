@@ -119,7 +119,7 @@ export default {
     "heroAlt": "ELUNAVIX artwork display in front of large windows and greenery",
     "localCommunities": {
       "title": "Local communities",
-      "p1": "ELUNAVIX’s grassroots community organizes events across the world, led primarily by <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> and <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>. Local meetups, conferences, and developer gatherings have taken place in 20+ countries."
+      "p1": "ELUNAVIX’s grassroots community organizes events across the world, led primarily by <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> and HL Global. Local meetups, conferences, and developer gatherings have taken place in 20+ countries."
     },
     "marks": {
       "community": "Community",

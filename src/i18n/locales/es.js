@@ -119,7 +119,7 @@ export default {
     "heroAlt": "Obra de arte de ELUNAVIX frente a grandes ventanales y vegetación",
     "localCommunities": {
       "title": "Comunidades locales",
-      "p1": "La comunidad de base de ELUNAVIX organiza eventos en todo el mundo, impulsada principalmente por <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> y <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>. Se han celebrado meetups locales, conferencias y encuentros de desarrolladores en más de 20 países."
+      "p1": "La comunidad de base de ELUNAVIX organiza eventos en todo el mundo, impulsada principalmente por <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a> y HL Global. Se han celebrado meetups locales, conferencias y encuentros de desarrolladores en más de 20 países."
     },
     "marks": {
       "community": "Comunidad",

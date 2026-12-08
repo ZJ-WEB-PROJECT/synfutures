@@ -119,7 +119,7 @@ export default {
     "heroAlt": "큰 창과 녹지 앞에 전시된 ELUNAVIX 아트워크",
     "localCommunities": {
       "title": "로컬 커뮤니티",
-      "p1": "ELUNAVIX의 풀뿌리 커뮤니티는 주로 <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a>와 <a href=\"https://hlglobal.xyz/\" target=\"_blank\" rel=\"noopener noreferrer\">HL Global</a>이 이끌며 전 세계에서 행사를 조직합니다. 로컬 밋업, 컨퍼런스, 개발자 모임이 20개 이상의 국가에서 열렸습니다."
+      "p1": "ELUNAVIX의 풀뿌리 커뮤니티는 주로 <a target=\"_blank\" rel=\"noopener noreferrer\">Hypurr Collective</a>와 HL Global이 이끌며 전 세계에서 행사를 조직합니다. 로컬 밋업, 컨퍼런스, 개발자 모임이 20개 이상의 국가에서 열렸습니다."
     },
     "marks": {
       "community": "커뮤니티",
