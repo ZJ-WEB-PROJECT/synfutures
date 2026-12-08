@@ -261,7 +261,7 @@ export default {
             "title": "Adoptie tot nu toe",
             "paragraphs": [
               "Sinds de mainnet-lancering in oktober 2025 zijn HIP-3-markten het snelst groeiende segment van ELUNAVIX. Trade[XYZ], de grootste HIP-3-deployer, heeft meer dan 100 markten gelist in aandelen, indices, commodities, FX en pre-IPO-bedrijven. Trade[XYZ]-markten doen nu ~$3–4B 24u-volume.",
-              "HIP-3-markten kregen ook institutionele erkenning. In maart 2026 licentieerde S&P Dow Jones Indices de S&P 500 aan Trade[XYZ] voor diens eerste officieel gelicentieerde perpetual-contract. 24/7 olie-perps op ELUNAVIX werden behandeld door <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> en <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+              "HIP-3-markten kregen ook institutionele erkenning. In maart 2026 licentieerde S&P Dow Jones Indices de S&P 500 aan Trade[XYZ] voor diens eerste officieel gelicentieerde perpetual-contract. 24/7 olie-perps op ELUNAVIX werden behandeld door <a  target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> en <a  target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
             ]
           },
           {

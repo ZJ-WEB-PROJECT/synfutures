@@ -261,7 +261,7 @@ export default {
             "title": "Adoção até agora",
             "paragraphs": [
               "Desde o lançamento na mainnet em outubro de 2025, mercados HIP-3 são o segmento de crescimento mais rápido da ELUNAVIX. Trade[XYZ], o maior deployer HIP-3, listou mais de 100 mercados em ações, índices, commodities, FX e empresas pré-IPO. Mercados Trade[XYZ] têm hoje ~$3–4B de volume em 24h.",
-              "Mercados HIP-3 também obtiveram reconhecimento institucional. Em março de 2026, S&P Dow Jones Indices licenciou o S&P 500 à Trade[XYZ] para seu primeiro contrato perpétuo oficialmente licenciado. O trading de perps de petróleo 24/7 na ELUNAVIX foi coberto pelo <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> e pela <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+              "Mercados HIP-3 também obtiveram reconhecimento institucional. Em março de 2026, S&P Dow Jones Indices licenciou o S&P 500 à Trade[XYZ] para seu primeiro contrato perpétuo oficialmente licenciado. O trading de perps de petróleo 24/7 na ELUNAVIX foi coberto pelo <a  target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> e pela <a  target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
             ]
           },
           {

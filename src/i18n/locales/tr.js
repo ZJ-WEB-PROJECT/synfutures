@@ -261,7 +261,7 @@ export default {
             "title": "Bugüne kadarki benimsenme",
             "paragraphs": [
               "Ekim 2025 mainnet lansmanından bu yana HIP-3 piyasaları ELUNAVIX’in en hızlı büyüyen segmentidir. En büyük HIP-3 deployer’ı Trade[XYZ], hisse, endeks, emtia, FX ve halka arz öncesi şirketlerde 100’den fazla piyasa listeledi. Trade[XYZ] piyasaları şu an ~$3–4B 24s hacim ortalamasına sahip.",
-              "HIP-3 piyasaları kurumsal tanınırlık da kazandı. Mart 2026’da S&P Dow Jones Indices, Trade[XYZ]’ye ilk resmi lisanslı perpetual sözleşmesi için S&P 500 lisansı verdi. ELUNAVIX’deki 7/24 petrol perps ticareti <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> ve <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> tarafından ele alındı."
+              "HIP-3 piyasaları kurumsal tanınırlık da kazandı. Mart 2026’da S&P Dow Jones Indices, Trade[XYZ]’ye ilk resmi lisanslı perpetual sözleşmesi için S&P 500 lisansı verdi. ELUNAVIX’deki 7/24 petrol perps ticareti <a  target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> ve <a  target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> tarafından ele alındı."
             ]
           },
           {

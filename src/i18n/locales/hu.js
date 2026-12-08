@@ -261,7 +261,7 @@ export default {
             "title": "Eddigi elfogadás",
             "paragraphs": [
               "A 2025. októberi mainnet indulás óta a HIP-3 piacok a ELUNAVIX leggyorsabban növekvő szegmense. A legnagyobb HIP-3 deployer, a Trade[XYZ], több mint 100 piacot listázott részvények, indexek, árucikkek, FX és pre-IPO cégek körében. A Trade[XYZ] piacok jelenlegi 24 órás volumene ~$3–4B.",
-              "A HIP-3 piacok intézményi elismerést is szereztek. 2026 márciusában az S&P Dow Jones Indices az S&P 500-at licencelte a Trade[XYZ]-nek az első hivatalosan licencelt perpetual szerződéséhez. A ELUNAVIX 24/7 olaj-perp kereskedését a <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> és a <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> is tárgyalta."
+              "A HIP-3 piacok intézményi elismerést is szereztek. 2026 márciusában az S&P Dow Jones Indices az S&P 500-at licencelte a Trade[XYZ]-nek az első hivatalosan licencelt perpetual szerződéséhez. A ELUNAVIX 24/7 olaj-perp kereskedését a <a  target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> és a <a  target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> is tárgyalta."
             ]
           },
           {

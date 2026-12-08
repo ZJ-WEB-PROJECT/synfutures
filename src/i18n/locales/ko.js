@@ -261,7 +261,7 @@ export default {
             "title": "현재까지의 채택",
             "paragraphs": [
               "2025년 10월 메인넷 출시 이후 HIP-3 시장은 ELUNAVIX에서 가장 빠르게 성장하는 영역입니다. 최대 HIP-3 배포자 Trade[XYZ]는 주식·지수·원자재·FX·상장 전 기업 등 100개 이상의 시장을 상장했습니다. Trade[XYZ] 시장의 24시간 거래량은 현재 약 30–40억 달러입니다.",
-              "HIP-3 시장은 기관의 인정도 받았습니다. 2026년 3월 S&P 다우존스 지수는 Trade[XYZ]에 S&P 500을 라이선스해 첫 공식 라이선스 무기한 계약을 가능하게 했습니다. ELUNAVIX의 24/7 원유 무기한 거래는 <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">월스트리트 저널</a>과 <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">블룸버그</a>에도 보도되었습니다."
+              "HIP-3 시장은 기관의 인정도 받았습니다. 2026년 3월 S&P 다우존스 지수는 Trade[XYZ]에 S&P 500을 라이선스해 첫 공식 라이선스 무기한 계약을 가능하게 했습니다. ELUNAVIX의 24/7 원유 무기한 거래는 <a  target=\"_blank\" rel=\"noopener noreferrer\">월스트리트 저널</a>과 <a  target=\"_blank\" rel=\"noopener noreferrer\">블룸버그</a>에도 보도되었습니다."
             ]
           },
           {

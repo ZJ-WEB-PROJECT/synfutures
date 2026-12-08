@@ -261,7 +261,7 @@ export default {
             "title": "Adoption hittills",
             "paragraphs": [
               "Sedan mainnetlanseringen i oktober 2025 har HIP-3-marknader varit det snabbast växande segmentet på ELUNAVIX. Den största HIP-3-deployern Trade[XYZ] har listat över 100 marknader inom aktier, index, råvaror, FX och pre-IPO-bolag. Trade[XYZ]-marknader har nu ~$3–4B i 24h-volym.",
-              "HIP-3-marknader har också fått institutionellt erkännande. I mars 2026 licensierade S&P Dow Jones Indices S&P 500 till Trade[XYZ] för dess första officiellt licensierade perpetualkontrakt. 24/7 olje-perps på ELUNAVIX har bevakats av <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> och <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+              "HIP-3-marknader har också fått institutionellt erkännande. I mars 2026 licensierade S&P Dow Jones Indices S&P 500 till Trade[XYZ] för dess första officiellt licensierade perpetualkontrakt. 24/7 olje-perps på ELUNAVIX har bevakats av <a  target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> och <a  target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
             ]
           },
           {

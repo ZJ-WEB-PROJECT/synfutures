@@ -261,7 +261,7 @@ export default {
             "title": "迄今採用情況",
             "paragraphs": [
               "自 2025 年 10 月主網上線以來，HIP-3 市場已成為 ELUNAVIX 成長最快的板塊。最大的 HIP-3 部署者 Trade[XYZ] 已在股票、指數、大宗商品、外匯與上市前公司等領域上線超過 100 個市場。Trade[XYZ] 市場目前日均成交額約 30–40 億美元。",
-              "HIP-3 市場也獲得了機構認可。2026 年 3 月，標普道瓊斯指數將標普 500 授權給 Trade[XYZ]，用於其首個正式授權的永續合約。ELUNAVIX 上的 7×24 原油永續交易已被 <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">華爾街日報</a> 與 <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">彭博</a> 報導。"
+              "HIP-3 市場也獲得了機構認可。2026 年 3 月，標普道瓊斯指數將標普 500 授權給 Trade[XYZ]，用於其首個正式授權的永續合約。ELUNAVIX 上的 7×24 原油永續交易已被 <a  target=\"_blank\" rel=\"noopener noreferrer\">華爾街日報</a> 與 <a  target=\"_blank\" rel=\"noopener noreferrer\">彭博</a> 報導。"
             ]
           },
           {

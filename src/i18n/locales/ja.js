@@ -261,7 +261,7 @@ export default {
             "title": "これまでの採用",
             "paragraphs": [
               "2025年10月のメインネット開始以降、HIP-3市場は ELUNAVIX で最も成長の速い分野です。最大の HIP-3 デプロイヤーである Trade[XYZ] は、株式・指数・商品・FX・プレIPO企業にわたる100超の市場を上場しています。Trade[XYZ] 市場の24時間出来高は現在およそ30〜40億ドルです。",
-              "HIP-3市場は機関からの認識も得ています。2026年3月、S&Pダウ・ジョーンズ指数は Trade[XYZ] に S&P 500 をライセンスし、初の公式ライセンス永久契約としました。ELUNAVIX 上の24時間原油パープ取引は <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> と <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> でも取り上げられました。"
+              "HIP-3市場は機関からの認識も得ています。2026年3月、S&Pダウ・ジョーンズ指数は Trade[XYZ] に S&P 500 をライセンスし、初の公式ライセンス永久契約としました。ELUNAVIX 上の24時間原油パープ取引は <a  target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> と <a  target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> でも取り上げられました。"
             ]
           },
           {

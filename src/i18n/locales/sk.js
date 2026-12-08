@@ -261,7 +261,7 @@ export default {
             "title": "Adopcia doteraz",
             "paragraphs": [
               "Od spustenia mainnetu v októbri 2025 sú HIP-3 trhy najrýchlejšie rastúcim segmentom ELUNAVIX. Najväčší HIP-3 deployer Trade[XYZ] zalistoval viac ako 100 trhov v akciách, indexoch, komoditách, FX a pre-IPO spoločnostiach. Trhy Trade[XYZ] majú teraz priemerne ~$3–4B 24h objemu.",
-              "HIP-3 trhy získali aj inštitucionálne uznanie. V marci 2026 S&P Dow Jones Indices licencovali S&P 500 spoločnosti Trade[XYZ] pre jej prvý oficiálne licencovaný perpetual kontrakt. 24/7 obchodovanie oil perps na ELUNAVIX pokryli <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> a <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+              "HIP-3 trhy získali aj inštitucionálne uznanie. V marci 2026 S&P Dow Jones Indices licencovali S&P 500 spoločnosti Trade[XYZ] pre jej prvý oficiálne licencovaný perpetual kontrakt. 24/7 obchodovanie oil perps na ELUNAVIX pokryli <a  target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> a <a  target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
             ]
           },
           {

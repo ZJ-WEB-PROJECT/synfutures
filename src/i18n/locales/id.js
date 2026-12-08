@@ -261,7 +261,7 @@ export default {
             "title": "Adopsi hingga kini",
             "paragraphs": [
               "Sejak peluncuran mainnet Oktober 2025, pasar HIP-3 menjadi segmen dengan pertumbuhan tercepat di ELUNAVIX. Trade[XYZ], deployer HIP-3 terbesar, telah listing lebih dari 100 pasar di ekuitas, indeks, komoditas, FX, dan perusahaan pra-IPO. Pasar Trade[XYZ] kini rata-rata ~$3–4B volume 24 jam.",
-              "Pasar HIP-3 juga mendapat pengakuan institusional. Pada Maret 2026, S&P Dow Jones Indices melisensikan S&P 500 kepada Trade[XYZ] untuk kontrak perpetual berlisensi resmi pertamanya. Perdagangan oil perps 24/7 di ELUNAVIX diliput <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> dan <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+              "Pasar HIP-3 juga mendapat pengakuan institusional. Pada Maret 2026, S&P Dow Jones Indices melisensikan S&P 500 kepada Trade[XYZ] untuk kontrak perpetual berlisensi resmi pertamanya. Perdagangan oil perps 24/7 di ELUNAVIX diliput <a  target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> dan <a  target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
             ]
           },
           {

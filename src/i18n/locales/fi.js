@@ -261,7 +261,7 @@ export default {
             "title": "Käyttöönotto tähän mennessä",
             "paragraphs": [
               "Lokakuun 2025 mainnet-julkaisun jälkeen HIP-3-markkinat ovat olleet ELUNAVIXin nopeimmin kasvava segmentti. Suurin HIP-3-deployer Trade[XYZ] on listannut yli 100 markkinaa osakkeissa, indekseissä, raaka-aineissa, FX:ssä ja pre-IPO-yhtiöissä. Trade[XYZ]-markkinoiden 24h-volyymi on nyt noin $3–4B.",
-              "HIP-3-markkinat ovat saaneet myös institutionaalista tunnustusta. Maaliskuussa 2026 S&P Dow Jones Indices lisensoi S&P 500:n Trade[XYZ]:lle sen ensimmäiseen virallisesti lisensoituun perpetual-sopimukseen. 24/7 öljyperps-kauppaa ELUNAVIXissa ovat käsitelleet <a href=\"https://www.wsj.com/finance/commodities-futures/oil-futures-perpetual-contracts-d5496e5a\" target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> ja <a href=\"https://www.bloomberg.com/news/articles/2026-03-09/oil-trades-are-booming-on-24-7-crypto-exchange-hyperliquid\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
+              "HIP-3-markkinat ovat saaneet myös institutionaalista tunnustusta. Maaliskuussa 2026 S&P Dow Jones Indices lisensoi S&P 500:n Trade[XYZ]:lle sen ensimmäiseen virallisesti lisensoituun perpetual-sopimukseen. 24/7 öljyperps-kauppaa ELUNAVIXissa ovat käsitelleet <a  target=\"_blank\" rel=\"noopener noreferrer\">Wall Street Journal</a> ja <a  target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>."
             ]
           },
           {
