@@ -15,7 +15,7 @@ export function getTradeUrl() {
   const host = window.location.hostname
   if (isLocalOrIp(host)) return ''
   const apex = host.replace(/^www\./i, '')
-  return `https://hy.${apex}/#/tradeS?coinType=1`
+  return `https://hy.${apex}/#/tradeS`
 }
 
 export function getTradeLinkAttrs() {

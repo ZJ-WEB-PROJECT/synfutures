@@ -139,7 +139,7 @@ const markets = [
 ].map(([name, price, id]) => ({
   name,
   price,
-  href: `${tradeLinkAttrs.href}/tradeS?symbol=${id.toLowerCase()}`,
+  href: `${tradeLinkAttrs.href}?symbol=${id.toLowerCase()}`,
   icon: `https://app.hyperliquid.xyz/coins/${id}.svg`,
 }))
 
