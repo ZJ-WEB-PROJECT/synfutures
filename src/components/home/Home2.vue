@@ -13,7 +13,7 @@
 
       <div class="promo">
         <span class="mark-wrap">
-          <img class="mark" :src="srcFor('a0j6ey3g5tCiaXgIElavjeyF6Sw.gif')" alt="" />
+          <img class="mark" :src="srcFor('logo.png')" alt="" />
         </span>
         <p class="eyebrow">{{ $t('home.promo.eyebrow') }}</p>
         <h2 v-html="$t('home.promo.title')"></h2>
@@ -131,7 +131,7 @@ const markets = [
   ['ELUNAVIX', '62.827', 'HYPE'],
   ['ZEC', '718.44', 'ZEC'],
   ['SOL', '70.755', 'SOL'],
-  ['XYZ100', '26,738', 'xyz:XYZ100'],
+  ['XYZ100', '26,738', 'xyz:XYZ100'], 
   ['S&P500', '7,304.8', 'xyz:SP500'],
   ['NVDA', '150.03', 'xyz:NVDA'],
   ['XRP', '0.93102', 'XRP'],
@@ -139,7 +139,7 @@ const markets = [
 ].map(([name, price, id]) => ({
   name,
   price,
-  href: `https://app.hyperliquid.xyz/trade/${id}`,
+  href: `${tradeLinkAttrs.href}/tradeS?symbol=${id.toLowerCase()}`,
   icon: `https://app.hyperliquid.xyz/coins/${id}.svg`,
 }))
 
