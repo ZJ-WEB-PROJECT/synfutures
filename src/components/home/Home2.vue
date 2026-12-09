@@ -140,7 +140,7 @@ const markets = [
   name,
   price,
   href: `${tradeLinkAttrs.href}?symbol=${id.toLowerCase()}`,
-  icon: `https://app.hyperliquid.xyz/coins/${id}.svg`,
+  icon: id === 'HYPE' ? srcFor('logo.png') : `https://app.hyperliquid.xyz/coins/${id}.svg`,
 }))
 
 const apps = [
