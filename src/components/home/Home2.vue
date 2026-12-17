@@ -144,7 +144,7 @@ const markets = [
 }))
 
 const apps = [
-  { name: 'ELUNAVIX', host: 'app.hyperlend.finance', href: 'https://app.hyperlend.finance', icon: 'logo.png' },
+  { name: 'ELUNAVIX', host: 'app.ELUNAVIX.finance', href: 'https://app.hyperlend.finance', icon: 'logo.png' },
   { name: 'Kinetiq', host: 'kinetiq.xyz', href: 'https://kinetiq.xyz', icon: 'AzfuAQEUH5Ghov0i3zvA1ZXip2s.webp' },
   { name: 'Morpho', host: 'app.morpho.org', href: 'https://app.morpho.org', icon: 'pECAEg3xNjNM9wBfzgcfmn83h0.svg' },
   { name: 'Rysk', host: 'app.rysk.finance', href: 'https://app.rysk.finance', icon: 'rzZlOAIxYxnsHKzDYcvSEXzX11w.png' },

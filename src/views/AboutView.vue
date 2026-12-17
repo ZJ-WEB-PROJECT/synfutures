@@ -173,7 +173,7 @@ const sections = computed(() => [
 ])
 
 const contributions = [
-  { name: 'Nanoreth', icon: 'D9FMZU83iYmSNhwoWmICZ2ZaIPo.png' },
+  { name: 'Nanoreth', icon: 'logo.png' },
   { name: 'Hydromancer', icon: 'gZYjDNjQ045sPgdE80madsfPx2g.png' },
   { name: 'Allium', icon: 'BJs3Ke4rnKGAvuAIdvL4OSIODAg.png' },
   { name: 'Quicknode', icon: 'AHaTFa67OLxFZAfDtO4wIdwrlk.png' },
