@@ -59,11 +59,11 @@
           <a target="_blank" rel="noopener noreferrer">
             <img class="app-icon" :src="srcFor(app.icon)" alt="" />
             <span class="app-name">{{ app.name }}</span>
-            <span class="app-host">{{ app.host }}</span>
+            <!-- <span class="app-host">{{ app.host }}</span>
             <svg class="arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
               <path d="M4.5 11.5 11.5 4.5M6.5 4.5h5v5" fill="none" stroke="currentColor" stroke-width="1.4"
                 stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
+            </svg> -->
           </a>
         </li>
         <li>
@@ -74,11 +74,11 @@
               <img :src="srcFor('dbhgVnig4kxJi3s6kr5GXbMNxvU.jpg')" alt="" />
             </span>
             <span class="app-name">{{ $t('home.apps.allApps') }}</span>
-            <span class="app-host">{{ $t('home.apps.viewAll') }}</span>
+            <!-- <span class="app-host">{{ $t('home.apps.viewAll') }}</span>
             <svg class="arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
               <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
                 stroke-linejoin="round" />
-            </svg>
+            </svg> -->
           </RouterLink>
         </li>
       </ul>
